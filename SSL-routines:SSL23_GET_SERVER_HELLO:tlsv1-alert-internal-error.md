@@ -10,7 +10,7 @@ On some platforms users have experienced ssl connection errors similar to the fo
 ###Solutions:###
 ```
 sudo apt-get install python-dev libffi-dev libssl-dev
-wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | python2
+wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo python2
 sudo pip install --upgrade ndg-httpsclient pyasn1
 ```
 Also, `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python.
