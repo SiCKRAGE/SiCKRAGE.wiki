@@ -3,9 +3,11 @@ On some platforms users have experienced ssl connection errors similar to the fo
 
 ###Causes:###
 * Missing or outdated python libraries, which openssl depends on 
-* Some unknown issue causes this to happen only on certain systems
+* Some unknown issue causes this to happen only on certain systems, possibly funky patches applied by certain distributions.
 
 ###Solutions:###
+
+This will build and install all of the packages needed to use pyOpenSSL from SickRage:
 ```
 sudo apt-get install build-essential python-pip python-dev libffi-dev libssl-dev
 wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo python2
