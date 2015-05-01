@@ -7,8 +7,9 @@ ___
 
 * Missing or outdated python libraries, which openssl depends on
 * Some unknown issue causes this to happen only on certain systems, possibly funky patches applied by certain distributions.
+
 ___
-####Solutions:####
+###Solutions:###
 ___
 
 This will build and install all of the packages needed to use pyOpenSSL from SickRage:
