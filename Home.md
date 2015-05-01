@@ -1,1 +1,1 @@
-SSL Errors? See https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-routines:SSL23_GET_SERVER_HELLO:tlsv1-alert-internal-error
+Having issues with SSL? See [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) for help.
