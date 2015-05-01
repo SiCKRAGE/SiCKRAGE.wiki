@@ -1,22 +1,29 @@
 On some platforms users have experienced ssl connection errors similar to the following:
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
----
+___
 ###Causes:###
----
-* Missing or outdated python libraries, which openssl depends on 
+___
+
+* Missing or outdated python libraries, which openssl depends on
 * Some unknown issue causes this to happen only on certain systems, possibly funky patches applied by certain distributions.
----
+___
 ###Solutions:###
----
+___
+
 This will build and install all of the packages needed to use pyOpenSSL from SickRage:
 ```
 sudo apt-get install build-essential python-pip python-dev libffi-dev libssl-dev
 wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo python2
 sudo pip install -U setuptools cffi cryptography pycparser pyasn1 ndg-httpsclient pyopenssl
 ```
-Note: The wget line is because some distributions do not even have setuptools available.
----
-Also, `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python. The other packages, and libraries, are dependancies or build dependancies for upgrading some python packages.
+
+___
+###Notes:###
+___
+
+* The wget line is because some distributions do not even have setuptools available.
+* `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python. The other packages, and libraries, are dependancies or build dependancies for upgrading some python packages.
+
 ___
 ###Please add any platform specific instructions for completing these tasks below###
 ___
