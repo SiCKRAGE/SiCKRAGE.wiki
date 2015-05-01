@@ -1,5 +1,6 @@
 On some platforms users have experienced ssl connection errors similar to the following:
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
+
 ___
 ###Causes:###
 ___
@@ -7,7 +8,7 @@ ___
 * Missing or outdated python libraries, which openssl depends on
 * Some unknown issue causes this to happen only on certain systems, possibly funky patches applied by certain distributions.
 ___
-###Solutions:###
+####Solutions:####
 ___
 
 This will build and install all of the packages needed to use pyOpenSSL from SickRage:
