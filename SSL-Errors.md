@@ -3,7 +3,7 @@ Some users have experienced ssl connection errors similar to the following:
 
 [Causes](#Causes)
 ___
-# Causes
+### Causes
 ___
 
 * You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed
