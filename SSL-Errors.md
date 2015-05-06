@@ -7,13 +7,16 @@ ___
 ___
 
 * You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed
+
 ___
 ### Solutions
 ___
 
 1. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
-`sudo pip install pyopenssl==0.13.1`
-
+```
+sudo apt-get install openssl-dev python-pip
+sudo pip install pyopenssl==0.13.1`
+```
 
 2. Install the Python cryptography module (PITA, Does not work on all platforms)
 This will build and install all of the packages needed to use pyOpenSSL from SickRage:
@@ -23,8 +26,9 @@ wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo
 sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ```
 
-###Why don't we just include the correct version of pyOpenSSL?###
+### Why don't we just include the correct version of pyOpenSSL?
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
+
 ___
 ### Notes
 ___
@@ -41,4 +45,5 @@ ___
 ### Please add any platform specific instructions for completing these tasks below
 ___
 
+https://github.com/pyca/pyopenssl/issues/157
 pyca/pyopenssl#157
