@@ -2,7 +2,7 @@ Some users have experienced ssl connection errors similar to the following:
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
 
 * [Causes](#causes)
-* [Solutions](#solutions
+* [Solutions](#solutions)
 * [QNAP](#qnap)
 * [Notes](#notes)
 
