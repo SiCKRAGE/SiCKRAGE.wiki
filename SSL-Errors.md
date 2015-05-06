@@ -55,7 +55,7 @@ ___
 ```
 curl https://bootstrap.pypa.io/get-pip.py -L -k | python2.7
 ipkg install openssl-dev
-pip2.7 install pyopenssl==0.13.1
+pip2.7 install -U setuptools pip pyopenssl==0.13.1
 ```
 
 https://github.com/pyca/pyopenssl/issues/157
