@@ -8,7 +8,7 @@ ___
 
 * You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed
 ___
-# Solutions
+### Solutions
 ___
 
 1. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
@@ -26,7 +26,7 @@ sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ###Why don't we just include the correct version of pyOpenSSL?###
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
 ___
-# Notes
+### Notes
 ___
 
 * The wget line is because some distributions do not even have setuptools available.
@@ -38,7 +38,7 @@ sudo python2 ez_setup.py
 * `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python. The other packages, and libraries, are dependancies or build dependancies for upgrading some python packages.
 
 ___
-###Please add any platform specific instructions for completing these tasks below###
+### Please add any platform specific instructions for completing these tasks below
 ___
 
-hpyca/pyopenssl#157
+pyca/pyopenssl#157
