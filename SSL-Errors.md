@@ -1,14 +1,14 @@
 Some users have experienced ssl connection errors similar to the following:
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
 
-[Causes](SiCKRAGETV/sickrage-issues/wiki/SSL-Errors#Causes:)
+[Causes](#Causes)
 ___
-###Causes:###
+# Causes
 ___
 
 * You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed
 ___
-###Solutions:###
+# Solutions
 ___
 
 1. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
@@ -26,7 +26,7 @@ sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ###Why don't we just include the correct version of pyOpenSSL?###
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
 ___
-###Notes:###
+# Notes
 ___
 
 * The wget line is because some distributions do not even have setuptools available.
