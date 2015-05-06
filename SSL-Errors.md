@@ -45,5 +45,11 @@ ___
 ### Please add any platform specific instructions for completing these tasks below
 ___
 
+### QNAP
+```
+install pip
+ipkg install openssl-dev
+pip install pyopenssl==0.13.1
+```
+
 https://github.com/pyca/pyopenssl/issues/157
-pyca/pyopenssl#157
