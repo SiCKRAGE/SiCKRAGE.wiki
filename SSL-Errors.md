@@ -19,7 +19,7 @@ ___
 1. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
 ```
 sudo apt-get install openssl-dev python-pip
-sudo pip install pyopenssl==0.13.1`
+sudo pip -U install setuptools pip pyopenssl==0.13.1`
 ```
 
 2. Install the Python cryptography module (PITA, Does not work on all platforms)
@@ -29,6 +29,8 @@ sudo apt-get install build-essential python-pip python-dev libffi-dev libssl-dev
 wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo python2
 sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ```
+
+3. Upgrade Python to 2.7.9
 
 ### Why don't we just include the correct version of pyOpenSSL?
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
@@ -51,9 +53,9 @@ ___
 
 ### QNAP
 ```
-install pip
+curl https://bootstrap.pypa.io/get-pip.py -L -k | python2.7
 ipkg install openssl-dev
-pip install pyopenssl==0.13.1
+pip2.7 install pyopenssl==0.13.1
 ```
 
 https://github.com/pyca/pyopenssl/issues/157
