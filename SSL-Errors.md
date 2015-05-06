@@ -1,18 +1,7 @@
 Some users have experienced ssl connection errors similar to the following:
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
 
-___
-###Related Issues:###
-___
-
-[#1231 (Main Discussion)](https://github.com/SiCKRAGETV/sickrage-issues/issues/1231)
-
-[#1457](https://github.com/SiCKRAGETV/sickrage-issues/issues/1457)
-
-[#1403](https://github.com/SiCKRAGETV/sickrage-issues/issues/1403)
-
-[#1329](https://github.com/SiCKRAGETV/sickrage-issues/issues/1329)
-
+[Causes](#Causes:)
 ___
 ###Causes:###
 ___
