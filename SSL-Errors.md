@@ -10,19 +10,24 @@ ___
 ### Causes
 ___
 
-* You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed
+* You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed so you have no SNI, and are trying to access a site on shared hosting
+* Your system OpenSSL version is less than 1.0.1 and you are trying to access a site using TLS1.1 or TLS1.2 
 
 ___
 ### Solutions
 ___
 
-1. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
+1. Make sure you have OpenSSL 1.0.1. Check with `openssl version`. Google how to upgrade OpenSSL on your system.
+
+2. Downgrade pyOpeSSL or install missing modules.
+
+a. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
 ```
 sudo apt-get install openssl-dev python-pip
 sudo pip -U install setuptools pip pyopenssl==0.13.1`
 ```
 
-2. Install the Python cryptography module (PITA, Does not work on all platforms)
+b. Install the Python cryptography module (PITA, Does not work on all platforms)
 This will build and install all of the packages needed to use pyOpenSSL from SickRage:
 ```
 sudo apt-get install build-essential python-pip python-dev libffi-dev libssl-dev
@@ -30,7 +35,7 @@ wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo
 sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ```
 
-3. Upgrade Python to 2.7.9
+c. Upgrade Python to 2.7.9
 
 ### Why don't we just include the correct version of pyOpenSSL?
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
