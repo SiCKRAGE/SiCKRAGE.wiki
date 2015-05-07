@@ -19,7 +19,7 @@ ___
 
 1. Make sure you have OpenSSL 1.0.1. Check with `openssl version`. Google how to upgrade OpenSSL on your system.
 
-2. Downgrade pyOpeSSL or install missing modules.
+2. Downgrade pyOpenSSL or install missing modules.
 
 a. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
 ```
