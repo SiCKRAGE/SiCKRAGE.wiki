@@ -21,10 +21,10 @@ ___
 
 2. Downgrade pyOpenSSL or install missing modules.
 
-a. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms)
+a. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms with apt)
 ```
-sudo apt-get install openssl-dev python-pip
-sudo pip -U install setuptools pip pyopenssl==0.13.1`
+sudo apt-get install --reinstall build-essential python-pip python-dev libssl-dev libffi-dev
+sudo pip2.7 install -U setuptools pip pyasn1 ndg-httpsclient pyopenssl==0.13.1
 ```
 
 b. Install the Python cryptography module (PITA, Does not work on all platforms)
