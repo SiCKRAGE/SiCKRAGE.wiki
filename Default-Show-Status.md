@@ -1,4 +1,4 @@
-New episodes getting set to skipped/ignored and don't know why?
+New episodes getting set to skipped/ignored and don't know why?<br/>
 Nothing new downloading?
 
 This is due to a fix for a very old bug in SickRage recently.
