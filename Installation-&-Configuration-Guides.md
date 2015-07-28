@@ -14,8 +14,11 @@ Sickrage can be installed on many different OS systems. Below you will find guid
 Synology : 
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
 
-Windwos : 
+Windows : 
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
+
+System Service on All Windows Versions
+http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
 
 Windows System Service v2
 http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
