@@ -1,4 +1,4 @@
-** This page try's to answer the most commonly asked questions.
+**This page try's to answer the most commonly asked questions.**
 
 Q: I have problems with speciual characters (é etc.) What can i do.?
 A: Its always a good idea to make sure your using UTF-8 locale's to avoid unicode decoding issues so please  perform the following commands if your using a unix operating system
