@@ -17,6 +17,9 @@ http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
 Windwos : 
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
 
+Windows System Service v2
+http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
+
 Mac : 
 http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
 
