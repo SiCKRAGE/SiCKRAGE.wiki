@@ -1,4 +1,4 @@
-** Banners and posters for TVRage shows. **
+**Banners and posters for TVRage shows.**
 
 If you add a show with TVRage you will discover that there are probably no banners of posters. Instead a default Sickrage image is shown. This is because TVRage doesn't support banners/posters as TheTVDB does.
 However it is possible to add banners/posters manually.
