@@ -1,13 +1,13 @@
-** Installation & Configuration Guides
+**Installation & Configuration Guides**
 
-** Configuration Guides
+**Configuration Guides**
 
 New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
 
 Configuration guide for SickRage 
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
-** Installation Guides
+**Installation Guides**
 
 Sickrage can be installed on many different OS systems. Below you will find guides for many of them.
 
