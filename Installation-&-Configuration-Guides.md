@@ -1,0 +1,41 @@
+** Installation & Configuration Guides
+
+** Configuration Guides
+
+New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
+
+Configuration guide for SickRage 
+http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
+
+** Installation Guides
+
+Sickrage can be installed on many different OS systems. Below you will find guides for many of them.
+
+Synology : 
+http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
+
+Windwos : 
+http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
+
+Mac : 
+http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
+
+Debian/Ubuntu 14.04 with Upstart : 
+http://www.htpcguides.com/install-sickrage-ubuntu-14-04/
+
+Debian/Ubuntu with init.d script : 
+https://sickrage.tv/forums/forum/help-support/general-support/6013-sickrage-ubuntu-install-guide
+
+Debian/Ubuntu 15.x with systemd : 
+http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
+
+Ubuntu Vivid Vervet 15.x and Later
+http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
+
+Raspberry Pi : 
+http://www.htpcguides.com/install-sickrage-raspberry-pi-usenet-torrent-tv/
+
+Reverse Proxy with Nginx on Linux: 
+http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/
+
+We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
