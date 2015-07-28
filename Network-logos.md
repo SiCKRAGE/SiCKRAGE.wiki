@@ -1,17 +1,17 @@
-** What are network logos.?
+**What are network logos.?**
 
 Network logos show a picture instead of a plain text name in the show overview page of Sickrage. 
 
-** How does SickRage receive those names.?
+**How does SickRage receive those names.?**
 
 The names are automatically provided by the indexers TVDB and TVRage.
 In case there are errors in the name please report them to one of the above indexers.
 
-** Where are the logos located in Sickrage.? 
+**Where are the logos located in Sickrage.?**
 
 They are located under : /SickBeard/gui/slick/images/network
 
-** How to add network logos for SickRage.?
+**How to add network logos for SickRage.?**
 
 First you need to get your hands on a logo for that particular network. Google is your best friend here.
 Once that is done use Paint.net or similar program to edit the image.
