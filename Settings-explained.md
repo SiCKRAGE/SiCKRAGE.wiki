@@ -94,6 +94,35 @@ Use forced priority
 **Torrent Search**
 Search torrents
 
+**Search Providers**
+Provider Priorities
+**Provider Options**
+Configure provider:
+URL:
+API key:
+Enable daily searches
+Enable backlog searches
+Season search fallback
+Season search mode
+
+**Configure Custom Newznab Providers**
+Select provider:
+Provider name:
+Site URL:
+API key:
+Newznab search categories:
+
+**Subtitles Search**
+Search Subtitles
+Subtitle Languages
+Subtitle Directory
+Subtitle Find Frequency
+Subtitles History
+Subtitles Multi-Language
+Embedded Subtitles
+Extra Scripts
+**Subtitle Plugins**
+
 
 
 
