@@ -4,10 +4,15 @@ Here you find more detailed information about SickRage's settings.
 
 **Misc**
 `Default Indexer Language`
+With this setting you set the default language that needs to be used for your shows and metadata. Note: not for subtitles.!
 `Launch browser`
+Automatically opens the SickRage webpage on startup. 
 `Initial page`
+Select the default page that SickRage needs to open when you access the website.
 `When to update shows`
+You can manually set the time at witch SickRage updates/refreshes the shows information in the database. Best to use a time at night.
 `Update shows on startup`
+
 `Update shows on snatch`
 `Send to trash for actions`
 `Log file folder location`
