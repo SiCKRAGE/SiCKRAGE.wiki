@@ -98,7 +98,7 @@ Only shutdown when restarting SR. Only select this when you have external softwa
 `Encrypt passwords`
 Lets you encrypt passwords in your config.ini file. Make sure the password only contains ASCII characters.
 `Unprotected calendar`
-By default the calander is protected. This options disabels the protection so that an third party app can acces it. (like Google Calendar)
+By default the calendar is protected. This options disables the protection so that an third party app can access it. (like Google Calendar)
 `Proxy host`
 Let you set a Proxy to use with SickRage.
 `Default deleted episode status:`
