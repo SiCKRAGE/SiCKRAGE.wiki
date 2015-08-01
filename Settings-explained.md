@@ -65,14 +65,25 @@ Lets you set the timezone. Display dates and times in either your timezone or th
 
 **Web Interface**
 `API key`
+The API key is used by external apps like download clients to communicate with SickRage. Generate a key and add it to your preferred app.
 `HTTP logs`
+This enables logs from the internal Tornado web server. Let this be disabled unless ask to enable.
 `HTTP username`
+You can set a username and pasword when opening the SickRage website.
 `HTTP password`
+You can set a username and pasword when opening the SickRage website.
 `HTTP port`
+The port on witch SickRage accepts http connections. Make sure no other application uses this port.! 
 `Listen on IPv6`
+Enable ipv6 support and attempt binding to any available IPv6 address.
 `Enable HTTPS`
+lets you enable HTTPS for secure connections.
+`HTTPS certificate`
+file name or path to HTTPS certificate
+`HTTPS key`
+file name or path to HTTPS key
 `Reverse proxy headers`
-
+?
 **Advanced Settings**
 `CPU throttling:`
 `Anonymous redirect`
