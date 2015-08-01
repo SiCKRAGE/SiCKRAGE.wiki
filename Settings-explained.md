@@ -106,11 +106,17 @@ Lets you set the default status of shows that have been deleted or have already 
 
 **GitHub** 
 `Branch version:`
+This shows the Sickrage versions you can select. Master branch is the default and the Develop branch is hidden, and can only be access if a GitHub account is added. However end-users should always use Master and only switch to Develop if asked.
 `GitHub username`
+Here you can add your GitHub username.
 `GitHub password`
+Here you can add your GitHub password.
 `GitHub remote for branch`
+default:origin. Access repo configured remotes (save then refresh browser)
 `Git executable path`
+only needed if OS is unable to locate git from env
 `Git reset`
+Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.
 
 **Search Settings**
 **Episode Search**
