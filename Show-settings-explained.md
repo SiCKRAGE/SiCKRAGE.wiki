@@ -12,20 +12,20 @@
 **Edit Button**  
 
 `Location:`  
-Scene Exception:`  
-Quality:`  
-Default Episode Status:`  
-Info Language:`  
-Flatten files (no folders):`  
-Paused:`  
-Subtitles:`  
-Scene Numbering:`  
-Air by date:`  
-Sports:`  
-Anime:`  
-DVD Order:`  
-Archive on first match:`  
-Ignored Words:`  
-Required Words:`  
+`Scene Exception:`  
+`Quality:`  
+`Default Episode Status:`  
+`Info Language:`  
+`Flatten files (no folders):`  
+`Paused:`  
+`Subtitles:`  
+`Scene Numbering:`  
+`Air by date:`  
+`Sports:`  
+`Anime:`  
+`DVD Order:`  
+`Archive on first match:`  
+`Ignored Words:`  
+`Required Words:`  
 
 
