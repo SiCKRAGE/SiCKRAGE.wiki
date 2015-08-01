@@ -23,8 +23,46 @@ Automatically update
 Check the server every*
 Notify on software update
 
+**User Interface (Options for visual appearance.)**
+Display theme
+Show all seasons
+Sort with "The", "A", "An"
+Filter Row
+Missed episodes range
+Display fuzzy dates
+Date style:
+Time style:
+Timezone:
+Download url
 
+**Web Interface**
+API key
+HTTP logs
+HTTP username
+HTTP password
+HTTP port
+Listen on IPv6
+Enable HTTPS
+Reverse proxy headers
 
+**Advanced Settings**
+CPU throttling:
+Anonymous redirect
+Enable debug
+Verify SSL Certs
+No Restart
+Encrypt passwords
+Unprotected calendar
+Proxy host
+Default deleted episode status:
+
+**GitHub** 
+Branch version:
+GitHub username
+GitHub password
+GitHub remote for branch
+Git executable path
+Git reset
 
 
 
