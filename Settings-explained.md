@@ -33,21 +33,35 @@ You can add, edit, delete and set a default folder.
 
 **Updates**
 `Check software updates`
+Lets SickRage check if there are new updates on startup, and at a specific time interval. It updates are available you will see a notification on top of your SickRage page. There you can update and check what changes where made.
 `Automatically update`
+Automatically approves updates and installs them.
 `Check the server every*`
+Lets you set the time interval for update checks. Once a day is advised to make sure you get the latest bug-fixes.
 `Notify on software update`
+Let SickRage sent a notification for the update to all notifiers that you have configured/enabled.
 
 **User Interface (Options for visual appearance.)**
 `Display theme`
+Currently there are 2 themes to chose from. The Dark and Light theme. Chose the theme of your preference.
 `Show all seasons`
+Allows you to collapse past/aired seasons on a shows page. This can be handy for shows that run for many years and you just need to see the recent season expanded. 
 `Sort with "The", "A", "An"`
+When sorting the show list on name, you can chose to remove "The", "A", "An" from the name. Personal preference.
 `Filter Row`
+Lets you set a filter option on the show list. So you can filter shows.
 `Missed episodes range`
+Set the range in days of the missed episodes in the Coming Episode page
 `Display fuzzy dates`
+move absolute dates into tooltips and display e.g. "Last Thu", "On Tue"
 `Date style:`
+Lets you chose the Date style for how a date should be shown.  yyyy-mm-dd thusday-mm-yy etc.
 `Time style:`
+Use AM/PM time or 24hr.
 `Timezone:`
+Lets you set the timezone. Display dates and times in either your timezone or the shows network timezone
 `Download url`
+?
 
 **Web Interface**
 `API key`
