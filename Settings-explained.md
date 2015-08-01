@@ -12,13 +12,19 @@ Select the default page that SickRage needs to open when you access the website.
 `When to update shows`
 You can manually set a time at witch SickRage updates/refreshes the shows information from the indexers. 9airdates etc.) Best to use a time at night when the device is idle.
 `Update shows on startup`
-Should SickRage update/refresh the shows information from the indexers on startup.? Enabling will slowdown the startup.! This option is mainly use-full if you use a device that is not running 24 hours a day. This ensures you have the latest show data on startup.
+Should SickRage update/refresh the shows information from the indexers on startup.? Enabling will slowdown the startup.! This option is mainly use-full if you use a device that is not running 24 hours a day. This than ensures you have the latest show data on startup.
 `Update shows on snatch`
+Lers SickRage update the shows data when an episode is snached.
 `Send to trash for actions`
+This option lets SickRage move the files to a recicle bin instead of the normal perminant delete. Note doesnt work on all Operating Systems.
 `Log file folder location`
+Lets you set a custom location for the log file. Also can be handy if you use a NAS to store the log on a usb stick. That allows the disks to go into standby and spin down.
 `Number of Log files saved`
+Lets you set he number of log files that are stored before deleted.
 `Size of Log files saved`
+Lets you set the size of the individual log files. Set the seize to your individual needs.
 `Use initial indexer set to`
+
 `Timeout show indexer at`
 `Show root directories`
 
