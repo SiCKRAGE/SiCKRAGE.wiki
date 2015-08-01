@@ -4,7 +4,7 @@
 `Edit`  
 `Pause`  
 `Remove`  
-`Re-Scan`
+`Re-Scan`  
 `Force-Full Update`  
 `Prieview Rename`  
 `Download Subtitles`  
