@@ -86,14 +86,23 @@ file name or path to HTTPS key
 ?
 **Advanced Settings**
 `CPU throttling:`
+Lets you control the CPU usage. Can be handy on low powered devices.Note : High is lower and Low is higher CPU use.
 `Anonymous redirect`
+Lets you set backlink protection via anonymizer service when opening a link.
 `Enable debug`
+Lets you enable debug logs. This give you more log information than normal.is A requirement for troubleshooting if you encounter an error/bug. 
 `Verify SSL Certs`
+This feature enables the verification of SSL certificates for HTTPS etc.. This should only be disabled in case of SSL errors or for testing. But first check if you have installed pyton correctly with pyopenssl and cryptology.
 `No Restart`
+Only shutdown when restarting SR. Only select this when you have external software restarting SR automatically when it stops (like FireDaemon)
 `Encrypt passwords`
+Lets you encrypt passwords in your config.ini file. Make sure the password only contains ASCII characters.
 `Unprotected calendar`
+By default the calander is protected. This options disabels the protection so that an third party app can acces it. (like Google Calendar)
 `Proxy host`
+Let you set a Proxy to use with SickRage.
 `Default deleted episode status:`
+Lets you set the default status of shows that have been deleted or have already been aired and not found in the folder.
 
 **GitHub** 
 `Branch version:`
