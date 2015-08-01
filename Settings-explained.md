@@ -123,6 +123,33 @@ Embedded Subtitles
 Extra Scripts
 **Subtitle Plugins**
 
+**Post Processing**
+TV Download Dir
+Process Episode Method:
+Delete RAR contents
+Skip Remove Detection
+Extra Scripts
+Move Associated Files
+Sync File Extensions
+Postpone post processing
+Rename .nfo file
+Rename Episodes
+Change File Date
+Scan and Process
+Don't delete empty folders 
+Auto Post-Processing Frequency
+Unpack
+Use Failed Downloads
+Delete Failed
+
+**Episode Naming**
+Name Pattern:
+Multi-Episode Style:
+Strip Show Year
+Custom Air-By-Date
+Custom Sports
+Custom Anime
+**Metadata**
 
 
 
