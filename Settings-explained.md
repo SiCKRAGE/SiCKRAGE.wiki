@@ -3,7 +3,7 @@ Here you find more detailed information about SickRage's settings.
 **General**  
 
 **Misc**  
-`Default Indexer Language`
+`Default Indexer Language`  
 With this setting you set the default language that needs to be used for your shows and metadata. Note: not for subtitles.!  
 `Launch browser`  
 Automatically opens the SickRage web page on startup.  
@@ -41,169 +41,169 @@ Lets you set the time interval for update checks. Once a day is advised to make 
 `Notify on software update`  
 Let SickRage sent a notification for the update to all notifiers that you have configured/enabled.  
 
-**User Interface (Options for visual appearance.)**
-`Display theme`
-Currently there are 2 themes to chose from. The Dark and Light theme. Chose the theme of your preference.
-`Show all seasons`
-Allows you to collapse past/aired seasons on a shows page. This can be handy for shows that run for many years and you just need to see the recent season expanded. 
-`Sort with "The", "A", "An"`
-When sorting the show list on name, you can chose to remove "The", "A", "An" from the name. Personal preference.
-`Filter Row`
-Lets you set a filter option on the show list. So you can filter shows.
-`Missed episodes range`
-Set the range in days of the missed episodes in the Coming Episode page
-`Display fuzzy dates`
-move absolute dates into tooltips and display e.g. "Last Thu", "On Tue"
-`Date style:`
-Lets you chose the Date style for how a date should be shown.  yyyy-mm-dd thusday-mm-yy etc.
-`Time style:`
-Use AM/PM time or 24hr.
-`Timezone:`
-Lets you set the timezone. Display dates and times in either your timezone or the shows network timezone
-`Download url`
+**User Interface (Options for visual appearance.)**  
+`Display theme`  
+Currently there are 2 themes to chose from. The Dark and Light theme. Chose the theme of your preference.  
+`Show all seasons`  
+Allows you to collapse past/aired seasons on a shows page. This can be handy for shows that run for many years and you just need to see the recent season expanded.  
+`Sort with "The", "A", "An"`  
+When sorting the show list on name, you can chose to remove "The", "A", "An" from the name. Personal preference.  
+`Filter Row`  
+Lets you set a filter option on the show list. So you can filter shows.  
+`Missed episodes range`  
+Set the range in days of the missed episodes in the Coming Episode page  
+`Display fuzzy dates`  
+move absolute dates into tooltips and display e.g. "Last Thu", "On Tue"  
+`Date style:`  
+Lets you chose the Date style for how a date should be shown.  yyyy-mm-dd thusday-mm-yy etc.  
+`Time style:`  
+Use AM/PM time or 24hr.  
+`Timezone:`  
+Lets you set the timezone. Display dates and times in either your timezone or the shows network timezone  
+`Download url`  
 ?
 
-**Web Interface**
-`API key`
-The API key is used by external apps like download clients to communicate with SickRage. Generate a key and add it to your preferred app.
-`HTTP logs`
-This enables logs from the internal Tornado web server. Let this be disabled unless ask to enable.
-`HTTP username`
-You can set a username and pasword when opening the SickRage website.
-`HTTP password`
-You can set a username and pasword when opening the SickRage website.
-`HTTP port`
-The port on witch SickRage accepts http connections. Make sure no other application uses this port.! 
-`Listen on IPv6`
-Enable ipv6 support and attempt binding to any available IPv6 address.
-`Enable HTTPS`
-lets you enable HTTPS for secure connections.
-`HTTPS certificate`
-file name or path to HTTPS certificate
-`HTTPS key`
-file name or path to HTTPS key
-`Reverse proxy headers`
-?
-**Advanced Settings**
-`CPU throttling:`
-Lets you control the CPU usage. Can be handy on low powered devices.Note : High is lower and Low is higher CPU use.
-`Anonymous redirect`
-Lets you set backlink protection via anonymizer service when opening a link.
-`Enable debug`
-Lets you enable debug logs. This give you more log information than normal.is A requirement for troubleshooting if you encounter an error/bug. 
-`Verify SSL Certs`
-This feature enables the verification of SSL certificates for HTTPS etc.. This should only be disabled in case of SSL errors or for testing. But first check if you have installed pyton correctly with pyopenssl and cryptology.
-`No Restart`
-Only shutdown when restarting SR. Only select this when you have external software restarting SR automatically when it stops (like FireDaemon)
-`Encrypt passwords`
-Lets you encrypt passwords in your config.ini file. Make sure the password only contains ASCII characters.
-`Unprotected calendar`
-By default the calendar is protected. This options disables the protection so that an third party app can access it. (like Google Calendar)
-`Proxy host`
-Let you set a Proxy to use with SickRage.
-`Default deleted episode status:`
-Lets you set the default status of shows that have been deleted or have already been aired and not found in the folder.
+**Web Interface**  
+`API key`  
+The API key is used by external apps like download clients to communicate with SickRage. Generate a key and add it to your preferred app.  
+`HTTP logs`  
+This enables logs from the internal Tornado web server. Let this be disabled unless ask to enable.  
+`HTTP username`  
+You can set a username and pasword when opening the SickRage website.  
+`HTTP password`  
+You can set a username and pasword when opening the SickRage website.  
+`HTTP port`  
+The port on witch SickRage accepts http connections. Make sure no other application uses this port.!  
+`Listen on IPv6`  
+Enable ipv6 support and attempt binding to any available IPv6 address.  
+`Enable HTTPS`  
+lets you enable HTTPS for secure connections.  
+`HTTPS certificate`  
+file name or path to HTTPS certificate  
+`HTTPS key`  
+file name or path to HTTPS key  
+`Reverse proxy headers`  
+?  
+**Advanced Settings**  
+`CPU throttling:`  
+Lets you control the CPU usage. Can be handy on low powered devices.Note : High is lower and Low is higher CPU use.  
+`Anonymous redirect`  
+Lets you set backlink protection via anonymizer service when opening a link.  
+`Enable debug`  
+Lets you enable debug logs. This give you more log information than normal.is A requirement for troubleshooting if you encounter an error/bug.  
+`Verify SSL Certs`  
+This feature enables the verification of SSL certificates for HTTPS etc.. This should only be disabled in case of SSL errors or for testing. But first check if you have installed pyton correctly with pyopenssl and cryptology.  
+`No Restart`  
+Only shutdown when restarting SR. Only select this when you have external software restarting SR automatically when it stops (like FireDaemon)  
+`Encrypt passwords`  
+Lets you encrypt passwords in your config.ini file. Make sure the password only contains ASCII characters.  
+`Unprotected calendar`  
+By default the calendar is protected. This options disables the protection so that an third party app can access it. (like Google Calendar)  
+`Proxy host`  
+Let you set a Proxy to use with SickRage.  
+`Default deleted episode status:`  
+Lets you set the default status of shows that have been deleted or have already been aired and not found in the folder.  
 
-**GitHub** 
-`Branch version:`
-This shows the Sickrage versions you can select. Master branch is the default and the Develop branch is hidden, and can only be access if a GitHub account is added. However end-users should always use Master and only switch to Develop if asked.
-`GitHub username`
-Here you can add your GitHub username.
-`GitHub password`
-Here you can add your GitHub password.
-`GitHub remote for branch`
-default:origin. Access repo configured remotes (save then refresh browser)
-`Git executable path`
-only needed if OS is unable to locate git from env
-`Git reset`
-Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.
+**GitHub**  
+`Branch version:`  
+This shows the Sickrage versions you can select. Master branch is the default and the Develop branch is hidden, and can only be access if a GitHub account is added. However end-users should always use Master and only switch to Develop if asked.  
+`GitHub username`  
+Here you can add your GitHub username.  
+`GitHub password`  
+Here you can add your GitHub password.  
+`GitHub remote for branch`  
+default:origin. Access repo configured remotes (save then refresh browser)  
+`Git executable path`  
+only needed if OS is unable to locate git from env  
+`Git reset`  
+Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.  
 
-**Search Settings**
-**Episode Search**
-`Randomize Providers`
-`Download propers`
-`Check propers every:`
-`Backlog search frequency`
-`Daily search frequency`
-`Usenet retention`
-`Ignore words`
-`Require words`
-`Allow high priority`
-`Daily search on startup`
-`Run backlog on startup`
-`Use Failed Downloads`
-`Delete Failed`
+**Search Settings**  
+**Episode Search**  
+`Randomize Providers`  
+`Download propers`  
+`Check propers every:`  
+`Backlog search frequency`  
+`Daily search frequency`  
+`Usenet retention`  
+`Ignore words`  
+`Require words`  
+`Allow high priority`  
+`Daily search on startup`  
+`Run backlog on startup`  
+`Use Failed Downloads`  
+`Delete Failed`  
 
-**NZB Search**
-`Search NZBs`
-`Send .nzb files to:`
-`SABnzbd server URL`
-`SABnzbd username`
-`SABnzbd password`
-`SABnzbd API key`
-`Use SABnzbd category`
-`Use SABnzbd category for anime`
-`Use forced priority`
+**NZB Search**  
+`Search NZBs`  
+`Send .nzb files to:`  
+`SABnzbd server URL`  
+`SABnzbd username`  
+`SABnzbd password`  
+`SABnzbd API key`  
+`Use SABnzbd category`  
+`Use SABnzbd category for anime`  
+`Use forced priority`  
 
-**Torrent Search**
-`Search torrents`
+**Torrent Search**  
+`Search torrents`  
 
-**Search Providers**
-`Provider Priorities`
-**Provider Options**
-Configure provider:
-`URL:`
-`API key:`
-`Enable daily searches`
-`Enable backlog searches`
-`Season search fallback`
-`Season search mode`
+**Search Providers**  
+`Provider Priorities`  
+**Provider Options**  
+Configure provider:  
+`URL:`  
+`API key:`  
+`Enable daily searches`  
+`Enable backlog searches`  
+`Season search fallback`  
+`Season search mode`  
 
-**Configure Custom Newznab Providers**
-`Select provider:`
-`Provider name:`
-`Site URL:`
-`API key:`
-`Newznab search categories:`
+**Configure Custom Newznab Providers**  
+`Select provider:`  
+`Provider name:`  
+`Site URL:`  
+`API key:`  
+`Newznab search categories:`  
 
-**Subtitles Search**
-`Search Subtitles`
-`Subtitle Languages`
-`Subtitle Directory`
-`Subtitle Find Frequency`
-`Subtitles History`
-`Subtitles Multi-Language`
-`Embedded Subtitles`
-`Extra Scripts`
-**Subtitle Plugins**
+**Subtitles Search**  
+`Search Subtitles`  
+`Subtitle Languages`  
+`Subtitle Directory`  
+`Subtitle Find Frequency`  
+`Subtitles History`  
+`Subtitles Multi-Language`  
+`Embedded Subtitles`  
+`Extra Scripts`  
+**Subtitle Plugins**  
 
-**Post Processing**
-`TV Download Dir`
-`Process Episode Method:`
-`Delete RAR contents`
-`Skip Remove Detection`
-`Extra Scripts`
-`Move Associated Files`
-`Sync File Extensions`
-`Postpone post processing`
-`Rename .nfo file`
-`Rename Episodes`
-`Change File Date`
-`Scan and Process`
-`Don't delete empty folders `
-`Auto Post-Processing Frequency`
-`Unpack`
-`Use Failed Downloads`
-`Delete Failed`
+**Post Processing**  
+`TV Download Dir`  
+`Process Episode Method:`  
+`Delete RAR contents`  
+`Skip Remove Detection`  
+`Extra Scripts`  
+`Move Associated Files`  
+`Sync File Extensions`  
+`Postpone post processing`  
+`Rename .nfo file`  
+`Rename Episodes`  
+`Change File Date`  
+`Scan and Process`  
+`Don't delete empty folders `  
+`Auto Post-Processing Frequency`  
+`Unpack`  
+`Use Failed Downloads`  
+`Delete Failed`  
 
-**Episode Naming**
-`Name Pattern:`
-`Multi-Episode Style:`
-`Strip Show Year`
-`Custom Air-By-Date`
-`Custom Sports`
-`Custom Anime`
-**Metadata**
+**Episode Naming**  
+`Name Pattern:`  
+`Multi-Episode Style:`  
+`Strip Show Year`  
+`Custom Air-By-Date`  
+`Custom Sports`  
+`Custom Anime`  
+**Metadata**  
 
 
 
