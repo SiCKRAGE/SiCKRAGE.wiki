@@ -64,5 +64,41 @@ GitHub remote for branch
 Git executable path
 Git reset
 
+**Search Settings**
+**Episode Search**
+Randomize Providers
+Download propers
+Check propers every:
+Backlog search frequency
+Daily search frequency
+Usenet retention
+Ignore words
+Require words
+Allow high priority
+Daily search on startup
+Run backlog on startup
+Use Failed Downloads
+Delete Failed
+
+**NZB Search**
+Search NZBs
+Send .nzb files to:
+SABnzbd server URL
+SABnzbd username
+SABnzbd password
+SABnzbd API key
+Use SABnzbd category
+Use SABnzbd category for anime
+Use forced priority
+
+**Torrent Search**
+Search torrents
+
+
+
+
+
+
+
 
 
