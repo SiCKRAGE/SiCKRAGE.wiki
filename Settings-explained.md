@@ -3,7 +3,7 @@ Here you find more detailed information about SickRage's settings.
 **General**  
 
 **Misc**  
-`Default Indexer Language`  
+`Default Indexer Language`
 With this setting you set the default language that needs to be used for your shows and metadata. Note: not for subtitles.!  
 `Launch browser`  
 Automatically opens the SickRage web page on startup.  
