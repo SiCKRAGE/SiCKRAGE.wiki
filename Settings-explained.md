@@ -18,137 +18,137 @@ Here you find more detailed information about SickRage's settings.
 `Show root directories`
 
 **Updates**
-Check software updates
-Automatically update
-Check the server every*
-Notify on software update
+`Check software updates`
+`Automatically update`
+`Check the server every*`
+`Notify on software update`
 
 **User Interface (Options for visual appearance.)**
-Display theme
-Show all seasons
-Sort with "The", "A", "An"
-Filter Row
-Missed episodes range
-Display fuzzy dates
-Date style:
-Time style:
-Timezone:
-Download url
+`Display theme`
+`Show all seasons`
+`Sort with "The", "A", "An"`
+`Filter Row`
+`Missed episodes range`
+`Display fuzzy dates`
+`Date style:`
+`Time style:`
+`Timezone:`
+`Download url`
 
 **Web Interface**
-API key
-HTTP logs
-HTTP username
-HTTP password
-HTTP port
-Listen on IPv6
-Enable HTTPS
-Reverse proxy headers
+`API key`
+`HTTP logs`
+`HTTP username`
+`HTTP password`
+`HTTP port`
+`Listen on IPv6`
+`Enable HTTPS`
+`Reverse proxy headers`
 
 **Advanced Settings**
-CPU throttling:
-Anonymous redirect
-Enable debug
-Verify SSL Certs
-No Restart
-Encrypt passwords
-Unprotected calendar
-Proxy host
-Default deleted episode status:
+`CPU throttling:`
+`Anonymous redirect`
+`Enable debug`
+`Verify SSL Certs`
+`No Restart`
+`Encrypt passwords`
+`Unprotected calendar`
+`Proxy host`
+`Default deleted episode status:`
 
 **GitHub** 
-Branch version:
-GitHub username
-GitHub password
-GitHub remote for branch
-Git executable path
-Git reset
+`Branch version:`
+`GitHub username`
+`GitHub password`
+`GitHub remote for branch`
+`Git executable path`
+`Git reset`
 
 **Search Settings**
 **Episode Search**
-Randomize Providers
-Download propers
-Check propers every:
-Backlog search frequency
-Daily search frequency
-Usenet retention
-Ignore words
-Require words
-Allow high priority
-Daily search on startup
-Run backlog on startup
-Use Failed Downloads
-Delete Failed
+`Randomize Providers`
+`Download propers`
+`Check propers every:`
+`Backlog search frequency`
+`Daily search frequency`
+`Usenet retention`
+`Ignore words`
+`Require words`
+`Allow high priority`
+`Daily search on startup`
+`Run backlog on startup`
+`Use Failed Downloads`
+`Delete Failed`
 
 **NZB Search**
-Search NZBs
-Send .nzb files to:
-SABnzbd server URL
-SABnzbd username
-SABnzbd password
-SABnzbd API key
-Use SABnzbd category
-Use SABnzbd category for anime
-Use forced priority
+`Search NZBs`
+`Send .nzb files to:`
+`SABnzbd server URL`
+`SABnzbd username`
+`SABnzbd password`
+`SABnzbd API key`
+`Use SABnzbd category`
+`Use SABnzbd category for anime`
+`Use forced priority`
 
 **Torrent Search**
-Search torrents
+`Search torrents`
 
 **Search Providers**
-Provider Priorities
+`Provider Priorities`
 **Provider Options**
 Configure provider:
-URL:
-API key:
-Enable daily searches
-Enable backlog searches
-Season search fallback
-Season search mode
+`URL:`
+`API key:`
+`Enable daily searches`
+`Enable backlog searches`
+`Season search fallback`
+`Season search mode`
 
 **Configure Custom Newznab Providers**
-Select provider:
-Provider name:
-Site URL:
-API key:
-Newznab search categories:
+`Select provider:`
+`Provider name:`
+`Site URL:`
+`API key:`
+`Newznab search categories:`
 
 **Subtitles Search**
-Search Subtitles
-Subtitle Languages
-Subtitle Directory
-Subtitle Find Frequency
-Subtitles History
-Subtitles Multi-Language
-Embedded Subtitles
-Extra Scripts
+`Search Subtitles`
+`Subtitle Languages`
+`Subtitle Directory`
+`Subtitle Find Frequency`
+`Subtitles History`
+`Subtitles Multi-Language`
+`Embedded Subtitles`
+`Extra Scripts`
 **Subtitle Plugins**
 
 **Post Processing**
-TV Download Dir
-Process Episode Method:
-Delete RAR contents
-Skip Remove Detection
-Extra Scripts
-Move Associated Files
-Sync File Extensions
-Postpone post processing
-Rename .nfo file
-Rename Episodes
-Change File Date
-Scan and Process
-Don't delete empty folders 
-Auto Post-Processing Frequency
-Unpack
-Use Failed Downloads
-Delete Failed
+`TV Download Dir`
+`Process Episode Method:`
+`Delete RAR contents`
+`Skip Remove Detection`
+`Extra Scripts`
+`Move Associated Files`
+`Sync File Extensions`
+`Postpone post processing`
+`Rename .nfo file`
+`Rename Episodes`
+`Change File Date`
+`Scan and Process`
+`Don't delete empty folders `
+`Auto Post-Processing Frequency`
+`Unpack`
+`Use Failed Downloads`
+`Delete Failed`
 
 **Episode Naming**
-Name Pattern:
-Multi-Episode Style:
-Strip Show Year
-Custom Air-By-Date
-Custom Sports
-Custom Anime
+`Name Pattern:`
+`Multi-Episode Style:`
+`Strip Show Year`
+`Custom Air-By-Date`
+`Custom Sports`
+`Custom Anime`
 **Metadata**
 
 
