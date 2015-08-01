@@ -1,4 +1,4 @@
-** Show overview settings :**  
+**Show overview settings:**  
 
 **Buttons**  
 `Edit`  
