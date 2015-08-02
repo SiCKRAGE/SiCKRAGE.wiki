@@ -1,5 +1,7 @@
 **Show overview settings:**  
 
+SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.  
+
 **Buttons**  
 1 `Edit`  
 Opens the edit section of the show. Here you can specify your settings for this show.  
@@ -26,8 +28,12 @@ Lets you quick jump to the selected season.
 Summery of the show. This includes  : Name,IMDB score, production country/year, links to indexer/IMDB/XEM, genre, Quality, airtime, Show Status, default EP Status, file path, Scene Name, Size. 
 11 `Setting overview`  
 Gives a quick overview of the most important settings that are in use for the show.  
-12
-
+12 `Change selected episodes to:`  
+Lets you set individual episodes to your prefered status.  
+13 `Status checkboxes`  
+Lets you select what episodes should be showed with what status.   
+14 `select columns` 
+This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  
 
 **Edit Button**  
 
