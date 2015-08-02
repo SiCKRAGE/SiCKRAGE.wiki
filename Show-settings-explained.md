@@ -68,16 +68,17 @@ Lets you set the quality of the file that SickRage should download. See [Quality
 4  `Default Episode Status:`  
 Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) for more info.  
 5  `Info Language:`  
+Lets you set the default language for the show. Info, descriptions etc. Note, not subtitles.!  
 6  `Flatten files (no folders):`  
-7  `Paused:`  
-8  `Subtitles:`  
-9  `Scene Numbering:`  
-10 `Air by date:`  
-11 `Sports:`  
-12 `Anime:`  
-13 `DVD Order:`  
-14 `Archive on first match:`  
-15 `Ignored Words:`  
-16 `Required Words:`  
+7  `Paused:`  Lets you pause the show. Prevents shows from being downloaded.  
+8  `Subtitles:`  Enable or disable the automatic download of subtitles for this show.  
+9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.
+10 `Air by date:`  Select if the shows contains the airdate instead of the normal S01E01 format in the title.   
+11 `Sports:`  ?
+12 `Anime:`  Select if the show only contains an episode number instead of the normal S01E01 format in the title.  
+13 `DVD Order:`  ?  
+14 `Archive on first match:`  check this to have the episode archived after the first best match is found from your archive quality list.  
+15 `Ignored Words:`  All releases containing those words will be skipped.! Use with caution.!  Separate words with a comma, e.g. "word1,word2,word3"  
+16 `Required Words:`  All releases NOT containing those words will be skipped.! Use with caution.! Separate words with a comma, e.g. "word1,word2,word3"  
 
 ![show-edit](https://cloud.githubusercontent.com/assets/7928052/9025903/0968f136-3919-11e5-97ed-a064e493bd02.png)
