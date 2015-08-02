@@ -1,7 +1,7 @@
 **What are Scene exceptions.?**
 
 Scene exceptions are names that are used by the "scene" (release groups and unloaders of shows).
-Sometimes a show is called different by the indexer (Tvdb & TVRage) than the torrents/nzb's files.
+Sometimes a show is called different by the indexer (TheTVDB & TVRage) than the torrents/nzb's files.
 For example a show is called `Pawn Star$` on the indexer, but the uploaded files are named `Pawn Stars`
 When this is the case SickRage cant detect the torrents/nzb's files and they will be skipped. Than a a scene exception is the solution.
 
@@ -14,10 +14,11 @@ So when you have a show that requires a manual scene exception please submit a P
 
 **What is Scene numbering?**
 
-Sometimes release groups and uploaders use different episode numbers than an indexer like TVdb or TVRage does. When that happens Sickrage can have problems downloading the correct episode.
-To get around that problem there is the posibility to add Scene numbers.
-This can be done manually or automatically. The last is done with the help of thexem.de.
-If you take the show `Pawn Stars` as example http://thexem.de/xem/show/1759 you see that different episode numbers are used by the indexers, but that thexem.de renames/links them to the correct number so that SickRage find the episode.
-If there are problematic shows that use a different numbering scheme than please consider adding those on thexem.de so that other users can also profit from the change and dont need to manually add it locally. 
+Sometimes release groups and up-loaders use different episode numbers than an indexer like TVdb or TVRage does. When that happens Sickrage can have problems downloading the correct episode.
+To get around that problem there is the possibility to add Scene numbers.
+This can be done manually or automatically. For manually you need to enable the `Scene` column in the show page. To do that open the show and pres the `select collumn` button and select the `Scene` option. Now you will see a small field in front of every episode. Here you can manually add the scene number. 
+Automatic adding of scene numbers is done with the help of http://thexem.de
+If you take the show `Pawn Stars` as example http://thexem.de/xem/show/1759 you see that different episode numbers are used by the indexers, but that http://thexem.de renames/links them to the correct number so that SickRage find the episode.
+If there are problematic shows that use a different numbering scheme than please consider adding those on http://thexem.de so that other users can also profit from the change and dont need to manually add it locally. 
 
 
