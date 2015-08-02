@@ -33,9 +33,7 @@ Lets you set individual episodes to your prefered status.
 13 `Status checkboxes`  
 Lets you select what episodes should be showed with what status.   
 14 `select columns` 
-This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  
-
-**Columns**  
+This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc. The columns that can be set are:  
 `NFO`
 `TBN`
 `Episode`
