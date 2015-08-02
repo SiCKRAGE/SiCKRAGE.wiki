@@ -15,6 +15,7 @@ Sickrage can be installed on many different OS systems. Below you will find guid
 `Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
 http://www.crisi.ch/sickrage-on-synology-nas/  
+http://markvandersterren.nl/software/installeren-sickrage-op-windows-7/ (DUTCH!)   
 (Note, don't use sickbeard-custom anymore. Now there is an official SickRage Package on SynoCommunity.)
 
 `Windows:`  
