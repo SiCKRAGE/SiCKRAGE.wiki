@@ -2,7 +2,11 @@
 
 SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
-**Buttons**  (Reference the numbers to the picture below.)  
+
+
+##Buttons Info navigation and settings  
+(Reference the numbers to the picture below.)  
+
 1 `Edit`  
 Opens the edit section of the show. Here you can specify your settings for this show.  
 2 `Pause`  
@@ -17,8 +21,6 @@ Forces a full update of your shows data from the indexer. Replaces the old data 
 Opens the Preview Rename page. It allows you to see how the files will look like after the rename, if you have setup renaming in post-processing.  
 7 `Download Subtitles`  
 Starts an automatic search for missing subtitles for the show.  
-
-**Info navigation and settings**  
 8 `Change Show:`  
 This settling lets you quickly navigate between shows without returning to the main page.  
 9 `Display Specials`  
@@ -53,7 +55,9 @@ This lets you customize the columns of the seasons. You can add the seize column
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
 
-**Edit Button**  (Reference the numbers to the picture below.)  
+##Edit Button  
+
+(Reference the numbers to the picture below.)  
 
 1  `Location:`  
 2  `Scene Exception:`  
