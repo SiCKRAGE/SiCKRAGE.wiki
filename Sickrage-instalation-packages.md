@@ -19,6 +19,7 @@ http://www.asustor.com/apps/app_detail?id=210
 
 `D-Link NAS`  
 http://forums.dlink.com/index.php?topic=62238.0  
+http://dlink.vtverdohleb.org.ua/Add-On/  
 
 `archlinux`  
 https://aur.archlinux.org/packages/sickrage-git/  
