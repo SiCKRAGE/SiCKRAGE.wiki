@@ -4,8 +4,9 @@
 
 New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
 
-Configuration guide for SickRage:  
+Configuration guides for SickRage:  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
+
 
 ##Installation Guides
 
@@ -28,6 +29,9 @@ http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
 `Mac:`  
 http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
 
+`QNAP`  
+http://www.tweaking4all.com/home-theatre/sickrage-qnap/ (outdated!)  
+
 `Debian/Ubuntu 14.04 with Upstart:`  
 http://www.htpcguides.com/install-sickrage-ubuntu-14-04/
 
@@ -45,5 +49,14 @@ http://www.htpcguides.com/install-sickrage-raspberry-pi-usenet-torrent-tv/
 
 `Reverse Proxy with Nginx on Linux:`   
 http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/
+
+`XBian`  
+http://forum.xbian.org/thread-2650.html  
+
+`Centos`  
+https://registry.hub.docker.com/u/jervine/docker-centos-sickrage/  
+
+`WD`  
+http://community.wd.com/t5/WD-My-Cloud/APP-SickRage-v4-0-29-for-firmware-V4-06-2015/td-p/881741  
 
 We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
