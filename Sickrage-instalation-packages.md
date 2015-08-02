@@ -16,3 +16,15 @@ http://forum.thecus.com/viewtopic.php?f=36&t=8251&sid=57e7c66d5299e93828da9d0c0d
 
 `Asustor`  
 http://www.asustor.com/apps/app_detail?id=210   
+
+`D-Link NAS`  
+http://forums.dlink.com/index.php?topic=62238.0  
+
+`archlinux`  
+https://aur.archlinux.org/packages/sickrage-git/  
+
+`Geexbox`  
+http://download.openbricks.org/utilite/python-sickrage_4.0.22%2bgit-e6c4cfd65-1_armv7.opk  
+
+`amahi`  
+https://www.amahi.org/apps/sickrage  
