@@ -55,7 +55,7 @@ http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/
 http://forum.xbian.org/thread-2650.html  
 
 `Centos 7`  
-http://deviantengineer.com/2015/06/usenet-centos7/
+http://deviantengineer.com/2015/06/usenet-centos7/  
 https://registry.hub.docker.com/u/jervine/docker-centos-sickrage/  
 
 `WD`  
