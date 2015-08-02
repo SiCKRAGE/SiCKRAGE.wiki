@@ -37,20 +37,20 @@ Lets you set individual episodes to your preferred status.
 Lets you select what episodes should be showed with what status.   
 14 `select columns` 
 This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  The columns that can be set are:   
-`NFO`  Shows if a *.nfo is present for the episode in the folder.  
+`NFO`             Shows if a *.nfo is present for the episode in the folder.  
 `TBN`  
-`Episode`  Shows the episode number supplied by the indexer.  
-`Absolute`  Shows the Absolute supplied by the indexer. 
-`Scene`  Adds a field to manually enter a scene number.  
-`Scene Absolute`  Adds a field to manually enter a scene absolute number.
-`Name`  Shows the episode name supplied by the indexer.  
-`File name`  Shows the file name of the episode.  
-`Seize`  Shows the seize of the episode file.  
-`Airdate` Shows the airdate of the episode.  
+`Episode`         Shows the episode number supplied by the indexer.  
+`Absolute`        Shows the Absolute supplied by the indexer.  
+`Scene`           Adds a field to manually enter a scene number.  
+`Scene Absolute`  Adds a field to manually enter a scene absolute number.  
+`Name`            Shows the episode name supplied by the indexer.  
+`File name`       Shows the file name of the episode.  
+`Seize`           Shows the seize of the episode file.  
+`Airdate`         Shows the airdate of the episode.  
 `Download`  
-`Subtitles` Shows the subtitles that are downloaded with a small flag.  
-`Status` Shows the statuf of the episode. (wanted,skipped, downloaded HDTV etc.)  
-`Search`  By clicking on the search glass you can manually search for an episode.  
+`Subtitles`       Shows the subtitles that are downloaded with a small flag.  
+`Status`          Shows the status of the episode. (wanted,skipped, downloaded HDTV etc.)  
+`Search`          By clicking on the search glass you can manually search for an episode.  
 
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
@@ -60,9 +60,13 @@ This lets you customize the columns of the seasons. You can add the seize column
 (Reference the numbers to the picture below.)  
 
 1  `Location:`  
+Lets you set the location of the shows folder.  
 2  `Scene Exception:`  
+Lets you set and remove Scene Exceptions. See [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) for more info.  
 3  `Quality:`  
+Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://github.com/SiCKRAGETV/SickRage/wiki/Quality%20Settings) for more info.  
 4  `Default Episode Status:`  
+Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) for more info.  
 5  `Info Language:`  
 6  `Flatten files (no folders):`  
 7  `Paused:`  
