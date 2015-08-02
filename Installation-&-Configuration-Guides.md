@@ -4,7 +4,7 @@
 
 New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
 
-Configuration guide for SickRage 
+Configuration guide for SickRage:  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
 **Installation Guides**
