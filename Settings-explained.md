@@ -1,6 +1,6 @@
 Here you find more detailed information about SickRage's settings.
 
-**General**  
+##General  
 
 **Misc**  
 `Default Indexer Language`  
@@ -118,7 +118,8 @@ only needed if OS is unable to locate git from env
 `Git reset`  
 Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.  
 
-**Search Settings**  
+##Search Settings  
+
 **Episode Search**  
 `Randomize Providers`  
 `Download propers`  
@@ -148,7 +149,8 @@ Removes untracked files and performs a hard reset on git branch automatically to
 **Torrent Search**  
 `Search torrents`  
 
-**Search Providers**  
+##Search Providers  
+
 `Provider Priorities`  
 **Provider Options**  
 Configure provider:  
@@ -166,7 +168,7 @@ Configure provider:
 `API key:`  
 `Newznab search categories:`  
 
-**Subtitles Search**  
+##Subtitles Search  
 `Search Subtitles`  
 `Subtitle Languages`  
 `Subtitle Directory`  
@@ -177,7 +179,7 @@ Configure provider:
 `Extra Scripts`  
 **Subtitle Plugins**  
 
-**Post Processing**  
+##Post Processing  
 `TV Download Dir`  
 `Process Episode Method:`  
 `Delete RAR contents`  
