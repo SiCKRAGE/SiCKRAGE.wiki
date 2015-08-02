@@ -1,4 +1,4 @@
-Some users have experienced ssl connection errors similar to the following:
+Some users have experienced ssl connection errors similar to the following:  
 ` _ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`
 
 * [Causes](#causes)
@@ -50,13 +50,15 @@ ___
 curl http://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O -L
 sudo python2 ez_setup.py
 ```
-* `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python. The other packages, and libraries, are dependancies or build dependancies for upgrading some python packages.
+* `urllib3` does not run using `pyopenssl` unless `ndg-httpsclient`, `pyasn1`, and `pyopenssl` modules are installed, it runs with the standard `ssl` built into python. The other packages, and libraries, are dependencies or build dependencies for upgrading some python packages.
 
 ___
 ### Please add any platform specific instructions for completing these tasks below
 ___
 
 ### QNAP
+First make sure you are running an recent/uptodate SickRage package for your QNAP. (Many of the SSL errors are caused by using an outdated package.)  
+http://apps.qnap.community/11-community/17-qsickrage  
 ```
 curl https://bootstrap.pypa.io/get-pip.py -L -k | python2.7
 ipkg install openssl-dev
