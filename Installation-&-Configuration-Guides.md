@@ -10,7 +10,7 @@ http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
 ##Installation Guides
 
-Sickrage can be installed on many different OS systems. Below you will find guides for many of them.
+SickRage can be installed on many different OS systems. Below you will find guides for many of them.
 
 `Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
@@ -26,6 +26,9 @@ http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
 
 `Windows System Service v2:`  
 http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
+
+`Windows basic`  
+https://sickrage.tv/forums/forum/help-support/general-support/3076-installing-sickrage-on-windows?p=3108#post3108  
 
 `Mac:`  
 http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
@@ -63,5 +66,12 @@ http://community.wd.com/t5/WD-My-Cloud/APP-SickRage-v4-0-29-for-firmware-V4-06-2
 
 `NAS4Free`  
 http://forums.nas4free.org/viewtopic.php?t=8533  
+
+`FreeNAS`  
+https://sickrage.tv/forums/forum/help-support/freenas-support/18800-plugins-freenas-9-2-1-7-transmission-sickrage  
+
+`Drobo`  
+http://www.drobospace.com/forums/showthread.php?tid=142812
+
 
 We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
