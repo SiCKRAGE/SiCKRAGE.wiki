@@ -12,7 +12,9 @@ http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 Sickrage can be installed on many different OS systems. Below you will find guides for many of them.
 
 `Synology:`  
-http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
+http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
+http://www.crisi.ch/sickrage-on-synology-nas/  
+(Note, don't use sickbeard-custom anymore. Now there is an official SickRage Package on SynoCommunity.)
 
 `Windows:`  
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
