@@ -15,8 +15,9 @@ SickRage can be installed on many different OS systems. Below you will find guid
 `Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
 http://www.crisi.ch/sickrage-on-synology-nas/  
-http://markvandersterren.nl/software/installeren-sickrage-op-windows-7/ (DUTCH!)   
-(Note, don't use sickbeard-custom anymore. Now there is an official SickRage Package on SynoCommunity.)
+http://markvandersterren.nl/software/installeren-sickrage-op-windows-7/ (DUTCH!)  
+http://www.snelrennen.nl/synology/sickrage/ (DUTCH!)   
+(Note, Most guides use sickbeard-custom for installation, but that isn't necessary anymore. Now there is an official SickRage Package on SynoCommunity.)
 
 `Windows:`  
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
@@ -37,7 +38,10 @@ http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
 http://www.tweaking4all.com/home-theatre/sickrage-qnap/ (outdated!)  
 
 `Debian/Ubuntu 14.04 with Upstart:`  
-http://www.htpcguides.com/install-sickrage-ubuntu-14-04/
+http://www.htpcguides.com/install-sickrage-ubuntu-14-04/  
+
+`Ubuntu 14.04`  
+http://strongcheese.com/index.php/sickrage-sickbeard/1-installing-sickrage-sickbeard-for-torrents-on-ubuntu  
 
 `Debian/Ubuntu with init.d script:`  
 https://sickrage.tv/forums/forum/help-support/general-support/6013-sickrage-ubuntu-install-guide
@@ -47,6 +51,9 @@ http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
 
 `Ubuntu Vivid Vervet 15.x and Later:`  
 http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
+
+`SickRage installation for Debian/Ubuntu systems`  
+https://www.youtube.com/watch?v=KB77kel7p2g  
 
 `Raspberry Pi:`  
 http://www.htpcguides.com/install-sickrage-raspberry-pi-usenet-torrent-tv/
@@ -69,9 +76,13 @@ http://forums.nas4free.org/viewtopic.php?t=8533
 
 `FreeNAS`  
 https://sickrage.tv/forums/forum/help-support/freenas-support/18800-plugins-freenas-9-2-1-7-transmission-sickrage  
+https://www.jruehlig.com/wordpress/installation-configuration-of-freenas-plugins/  
 
 `Drobo`  
 http://www.drobospace.com/forums/showthread.php?tid=142812
+
+`Other`  
+https://www.feralhosting.com/faq/view?question=281  
 
 
 We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
