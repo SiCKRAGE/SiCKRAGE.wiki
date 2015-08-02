@@ -1,8 +1,8 @@
 **Show overview settings:**  
 
-SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work. (Reference the numbers to the picture below.)  
+SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
-**Buttons**  
+**Buttons**  (Reference the numbers to the picture below.)  
 1 `Edit`  
 Opens the edit section of the show. Here you can specify your settings for this show.  
 2 `Pause`  
@@ -38,23 +38,23 @@ This lets you customize the columns of the seasons. You can add the seize column
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
 
-**Edit Button**  
+**Edit Button**  (Reference the numbers to the picture below.)  
 
-`Location:`  
-`Scene Exception:`  
-`Quality:`  
-`Default Episode Status:`  
-`Info Language:`  
-`Flatten files (no folders):`  
-`Paused:`  
-`Subtitles:`  
-`Scene Numbering:`  
-`Air by date:`  
-`Sports:`  
-`Anime:`  
-`DVD Order:`  
-`Archive on first match:`  
-`Ignored Words:`  
-`Required Words:`  
+1  `Location:`  
+2  `Scene Exception:`  
+3  `Quality:`  
+4  `Default Episode Status:`  
+5  `Info Language:`  
+6  `Flatten files (no folders):`  
+7  `Paused:`  
+8  `Subtitles:`  
+9  `Scene Numbering:`  
+10 `Air by date:`  
+11 `Sports:`  
+12 `Anime:`  
+13 `DVD Order:`  
+14 `Archive on first match:`  
+15 `Ignored Words:`  
+16 `Required Words:`  
 
-
+![show-edit](https://cloud.githubusercontent.com/assets/7928052/9025903/0968f136-3919-11e5-97ed-a064e493bd02.png)
