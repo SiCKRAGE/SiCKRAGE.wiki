@@ -36,15 +36,14 @@ Lets you set individual episodes to your preferred status.
 13 `Status check-boxes`  
 Lets you select what episodes should be showed with what status.   
 14 `select columns` 
-This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  
-The columns that can be set are:  
-`NFO`  
+This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  The columns that can be set are:   
+`NFO`  Shows if a *.nfo is present for the episode in the folder.  
 `TBN`  
 `Episode`  Shows the episode number supplied by the indexer.  
-`Absolute`  
+`Absolute`  Shows the Absolute supplied by the indexer. 
 `Scene`  Adds a field to manually enter a scene number.  
-`Scene Absolute`  
-`Name`  Shows the episode name supplied by the indexer. 
+`Scene Absolute`  Adds a field to manually enter a scene absolute number.
+`Name`  Shows the episode name supplied by the indexer.  
 `File name`  Shows the file name of the episode.  
 `Seize`  Shows the seize of the episode file.  
 `Airdate` Shows the airdate of the episode.  
