@@ -37,20 +37,20 @@ Lets you set individual episodes to your preferred status.
 Lets you select what episodes should be showed with what status.   
 14 `select columns` 
 This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc. The columns that can be set are:  
-`NFO`
-`TBN`
-`Episode`
-`Absolute`
-`Scene`
-`Scene Absolute`
-`Name`
-`File name`
-`Seize`
-`Airdate`
-`Download`
-`Subtitles`
-`Status`
-`Search`
+`NFO`  
+`TBN`  
+`Episode`  Shows the episode name supplied by the indexer.  
+`Absolute`  
+`Scene`  Adds a field to manually enter a scene number.  
+`Scene Absolute`  
+`Name`  
+`File name`  Shows the file name of the episode.  
+`Seize`  Shows the seize of the episode file.  
+`Airdate` Shows the airdate of the episode.  
+`Download`  
+`Subtitles` Shows the subtitles that are downloaded with a small flag.  
+`Status` Shows the statuf of the episode. (wanted,skipped, downloaded HDTV etc.)  
+`Search`  
 
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
