@@ -35,6 +35,22 @@ Lets you select what episodes should be showed with what status.
 14 `select columns` 
 This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  
 
+**Columns**  
+`NFO`
+`TBN`
+`Episode`
+`Absolute`
+`Scene`
+`Scene Absolute`
+`Name`
+`File name`
+`Seize`
+`Airdate`
+`Download`
+`Subtitles`
+`Status`
+`Search`
+
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
 
