@@ -10,3 +10,9 @@ http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
 `ReadyNas :`   
 https://github.com/TheWoollyBully/sickragern6/releases/download/v0.1/sickragern6-0.1.deb  
 https://github.com/TheWoollyBully/sickragern6  
+
+`Thecus`  
+http://forum.thecus.com/viewtopic.php?f=36&t=8251&sid=57e7c66d5299e93828da9d0c0d4a5fd8  
+
+`Asustor`  
+http://www.asustor.com/apps/app_detail?id=210   
