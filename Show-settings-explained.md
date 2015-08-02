@@ -50,7 +50,7 @@ This lets you customize the columns of the seasons. You can add the seize column
 `Download`  
 `Subtitles` Shows the subtitles that are downloaded with a small flag.  
 `Status` Shows the statuf of the episode. (wanted,skipped, downloaded HDTV etc.)  
-`Search`  
+`Search`  By clicking on the search glass you can manually search for an episode.  
 
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
