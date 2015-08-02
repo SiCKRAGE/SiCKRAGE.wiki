@@ -72,7 +72,7 @@ Lets you set the default language for the show. Info, descriptions etc. Note, no
 6  `Flatten files (no folders):`  
 7  `Paused:`  Lets you pause the show. Prevents shows from being downloaded.  
 8  `Subtitles:`  Enable or disable the automatic download of subtitles for this show.  
-9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.
+9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.  
 10 `Air by date:`  Select if the shows contains the airdate instead of the normal S01E01 format in the title.   
 11 `Sports:`  ?  
 12 `Anime:`  Select if the show only contains an episode number instead of the normal S01E01 format in the title.  
