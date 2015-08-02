@@ -1,6 +1,6 @@
 **Show overview settings:**  
 
-SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.  
+SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work. (Reference the numbers to the picture below.)  
 
 **Buttons**  
 1 `Edit`  
@@ -25,7 +25,7 @@ Lets you hide specials from the page.
 9 `Seasons`  
 Lets you quick jump to the selected season.  
 10 `Summery`  
-Summery of the show. This includes  : Name,IMDB score, production country/year, links to indexer/IMDB/XEM, genre, Quality, airtime, Show Status, default EP Status, file path, Scene Name, Size. 
+Summery of the show. This includes  : Name,IMDB score, production country/year, links to indexer/IMDB/XEM, genre, Quality, airtime, Show Status, default EP Status, file path, Scene Name, Size.  
 11 `Setting overview`  
 Gives a quick overview of the most important settings that are in use for the show.  
 12 `Change selected episodes to:`  
