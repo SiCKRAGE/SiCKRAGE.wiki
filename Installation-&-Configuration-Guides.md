@@ -7,7 +7,7 @@ New to Sickrage? And want to know how all the features work and how to setup tho
 Configuration guides for SickRage:  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
-`How to migrate Shows library from SickBeard to SickRage?`  
+How to migrate Shows library from SickBeard to SickRage?  
 http://www.htpcbeginner.com/sickbeard-to-sickrage-migration/  
 
 
