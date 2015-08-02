@@ -61,4 +61,7 @@ https://registry.hub.docker.com/u/jervine/docker-centos-sickrage/
 `WD`  
 http://community.wd.com/t5/WD-My-Cloud/APP-SickRage-v4-0-29-for-firmware-V4-06-2015/td-p/881741  
 
+`NAS4Free`  
+http://forums.nas4free.org/viewtopic.php?t=8533  
+
 We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
