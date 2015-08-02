@@ -1,4 +1,4 @@
-##Show overview settings:  
+  
 
 SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
