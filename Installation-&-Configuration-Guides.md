@@ -11,37 +11,37 @@ http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
 Sickrage can be installed on many different OS systems. Below you will find guides for many of them.
 
-Synology : 
+`Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
 
-Windows : 
+`Windows:`  
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
 
-System Service on All Windows Versions
+`System Service on All Windows Versions:`  
 http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
 
-Windows System Service v2
+`Windows System Service v2:`  
 http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
 
-Mac : 
+`Mac:`  
 http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/
 
-Debian/Ubuntu 14.04 with Upstart : 
+`Debian/Ubuntu 14.04 with Upstart:`  
 http://www.htpcguides.com/install-sickrage-ubuntu-14-04/
 
-Debian/Ubuntu with init.d script : 
+`Debian/Ubuntu with init.d script:`  
 https://sickrage.tv/forums/forum/help-support/general-support/6013-sickrage-ubuntu-install-guide
 
-Debian/Ubuntu 15.x with systemd : 
+`Debian/Ubuntu 15.x with systemd:`  
 http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
 
-Ubuntu Vivid Vervet 15.x and Later
+`Ubuntu Vivid Vervet 15.x and Later:`  
 http://www.htpcguides.com/install-sickrage-ubuntu-vivid-vervet-15-x-and-later/
 
-Raspberry Pi : 
+`Raspberry Pi:`  
 http://www.htpcguides.com/install-sickrage-raspberry-pi-usenet-torrent-tv/
 
-Reverse Proxy with Nginx on Linux: 
+`Reverse Proxy with Nginx on Linux:`   
 http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/
 
 We like to thank all who contributed to the guides, but especially we want to thank http://www.htpcguides.com for providing us with many of those quality guides.
