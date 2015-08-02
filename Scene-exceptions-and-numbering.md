@@ -1,4 +1,4 @@
-**What are Scene exceptions.?**
+##What are Scene exceptions.?
 
 Scene exceptions are names that are used by the "scene" (release groups and unloaders of shows).
 Sometimes a show is called different by the indexer (TheTVDB & TVRage) than the torrents/nzb's files.
@@ -12,7 +12,7 @@ We have try'd to automate this process as much as we could by adding scene excep
 However there are still shows that require manual adding the scene exception name. 
 So when you have a show that requires a manual scene exception please submit a Pull Request to one of the 2 scene exception lists ([TVDB](https://github.com/midgetspy/sb_tvdb_scene_exceptions) or [TVRage]( https://github.com/SiCKRAGETV/sr_tvrage_scene_exceptions) ). This also helps others users that experience this problem.
 
-**What is Scene numbering?**
+##What is Scene numbering?
 
 Sometimes release groups and up-loaders use different episode numbers than an indexer like TVdb or TVRage does. When that happens Sickrage can have problems downloading the correct episode.
 To get around that problem there is the possibility to add Scene numbers.
