@@ -6,32 +6,14 @@ You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 *Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickrage/var/Logs/sickrage.log`*  
 
 ## How do i enable debug logs to get more detailed information in my logs.?  
-Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save.  
+Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save. (Make sure SickRage is not running!)
 If you like to upload the log you can use [pastebin] (http://pastebin.org) or an equivalent site.  
 
 ##Does SickRage support NAS hardware?
 Yes. There are pre-built NAS versions of SickRage:
-* Synology, QNAP, Asustor, Thecus And many others.  
+* Synology, QNAP, Asustor, Thecus. And many others.  
 See the [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages) section.  
 
-##Error: Rar Not Supported: No suitable RAR unpacker installed
-SickRage has the ability to unpack RAR-archived releases but require the external `unrar` command on Linux, Mac, FreeBSD and other Unix OS. In Windows, it use unrar.dll(x86) or unrar64.dll(x86_64) which are included in SickRage.
-
-If you get this error, your need to make sure unrar is installed and available into PATH.
-
-To install `unrar`:
-* Fedora:
-  * `yum install -y unrar` Need [RPMFusion repo](http://rpmfusion.org/) installed.
-* Ubuntu, Mint, Debian(non-free repo):
-  * `apt-get install unrar`
-* openSUSE:
-  * `zypper install unrar`
-* Arch:
-  * `pacman -S unrar`
-* Mac (brew):
-  * `brew install unrar`
-* Mac (ports):
-  * `port install unrar`
 
 ##Releases have a different show name than the name in SickRage, and are not snatched.
 If you encounter releases that use different show names than the one supplied from TheTVDb or TVRage, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
@@ -93,6 +75,29 @@ See our [Banners for TVRage shows](https://github.com/SiCKRAGETV/sickrage-issues
 ## SickRage sets new shows to skipped or archived and doesn't download them. 
 Check the Default Show Status that you have set for the show. 
 See the [Default Show Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) section for more information.  
+
+##Error: Rar Not Supported: No suitable RAR unpacker installed
+SickRage has the ability to unpack RAR-archived releases but require the external `unrar` command on Linux, Mac, FreeBSD and other Unix OS. In Windows, it use unrar.dll(x86) or unrar64.dll(x86_64) which are included in SickRage.
+
+If you get this error, your need to make sure unrar is installed and available into PATH.
+
+To install `unrar`:
+* Fedora:
+  * `yum install -y unrar` Need [RPMFusion repo](http://rpmfusion.org/) installed.
+* Ubuntu, Mint, Debian(non-free repo):
+  * `apt-get install unrar`
+* openSUSE:
+  * `zypper install unrar`
+* Arch:
+  * `pacman -S unrar`
+* Mac (brew):
+  * `brew install unrar`
+* Mac (ports):
+  * `port install unrar`
+
+## I'm getting SSL errors what now.?
+A SSL error looks generally something like this. : `_ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`  
+They are mainly the cause of not having Python installed correctly. Python needs to have the pyOpenSSL & cryptography modules installed to handle HTTPS connections. For more information see the [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) section. Note, QNAP users need to have a recent [SickRage package](http://apps.qnap.community/11-community/17-qsickrage) installed.
 
 
 
