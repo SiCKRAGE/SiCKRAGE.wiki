@@ -111,3 +111,8 @@ SickRage uses a network logo to indicate the network on witch the show is aired.
 
 ## What is post processing.? 
 After an episode is downloaded you can automatically modify/change/work on the file. Post processing is the name for this process. It can include a message from you download client (Sabnzb) to SickRage that the file was downloaded, to renaming the episode or any other form of modifying/testing. Out of the box SickRage contains many options you can use, but if you want even more options than checkout the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts. Also see the [Post-Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) section.  
+
+## How do the quality settings for a show work?
+One of the most important things in SickRage are the Quality Settings. The Quality Settings allow you to instruct SickRage what the quality must be and if its snatch, or left alone. For a more detailed explanation see the [Quality Settings](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) section.  
+
+
