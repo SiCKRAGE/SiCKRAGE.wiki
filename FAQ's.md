@@ -1,3 +1,8 @@
+* [Where are the LOG files located?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#where-are-the-log-files-located)
+* [How do i enable debug logs to get more detailed information in my logs.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-i-enable-debug-logs-to-get-more-detailed-information-in-my-logs)
+
+
+
 
 
 ##Where are the LOG files located?
@@ -9,7 +14,7 @@ You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save. (Make sure SickRage is not running!)
 If you like to upload the log you can use [pastebin] (http://pastebin.org) or an equivalent site.  
 
-##Does SickRage support NAS hardware?
+##Does SickRage support NAS devices?
 Yes. There are pre-built NAS versions of SickRage:
 * Synology, QNAP, Asustor, Thecus. And many others.  
 See the [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages) section.  
