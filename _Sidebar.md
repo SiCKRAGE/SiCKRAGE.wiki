@@ -6,4 +6,4 @@
 [SickRage Main settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained)  
 [SickRage Show settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained)  
 [SickRage Remaining settings expla](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained)  
-[SickRage Donations and supporting](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Donations)  
+[SickRage Donations and support](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Donations)  
