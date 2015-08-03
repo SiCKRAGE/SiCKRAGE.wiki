@@ -2,7 +2,7 @@
 [What is SickRage.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F)  
 [SickRage FAQ's](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s)  
 [SickRage Guides](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Installation-&-Configuration-Guides)  
-[SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages)  
+[SickRage Installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages)  
 [SickRage Main settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained)  
 [SickRage Show settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained)  
 [SickRage Remaining settings expla](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained)  
