@@ -1,5 +1,5 @@
 [Wiki Home](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Wiki-Home)  
-[SickRage Installation & Configuration Guides](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Installation-&-Configuration-Guides)  
+[SickRage Guides](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Installation-&-Configuration-Guides)  
 [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages)  
 [SickRage Settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained)  
 [SickRage Show settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained)  
