@@ -20,7 +20,7 @@ Yes. There are pre-built NAS versions of SickRage:
 See the [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages) section.  
 
 
-##Releases have a different show name than in SickRage, and are not snatched. (scene exceptions)
+##(scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?
 If you encounter torrents/nzbs that use different show names than the one supplied from TheTVDb or TVRage, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
 An example is when you have two shows with the same name. To differentiate between the two, uploaders generally will add the premiere year of the show. i.e. _Revolution_, i.e. _Revolution (2012)_
 For more information see the [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) section.  
