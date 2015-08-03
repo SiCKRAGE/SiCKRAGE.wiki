@@ -4,7 +4,7 @@
 ![](https://avatars2.githubusercontent.com/u/9251163?v=3&s=200)  
 
 With this page we try to inform you about how to use SickRage.
-You can find find explanations of functions, settings and commonly asked questions.
+You can find here explanations of functions, settings and commonly asked questions.
 On the right side of the page you see the available wiki pages.
 In case you encounter an bug than please open an [issue](https://github.com/SiCKRAGETV/sickrage-issues/issues)  
 
