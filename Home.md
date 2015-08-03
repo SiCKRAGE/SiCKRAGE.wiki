@@ -1,1 +1,0 @@
-Having issues with SSL? See [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) for help.
