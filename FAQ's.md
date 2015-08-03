@@ -1,7 +1,7 @@
 * [Where are the LOG files located?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#where-are-the-log-files-located)
 * [How do i enable debug logs to get more detailed information in my logs.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-i-enable-debug-logs-to-get-more-detailed-information-in-my-logs)
 * [Does SickRage support NAS devices?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#does-sickrage-support-nas-devices)
-* [scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#scene-exceptions-releases-have-a-different-show-name-than-in-sickrage-and-are-not-snatched)
+* [(scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#scene-exceptions-releases-have-a-different-show-name-than-in-sickrage-and-are-not-snatched)
 * [Error while searching ..., skipping: 'NoneType' object is not iterable](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#error-while-searching--skipping-nonetype-object-is-not-iterable)
 * [Reverse Proxy is not working.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#reverse-proxy-is-not-working)
 * [I have problems with special characters (é etc.) What can i do.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#i-have-problems-with-special-characters-%C3%A9-etc-what-can-i-do)
