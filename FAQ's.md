@@ -100,5 +100,14 @@ A SSL error looks generally something like this. : `_ssl.c:499: error:14077438:S
 They are mainly the cause of not having Python installed correctly. Python needs to have the pyOpenSSL & cryptography modules installed to handle HTTPS connections. For more information see the [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) section. Note, QNAP users need to have a recent [SickRage package](http://apps.qnap.community/11-community/17-qsickrage) installed.
 
 ## Can i support SickRage.? And how.?
-Yes, for sure you can.! We are always looking for help. If you are familiar with Python, HTML, Java or other language please give a shout. Also if you have experience moderating and want to help users solving/answering basic questions regarding SickRage. Last there is off-course the option to [Donate](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Donations) that helps us pay for the upkeep/maintaining cost of the SickRage project.
+Yes, for sure you can.! We are always looking for help. If you are familiar with Python, HTML, Java or other language please give a shout. Also if you have experience moderating and want to help users solving/answering basic questions regarding SickRage. Last there is off-course the option to [Donate](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Donations) that helps us pay for the upkeep/maintaining cost of the SickRage project.  
 
+## What does the Episode Status mean and what does it do.?
+The Episode Status shows (like the name implies) the status of an episode. So it is downloaded and in what quality.? Or is it still Wanted.? Or was it skipped.? For a extended explanation see the 
+[Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) section.  
+
+## One of my shows has a missing Network logo.
+SickRage uses a network logo to indicate the network on witch the show is aired. However with countless networks world wide its impossible to keep track/add every logo. If you come across a missing logo please report it. (or when you are able submit it.) For more information see the [Network logos](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Network-logos) section.  
+
+## What is post processing.? 
+After an episode is downloaded you can automatically modify/change/work on the file. Post processing is the name for this process. It can include a message from you download client (Sabnzb) to SickRage that the file was downloaded, to renaming the episode or any other form of modifying/testing. Out of the box SickRage contains many options you can use, but if you want even more options than checkout the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts. Also see the [Post-Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) section.  
