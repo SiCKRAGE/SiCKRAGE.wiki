@@ -50,23 +50,6 @@ Make the following changes to your config.ini file:
 * _web_host=0.0.0.0_
 * _localhost_ip=[your LAN IP]_
 
-##Cannot update SickRage, Git gives FETCH_HEAD error.
-
-Some times on your local SickRage distribution have been changed. 
-
-On Windows, OS X: Use the following commands:
-* git reset --hard
-* git pull
-
-On Synology: (OUTDATED!)
-* Stop SR in the Package Center
-* Remove current sourcecode
-* _cd /volume1/@appstore/sickrage/var_
-* _rm -Rf SickBeard_
-* Fresh clone
-**/volume1/@appstore/git/bin/git clone https://github.com/SiCKRAGETV/master.git SickBeard
-* Start SR in the Package Center
-* Enjoy!  
 
 ## I have problems with special characters (é etc.) What can i do.?  
 Its always a good idea to make sure your using UTF-8 locale's to avoid unicode decoding issues so please  perform the following commands if your using a unix operating system  
