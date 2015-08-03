@@ -102,3 +102,14 @@ Switch to the [NZBtoMedia](https://github.com/clinton-hall/nzbToMedia) scripts. 
 
 ## I want more Post-processing and Renaming options is that possible.?  
 Yes, Take a look at the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
+
+## SickRage doenst show banners for my TVRage shows. Why.?  
+Sadly TVRage doens't support banners. However you can add them manually.
+See our [Banners for TVRage shows](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Banners-for-TVRage-shows) section how to accomplice that.  
+
+## SickRage sets new shows to skipped or archived and doesn't download them. 
+Check the Default Show Status that you have set for the show. 
+See the [Default Show Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) section for more information.  
+
+
+
