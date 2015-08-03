@@ -1,7 +1,7 @@
 [Wiki Home](https://github.com/SiCKRAGETV/sickrage-issues/wiki)  
 [SickRage Guides](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Installation-&-Configuration-Guides)  
 [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages)  
-[SickRage Settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained)  
+[SickRage Main settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained)  
 [SickRage Show settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained)  
 [SickRage FAQ's](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s)  
 [Donations]()  
