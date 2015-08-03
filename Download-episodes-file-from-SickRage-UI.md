@@ -1,5 +1,5 @@
 ## Configure download URL
-<span class="section">'''Introduction'''</span>
+**Introduction**
 
 Available in General -> Interface, the field download url allows you to specify where the episodes can be downloaded. If configured, a column is added in the episode list with a "Download" link. It's simply generated using the URL configured in the download URL field + the name of the show + the name of the episode.
 For example, if the download url is set to http://shows.domain.tld/, for the show Firefly the url generated
@@ -40,6 +40,6 @@ Example configuration for nginx :
         }
   }
 
-<span class="section">'''TODO'''</span>
+**TODO**
 - Make subtitles available for download too
 - Allow to setup a different download URL for each show root directory
