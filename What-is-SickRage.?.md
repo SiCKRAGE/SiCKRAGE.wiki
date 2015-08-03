@@ -39,13 +39,9 @@ Automatic Video Library Manager for TV Shows. It watches for new episodes of you
 ## Bug/Issues
 [SickRage Issue Tracker](https://github.com/SiCKRAGETV/sickrage-issues)
 
-## FAQ
-
-https://github.com/SiCKRAGETV/SickRage/wiki/Frequently-Asked-Questions
-
 ## Wiki
 
-https://github.com/SiCKRAGETV/SickRage/wiki
+https://github.com/SiCKRAGETV/sickrage-issues/wiki/
 
 ## Important
 Before using this with your existing database (sickbeard.db) please make a backup copy of it and delete any other database files such as cache.db and failed.db if present<br/>
