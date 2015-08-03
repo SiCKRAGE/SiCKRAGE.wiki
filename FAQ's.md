@@ -99,5 +99,6 @@ To install `unrar`:
 A SSL error looks generally something like this. : `_ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`  
 They are mainly the cause of not having Python installed correctly. Python needs to have the pyOpenSSL & cryptography modules installed to handle HTTPS connections. For more information see the [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) section. Note, QNAP users need to have a recent [SickRage package](http://apps.qnap.community/11-community/17-qsickrage) installed.
 
-
+## Can i support SickRage.? And how.?
+Yes, for sure you can.! We are always looking for help. If you are familiar with Python, HTML, Java or other language please give a shout. Also if you have experience moderating and want to help users solving/answering basic questions regarding SickRage. Last there is off-course the option to [Donate](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Donations) that helps us pay for the upkeep/maintaining cost of the SickRage project.
 
