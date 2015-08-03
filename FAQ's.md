@@ -3,13 +3,12 @@
 ##Where are the LOG files?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 
-*Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickbeard-custom/var/Logs/sickrage.log`*
+*Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickrage/var/Logs/sickrage.log`*
 
 ##Does SickRage support NAS hardware?
 Yes. There are pre-built NAS versions of SickRage:
-* [For QNAP](http://bit.ly/1j5WtdN) 
-* [For Asustor](http://bit.ly/1pFr1rW)
-* [For Thecus] (http://bit.ly/1fAJukV)
+* Synology, QNAP, Asustor, Thecus And many others.  
+See the [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages) section.  
 
 ##Error: Rar Not Supported: No suitable RAR unpacker installed
 SickRage has the ability to unpack RAR-archived releases but require the external `unrar` command on Linux, Mac, FreeBSD and other Unix OS. In Windows, it use unrar.dll(x86) or unrar64.dll(x86_64) which are included in SickRage.
@@ -37,13 +36,16 @@ A common case is when TVDb show has a name without a year (i.e. _Revolution_), w
 
 SickRage will now recognize this show by the official and all scene exception names you provide. 
 
+For more information see the [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) section.  
+
 ##Error while searching ..., skipping: 'NoneType' object is not iterable
 Close SickRage, then delete _cache.db_ in your SickRage directory. This may solve the problem. 
 
 If you still have the same issues, search the repository for the error message (without the specific provider name) and if there's an open issue, copy your log (at Debug level). If no such issue exists, open a new one. 
 
-##How to enable debug logging for better issue logging
-Shutdown SickRage, and edit the config.ini in your favourite editor. Add debug=1 in the configuration in the very first line and start sickRage. 
+##How to enable debug logging for better issue logging  
+Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`  
+Another way is, shutdown SickRage, and edit the config.ini in your favorite editor. Add debug=1 in the configuration in the very first line and start SickRage. 
 Once the error happens again, use the logfile, paste it on [pastebin] (http://pastebin.org) or an equivalent site and create, or update your issue.
 
 Don't forget to remove the debug line once you're done considering debug can be a bit spammy.
@@ -62,18 +64,18 @@ On Windows, OS X: Use the following commands:
 * git reset --hard
 * git pull
 
-On Synology:
-* Stop SB using Syno package tool
+On Synology: (OUTDATED!)
+* Stop SR in the Package Center
 * Remove current sourcecode
-* _cd /volume1/@appstore/sickbeard-custom/var_
+* _cd /volume1/@appstore/sickrage/var_
 * _rm -Rf SickBeard_
 * Fresh clone
-**/volume1/@appstore/git/bin/git clone https://github.com/echel0n/SickBeard-TVRage.git SickBeard
-* Start SB using Syno package tool
+**/volume1/@appstore/git/bin/git clone https://github.com/SiCKRAGETV/master.git SickBeard
+* Start SR in the Package Center
 * Enjoy!  
 
-Q: I have problems with speciual characters (é etc.) What can i do.?  
-A: Its always a good idea to make sure your using UTF-8 locale's to avoid unicode decoding issues so please  perform the following commands if your using a unix operating system  
+## I have problems with special characters (é etc.) What can i do.?  
+Its always a good idea to make sure your using UTF-8 locale's to avoid unicode decoding issues so please  perform the following commands if your using a unix operating system  
 ```  
 Add the following lines of code to your ~/.bashrc and ~/.profile files:  
 Code:  
@@ -87,8 +89,9 @@ Code:
 
 source ~/.bashrc  
 ```  
-Q: I have problems updating or my installation got corrupt. What now.?  
-A: You can enable the `Git Reset` setting under general --> advanced settings.
+  
+## I have problems updating or my installation got corrupt. What now.?  
+You can enable the `Git Reset` setting under general --> advanced settings.
 Or you can do a manual Git reset so that your installation is refreshed. :  
 
 ```
@@ -100,11 +103,11 @@ git reset --hard upstream/master
 git pull  
 ```  
 
-Q: I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.  
-A: Switch to the NZBtoMedia scripts. The package contains a script called NZBtoSickbeard. This will provide full and automatic failed download handling. Installation is almost identical as the SABtoSickbeard script.  
+## I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.  
+Switch to the NZBtoMedia scripts. The package contains a script called NZBtoSickbeard. This will provide full and automatic failed download handling. Installation is almost identical as the SABtoSickbeard script.  
 
-Q: I want more Post-processing and Renaming options is that possible.?  
-A: Yes, Take a look at the NZBToMedia scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
+## I want more Post-processing and Renaming options is that possible.?  
+Yes, Take a look at the NZBToMedia scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
 
-Q: How do i enable `debug logs` to get more detailed information in my log.?  
-A: You can find that setting under general --> advanced settings. its called enable debug logs. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save.  
+## How do i enable `debug logs` to get more detailed information in my log.?  
+You can find that setting under general --> advanced settings. its called enable debug logs. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save.  
