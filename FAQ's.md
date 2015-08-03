@@ -3,7 +3,11 @@
 ##Where are the LOG files?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 
-*Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickrage/var/Logs/sickrage.log`*
+*Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickrage/var/Logs/sickrage.log`*  
+
+## How do i enable `debug logs` to get more detailed information in my logs.?  
+Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save.  
+If you like to upload the log you can use [pastebin] (http://pastebin.org) or an equivalent site.  
 
 ##Does SickRage support NAS hardware?
 Yes. There are pre-built NAS versions of SickRage:
@@ -42,13 +46,6 @@ For more information see the [Scene exceptions and numbering](https://github.com
 Close SickRage, then delete _cache.db_ in your SickRage directory. This may solve the problem. 
 
 If you still have the same issues, search the repository for the error message (without the specific provider name) and if there's an open issue, copy your log (at Debug level). If no such issue exists, open a new one. 
-
-##How to enable debug logging for better issue logging  
-Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`  
-Another way is, shutdown SickRage, and edit the config.ini in your favorite editor. Add debug=1 in the configuration in the very first line and start SickRage. 
-Once the error happens again, use the logfile, paste it on [pastebin] (http://pastebin.org) or an equivalent site and create, or update your issue.
-
-Don't forget to remove the debug line once you're done considering debug can be a bit spammy.
 
 ##Reverse Proxy is not working.
 
@@ -108,6 +105,3 @@ Switch to the NZBtoMedia scripts. The package contains a script called NZBtoSick
 
 ## I want more Post-processing and Renaming options is that possible.?  
 Yes, Take a look at the NZBToMedia scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
-
-## How do i enable `debug logs` to get more detailed information in my log.?  
-You can find that setting under general --> advanced settings. its called enable debug logs. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save.  
