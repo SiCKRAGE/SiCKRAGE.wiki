@@ -1,8 +1,21 @@
 * [Where are the LOG files located?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#where-are-the-log-files-located)
 * [How do i enable debug logs to get more detailed information in my logs.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-i-enable-debug-logs-to-get-more-detailed-information-in-my-logs)
 * [Does SickRage support NAS devices?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#does-sickrage-support-nas-devices)
-
-
+* [scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#scene-exceptions-releases-have-a-different-show-name-than-in-sickrage-and-are-not-snatched)
+* [Error while searching ..., skipping: 'NoneType' object is not iterable](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#error-while-searching--skipping-nonetype-object-is-not-iterable)
+* [Reverse Proxy is not working.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#reverse-proxy-is-not-working)
+* [I have problems with special characters (é etc.) What can i do.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#i-have-problems-with-special-characters-%C3%A9-etc-what-can-i-do)
+* [I have problems updating or my installation got corrupt. What now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#i-have-problems-updating-or-my-installation-got-corrupt-what-now)
+* [I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#im-currently-using-the-sabtosickbeard-script-with-sabnzb-however-failed-downloads-dont-work)
+* [SickRage doenst show banners for my TVRage shows. Why.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#sickrage-doenst-show-banners-for-my-tvrage-shows-why)
+* [SickRage sets new shows to skipped or archived and doesn't download them.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#sickrage-sets-new-shows-to-skipped-or-archived-and-doesnt-download-them)
+* [Error: Rar Not Supported: No suitable RAR unpacker installed](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#error-rar-not-supported-no-suitable-rar-unpacker-installed)
+* [I'm getting SSL errors what now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#im-getting-ssl-errors-what-now)
+* [Can i support SickRage.? And how.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#can-i-support-sickrage-and-how)
+* [What does the Episode Status mean and what does it do.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#what-does-the-episode-status-mean-and-what-does-it-do)
+* [One of my shows has a missing Network logo.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#one-of-my-shows-has-a-missing-network-logo)
+* [What is post processing.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#what-is-post-processing)
+* [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-the-quality-settings-for-a-show-work)
 
 
 ##Where are the LOG files located?
@@ -69,8 +82,6 @@ git pull
 ## I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.  
 Switch to the [NZBtoMedia](https://github.com/clinton-hall/nzbToMedia) scripts. The package contains a script called NZBtoSickbeard. This will provide full and automatic failed download handling. Installation is almost identical as the SABtoSickbeard script.  
 
-## I want more Post-processing and Renaming options is that possible.?  
-Yes, Take a look at the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
 
 ## SickRage doenst show banners for my TVRage shows. Why.?  
 Sadly TVRage doens't support banners. However you can add them manually.
