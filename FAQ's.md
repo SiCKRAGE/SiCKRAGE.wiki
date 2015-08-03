@@ -1,6 +1,6 @@
 
 
-##Where are the LOG files?
+##Where are the LOG files located?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 
 *Note: Synology users can use WinSCP to gain access/browse to the root where the Sickrage log is located: `/volume1/@appstore/sickrage/var/Logs/sickrage.log`*  
@@ -33,13 +33,10 @@ To install `unrar`:
 * Mac (ports):
   * `port install unrar`
 
-##Releases have different show name than the one in SickRage, and are not snatched.
-If you encounter releases that use different show name than the one from TVDb or TVRage that SickRage uses, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
+##Releases have a different show name than the name in SickRage, and are not snatched.
+If you encounter releases that use different show names than the one supplied from TheTVDb or TVRage, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
 
-A common case is when TVDb show has a name without a year (i.e. _Revolution_), while releases add year of show premiere (i.e. _Revolution (2012)_)
-
-SickRage will now recognize this show by the official and all scene exception names you provide. 
-
+An example is when you have two shows with the same name. To differentiate between the two, uploaders generally will add the premiere year of the show. i.e. _Revolution_, i.e. _Revolution (2012)_
 For more information see the [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) section.  
 
 ##Error while searching ..., skipping: 'NoneType' object is not iterable
@@ -101,7 +98,7 @@ git pull
 ```  
 
 ## I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.  
-Switch to the NZBtoMedia scripts. The package contains a script called NZBtoSickbeard. This will provide full and automatic failed download handling. Installation is almost identical as the SABtoSickbeard script.  
+Switch to the [NZBtoMedia](https://github.com/clinton-hall/nzbToMedia) scripts. The package contains a script called NZBtoSickbeard. This will provide full and automatic failed download handling. Installation is almost identical as the SABtoSickbeard script.  
 
 ## I want more Post-processing and Renaming options is that possible.?  
-Yes, Take a look at the NZBToMedia scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
+Yes, Take a look at the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts, those can be found at https://github.com/clinton-hall/nzbToMedia  
