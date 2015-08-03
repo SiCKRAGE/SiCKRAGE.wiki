@@ -61,7 +61,8 @@ Use AM/PM time or 24hr.
 `Timezone:`  
 Lets you set the timezone. Display dates and times in either your timezone or the shows network timezone  
 `Download url`  
-?
+[See here](https://github.com/SiCKRAGETV/sickrage-issues/wiki/How-to-use-Download-url)  
+
 
 **Web Interface**  
 `API key`  
