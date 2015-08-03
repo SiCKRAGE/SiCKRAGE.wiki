@@ -1,0 +1,1 @@
+SickRage Remaining settings explained
