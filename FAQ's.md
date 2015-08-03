@@ -1,4 +1,4 @@
-**This page try's to answer the most commonly asked questions.**  
+
 
 ##Where are the LOG files?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
