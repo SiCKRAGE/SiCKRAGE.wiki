@@ -1,7 +1,7 @@
-**You like SickRage.?  
-Than please consider a donation to help us with the maintaining costs and keeping Sickrage alive for the future.**  
+**You like SickRage.?**  
+Than please consider a donation to help us cover the costs and securing the future of Sickrage.  
 
-The Sickrage team consists of only volunteers, who are offering most of there free time to get you this amazing project running. Donations are not required, but are appreciated. They help us convince our wives that all of the time we spend on github is worthwhile, which allows us to continue improving SickRage.
+The Sickrage team consists of volunteers, who are offering a lot of there free time to keep this amazing project running. Donations are not required, but are appreciated. (They help us convince our wives that all of the time we spend on github is worthwhile, which allows us to continue improving SickRage.:) )
 
 Current active team members:
 
