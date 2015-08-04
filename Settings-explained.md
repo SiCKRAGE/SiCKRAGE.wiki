@@ -214,6 +214,8 @@ Do you only want to search episodes packs with this provider.?
 `Site URL:`  
 `API key:`  
 `Newznab search categories:`  
+Here you can add the categories for your provider. For regular users the categories 5030 (SD) 5040 (HD) and when available 5010 (WEB-DL) are the most important onces. If you only download SD quality shows than only add the category 5030 (SD). No need to add 5040 (HD) & 5010 (WEB-DL) than. This makes searching way more efficient.  There is also a category 5000 (TV) however this contains all TV related shows like anime, foreign, sports, shows, documentary, etc. Lots of witch you probably dont need, and therefor not very efficient to search. In case you are using sports you need to add the category 5060 (Sport) and when you use Anime shows add the category 5070 (Anime).  
+Note, some NZB indexers use a different numbering scheme but you should be able to navigate your way through.  
 
 ##Subtitles Search  
 `Search Subtitles`  
