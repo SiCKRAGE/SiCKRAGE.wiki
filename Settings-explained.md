@@ -283,16 +283,17 @@ In case a failed download is detected in the TV Download Dir, SickRage will dele
 **Episode Naming**  
 
 `Name Pattern:`  
-
+Lets you set pre configured renaming schemes or add a custom one.  
 `Multi-Episode Style:`  
-
+?  
 `Strip Show Year`  
-
+?  
 `Custom Air-By-Date`  
-
+Name Air-By-Date shows differently than regular shows    
 `Custom Sports`  
-
+Name Sports shows differently than regular shows  
 `Custom Anime`  
+Name Anime shows differently than regular shows  
 
 **Metadata**  
 
