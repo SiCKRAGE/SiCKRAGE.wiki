@@ -183,19 +183,30 @@ The username of the Synology account. (best to use the admin account to prevent 
 `Synology DS password`  
 The password of the Synology account.  
 `Downloaded files location`  
-Here you can set a manual download location. If blanck the default Download Station folder is used.  
+Here you can set a manual download location. If blank the default Download Station folder is used.  
 
 ##Search Providers  
 
-`Provider Priorities`  
+**Provider Priorities**  
+This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
+
 **Provider Options**  
-Configure provider:  
+This sections allows you to configure the providers.  
+
+`Configure provider:`  
+Those the provider you want to modify. (only enabled providers are shown in the list.)  
 `URL:`  
+The url of the provider.  
 `API key:`  
+Add here the API key that the provider has supplied you with.  
 `Enable daily searches`  
+Do you want to enable daily searches for this provider.?  
 `Enable backlog searches`  
+Do you want to enable backlog searches for this provider.?  
 `Season search fallback`  
+Do you only want to search season packs with this provider.?  
 `Season search mode`  
+Do you only want to search episodes packs with this provider.?  
 
 **Configure Custom Newznab Providers**  
 `Select provider:`  
