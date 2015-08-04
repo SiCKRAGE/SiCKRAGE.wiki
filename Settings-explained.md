@@ -143,7 +143,7 @@ This sets downloads of recently aired episodes to high priority. So those get pr
 `Daily search on startup`  
 Lets you set if Sickrage should start a daily search on startup. This can me handy if your device isn't running 24 hours a day like a NAS/server. If your on a NAS/server there is no need to enable as Sickrage does searches on a regular bases. Also consider that it can slow the starting of SickRage and if you restart many times because of an update it can consume unnecessary API requests.  
 `Run backlog on startup`  
-Lets you set if Sickrage should start a backlog search on startup. This can me handy if your device isn't running 24 hours a day like a NAS/server. If your on a NAS/server there is no need to enable as Sickrage does searches on a regular bases. Also consider that it can slow the starting of SickRage and if you restart many times because of an update it can consume unnecessary API requests. 
+Lets you set if Sickrage should start a backlog search on startup. This can me handy if your device isn't running 24 hours a day like a NAS/server. If your on a NAS/server there is no need to enable as Sickrage does searches on a regular bases. Also consider that it can slow the starting of SickRage and if you restart many times because of an update it can consume unnecessary API requests.  
 `Use Failed Downloads`  
 Lets you enable failed downloads.  This will also allow adding bad/failed torrents/nzb to the failed.db so that they aren't downloaded again.  
 `Delete Failed`  
@@ -170,8 +170,17 @@ Set the category that SABnzbd uses for anime shows. Default is anime.
 enable to change priority from HIGH to FORCED. This allows NZBs to even start when SABnzbd is Paused.  
 
 **Torrent Search**  
+* This sections allows you to set the torrent download client. 
 
 `Search torrents`  
+Enable this function to download yous shows with Torrents.  
+`Send .torrent files to:`  
+This allows you to set the direct torrent download clients. Currently supported are. : uTorrent, Transmission, Deluge, Synology Download Station, rTorrent QBittorrent. Also the blackhole method is supported, so that almost every Torrent download client is supported.  
+`Synology DS host:port`  
+Add the adress and port of Synology Download Station.  
+`Synology DS password`  
+
+`Downloaded files location`  
 
 ##Search Providers  
 
