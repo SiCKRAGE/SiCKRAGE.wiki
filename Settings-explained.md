@@ -210,9 +210,13 @@ Do you only want to search episodes packs with this provider.?
 
 **Configure Custom Newznab Providers**  
 `Select provider:`  
+Here you can add a new custom newznab provider by selecting --add new provider-- or modify an already added custom provider.  
 `Provider name:`  
+Here you can add the name of the provider. You can freely name it, but if you like to get an provider icon infront of the provider name than use naming like oznzb or oznzb.com as the icons are named this way.  
 `Site URL:`  
+The providers URL. Try to use HTTPS for better security if the providers allows it, otherwise HTTP.  
 `API key:`  
+Fill in your API key that your provider has provided you with.  
 `Newznab search categories:`  
 Here you can add the categories for your provider. For regular users the categories 5030 (SD) 5040 (HD) and when available 5010 (WEB-DL) are the most important onces. If you only download SD quality shows than only add the category 5030 (SD). No need to add 5040 (HD) & 5010 (WEB-DL) than. This makes searching way more efficient.  There is also a category 5000 (TV) however this contains all TV related shows like anime, foreign, sports, shows, documentary, etc. Lots of witch you probably dont need, and therefor not very efficient to search. In case you are using sports you need to add the category 5060 (Sport) and when you use Anime shows add the category 5070 (Anime).  
 Note, some NZB indexers use a different numbering scheme but you should be able to navigate your way through.  
