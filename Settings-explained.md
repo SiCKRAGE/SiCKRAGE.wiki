@@ -151,16 +151,26 @@ Removes files left behind from a failed download. Needs to have failed downloads
 
 **NZB Search**  
 `Search NZBs`  
+Enable this setting if you plan to use NZB's and usenet to snatch your shows.  
 `Send .nzb files to:`  
+Select you download client. Currently the directly supported NZB clients are SABnzbd and NZBget. However for all other clients you can use the blackhole method. With this method Sickrage places the NZB in a folder of your choosing. Simply let your download client monitor that folder for new NZB files. And the download client does the rest. This makes SickRage compatible with almost every download client out there.  
 `SABnzbd server URL`  
+Add the URL where your SABnzbd client is located.  
 `SABnzbd username`  
+Add the username of SABnzbd.  
 `SABnzbd password`  
+Add the password of SABnzbd.  
 `SABnzbd API key`  
+Add the API key of SABnzbd. This allows SickRage to send the nzb directly to SABnzbd. You can find the key in your SABnzb configuration.  
 `Use SABnzbd category`  
+Set the category that SABnzbd uses for tv shows. Default is TV.  
 `Use SABnzbd category for anime`  
+Set the category that SABnzbd uses for anime shows. Default is anime.  
 `Use forced priority`  
+enable to change priority from HIGH to FORCED. This allows NZBs to even start when SABnzbd is Paused.  
 
 **Torrent Search**  
+
 `Search torrents`  
 
 ##Search Providers  
