@@ -1,4 +1,6 @@
-Here you find more detailed information about SickRage's settings.
+[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) [ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  
+
+* Here you find more detailed information about SickRage's settings.
 
 ##General  
 
