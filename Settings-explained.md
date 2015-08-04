@@ -178,9 +178,12 @@ Enable this function to download yous shows with Torrents.
 This allows you to set the direct torrent download clients. Currently supported are. : uTorrent, Transmission, Deluge, Synology Download Station, rTorrent QBittorrent. Also the blackhole method is supported, so that almost every Torrent download client is supported.  
 `Synology DS host:port`  
 Add the adress and port of Synology Download Station.  
+`Synology DS username`  
+The username of the Synology account. (best to use the admin account to prevent permission issues.)  
 `Synology DS password`  
-
+The password of the Synology account.  
 `Downloaded files location`  
+Here you can set a manual download location. If blanck the default Download Station folder is used.  
 
 ##Search Providers  
 
