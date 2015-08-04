@@ -276,7 +276,7 @@ This lets you set the time between scans in the TV Download Dir as described abo
 `Unpack`  
 In case a rar collection is detected in the TV Download Dir, SickRage can unrar them.   
 `Use Failed Downloads`  
-Lets you enable failed downloads. This gives you the opportunity to mark a nzb/torrent as failed and added to the failed.db, so that the same isn't downloaded again.  Same happens when SickRage detects a failed download in your TV Download Dir.  
+Lets you enable failed downloads. This gives you the opportunity to mark a nzb/torrent as failed and added to the failed.db, so that the same isn't downloaded again.  
 `Delete Failed`  
 In case a failed download is detected in the TV Download Dir, SickRage will delete the folder.  
 
