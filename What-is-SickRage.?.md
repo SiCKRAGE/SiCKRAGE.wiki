@@ -1,13 +1,19 @@
-SickRage
-=====
-Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.
+## What is SickRage.?
 
-## Branch Build Status
-[![Build Status](https://travis-ci.org/SiCKRAGETV/SickRage.svg?branch=develop)](https://travis-ci.org/SiCKRAGETV/SickRage)
+SickRage is a program that downloads your favorite TV shows, then processes and stores them in your library.  
+And that all fully automated! Just set it up and as soon as there is a new episode released it gets downloaded. SickRage is your ultimate PVR.  
+
+
+## How does this all work.?
+When you add a show to SickRage the data (like air-dates, episode name/number) are pulled from an indexer like TheTVDb or TvRage. At that point SickRage knows when a new episode is going to air and starts the search on your favorite Torrent and/or NZB site. For this search you can set [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) settings. For example: HDTV or SD quality. SickRage will go over all the results to find the [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) You want and when found snatches the torrent/nzb and sends it to your download client. (sabnzb, utorrent, transmission etc.) At this point SickRage start monitoring your clients download folder to see if the file is finished downloading. When this is the case SickRage starts the post-processing. Here you can SickRage to just move the file to your shows folder, or also rename it or send notifications to Plex/Kodi of to your smart-phone. The list is long for what you can dio with post-processing, simply set the actions you prefer. 
+And this whole proses is completely automated. So once you set it up no user intervention is required. 
+This makes SickRage ideal for NAS devices. But can run on almost every other device also.
 
 ## Features
+ - Automatic subtitle downloads for your shows.
+ - Build-in Torrent and NZB indexers.
  - Kodi/XBMC library updates, poster/banner/fanart downloads, and NFO/TBN generation
- - Configurable automatic episode renaming, sorting, and other processing
+ - Configurable automatic episode renaming, sorting, and other post-processing
  - Easily see what episodes you're missing, are airing soon, and more
  - Automatic torrent/nzb searching, downloading, and processing at the qualities you want
  - Largest list of supported torrent and nzb providers, both public and private
@@ -20,7 +26,6 @@ Automatic Video Library Manager for TV Shows. It watches for new episodes of you
  - Automatic XEM Scene Numbering/Naming for seasons/episodes
  - Available for any platform, uses a simple HTTP interface
  - Specials and multi-episode torrent/nzb support
- - Automatic subtitles matching and downloading
  - Improved failed download handling
  - DupeKey/DupeScore for NZBGet 12+
  - Real SSL certificate validation
@@ -40,9 +45,5 @@ Automatic Video Library Manager for TV Shows. It watches for new episodes of you
 [SickRage Issue Tracker](https://github.com/SiCKRAGETV/sickrage-issues)
 
 ## Wiki
-
 https://github.com/SiCKRAGETV/sickrage-issues/wiki/
 
-## Important
-Before using this with your existing database (sickbeard.db) please make a backup copy of it and delete any other database files such as cache.db and failed.db if present<br/>
-We HIGHLY recommend starting out with no database files at all to make this a fresh start but the choice is at your own risk
