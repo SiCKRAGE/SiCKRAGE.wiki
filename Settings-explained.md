@@ -123,12 +123,19 @@ Removes untracked files and performs a hard reset on git branch automatically to
 
 **Episode Search**  
 `Randomize Providers`  
+By default SickRage searches the provider list from top to the bottom. If you enable this setting, SickRage will randomize the search order.  
 `Download propers`  
+Sometimes releases that are uploaded get "nuked" by the scene. This means there is something wrong with the file. Like it has freezes, no audio or other defects. Than a new file is released witch is called a Proper. If you enable this function SickRage will automatically search for propers of episodes you have already downloaded and snatch the proper if it finds one.  
 `Check propers every:`  
+Lets you set the time/frequency on witch Propers should be searched.  
 `Backlog search frequency`  
+Lets you set the Backlog search frequency. Backlog is only used if episodes cant be found with the Daily search.  
 `Daily search frequency`  
+Lets you set the Daily search frequency. This is the main search for finding episodes. The default recommendation is 120 minutes. Dont go below 30 minutes!.  
 `Usenet retention`  
+If you use NZB's than check what the retention of your Usenet server is and add the value in this field. This prevents Sickrage from sending episode NZB's that are not on your Usenet server anymore. Most payed Usenet servers have a retention above 1000 days, but ISP servers generally offer much less like 31 days.  
 `Ignore words`  
+
 `Require words`  
 `Allow high priority`  
 `Daily search on startup`  
