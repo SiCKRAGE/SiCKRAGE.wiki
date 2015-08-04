@@ -222,17 +222,30 @@ Here you can add the categories for your provider. For regular users the categor
 Note, some NZB indexers use a different numbering scheme but you should be able to navigate your way through.  
 
 ##Subtitles Search  
+* This section lets you setup automatic subtitle downloads.  
 `Search Subtitles`  
+Enable if you want SickRage to search and download subtitles.  
 `Subtitle Languages`  
+Add here the subtitle languages you like SickRage to search.  
 `Subtitle Directory`  
+By default SickRage places the subtitles in your shows folder. With this setting you can store them all in one folder.  
 `Subtitle Find Frequency`  
+Set how frequent SickRage should search for subtitles in hours.  
 `Subtitles History`  
+Enable if you like to see an entry on the history page if a subtitle is downloaded.  
 `Subtitles Multi-Language`  
+Some media players dont support language codes behind the subtitles like Game of Thrones S01E01_EN.srt If that is the case disable this setting and the subtitles will be named without the _EN addition.  
 `Embedded Subtitles`  
+MKV episodes can have build-in subtitles. If you want to ignore those enable this setting so SickRage can search for subtitles itself.
 `Extra Scripts`  
+This allows you to run an script after a subtitle was downloaded.  Can be useful if you want to insert the subtitle into an MKV file etc.  
+
 **Subtitle Plugins**  
+* Here you can enable the prefer'd subtitle providers where SickRage should search for subtitles.  
 
 ##Post Processing  
+* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc.   
+
 `TV Download Dir`  
 `Process Episode Method:`  
 `Delete RAR contents`  
