@@ -250,9 +250,9 @@ This allows you to run an script after a subtitle was downloaded.  Can be useful
 `TV Download Dir`  This is the folder that SickRage monitors for newly downloaded files/episodes. Once a new file is found the post-processing starts to move the file to your shows folder and take any other actions that you have configured.   
 `Process Episode Method:`  Lets you select what method should be used to move the file to your shows folder. Move is the most used method, but the more advanced [hardlinking](https://en.wikipedia.org/wiki/Hard_link) is recommended in case you want to seed the file with your torrent client.  
 `Delete RAR contents`  
-?
+?  
 `Skip Remove Detection`  
-?
+?  
 `Extra Scripts`  
 SickRage gives you the opportunity to run your own scripts for post-processing. See [post processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) for more information.  
 `Move Associated Files`  
@@ -266,11 +266,17 @@ In case there is already a .nfo file in the show folder SickRage will rename it 
 `Rename Episodes`  
 Enables/disables the function of renaming files as configured under the episode renaming tab.  
 `Change File Date`  
-`Scan and Process`  
+?  
+`Scan and Process` 
+Lets you enable/disable the scanning of the TV Download Dir.  
 `Don't delete empty folders `  
+Lets you select if SickRage should remove or delete empty folders left after moving the episode file.  
 `Auto Post-Processing Frequency`  
+This lets you set the time between scans in the TV Download Dir as described above. Dont go below 10 minutes as that can cause detection problem. It can happen that the next scan happens when the previous scan is still moving a file. Than you will receive errors that the file/folder doesn't exist etc.  
 `Unpack`  
+In case a rar collection is detected in the TV Dwonload Dir, SickRage can unrar them.   
 `Use Failed Downloads`  
+
 `Delete Failed`  
 
 **Episode Naming**  
