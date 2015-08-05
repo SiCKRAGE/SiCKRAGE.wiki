@@ -36,11 +36,11 @@ When SickRage starts a search for your shows, it will collect all the titles fro
 * 1080p BluRay
     * File name contains 1080p and Bluray or HDDVD or B\[R\D]Rip and x264  
 
-All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).
+(All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).)
   
-##Preset and Custom Qualities
+##Difference between Preset and Custom Qualities
 
-Now that you are aware of what a title needs to contain, we can proceed with actually setting a quality.
+Now that you are aware of what a title needs to contain, we can proceed with actually choosing and setting a quality.
 There are two ways to setup your wanted quality's. [Preset Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#preset-qualities) witch are pre-configured quality options that you can select or [Custom Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#custom-qualities) if you want to set your own advanced wanted quality's.  
 
 
