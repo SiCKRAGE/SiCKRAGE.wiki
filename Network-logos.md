@@ -9,7 +9,7 @@ In case there are errors in the name please change/report them to one of the abo
 
 ## Where are the logos located in SickRage.?  
 
-They are located under :  */SickBeard/gui/slick/images/network
+They are located under :  `*/SickBeard/gui/slick/images/network`
 
 ## How to add network logos for SickRage.?  
 
@@ -30,7 +30,7 @@ The last is because Sickrage has two color theme's (Dark and Light). If the logo
 Last step is to rename the image. It needs to have the exact name of the network in the show overview list.
 Also use only lowercase characters as upper case characters are not recognized.
 
-Example : "Sky Atlantic"   this needs to be renamed to "sky atlantic" So the logo filename will be sky atlantic.png
+Example : `Sky Atlantic`   this needs to be renamed to `sky atlantic` So the logo filename will be sky atlantic.png
 
 Note : Special characters are not supported.!
 
