@@ -87,6 +87,7 @@ file name or path to HTTPS certificate
 file name or path to HTTPS key  
 `Reverse proxy headers`  
 ?  
+
 **Advanced Settings**  
 `CPU throttling:`  
 Lets you control the CPU usage. Can be handy on low powered devices.Note : High is lower and Low is higher CPU use.  
@@ -120,6 +121,18 @@ default:origin. Access repo configured remotes (save then refresh browser)
 only needed if OS is unable to locate git from env  
 `Git reset`  
 Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.  
+
+##Backup  
+* This sections allows you to create an backup of your SickRage settings. The files include : 
+sickbeard.db That contains all your shows  
+config.ini That contains all your settings  
+Cache folder That contains all your search results  
+
+`Backup`  
+Lets you set the backup folder where SickRage saves your backup.
+
+`Restore`  
+Lets you browse and select your backup file to be restored.  
 
 ##Search Settings  
 
