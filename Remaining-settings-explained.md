@@ -1,5 +1,7 @@
-##Manage Options
-  
+##Manage  
+
+This Pull down menu gives you various Manage options to maintain your shows.
+
 ##Mass Update
 
 Mass Update allows you to change settings of multiple shows at once.
