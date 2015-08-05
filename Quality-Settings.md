@@ -1,10 +1,14 @@
-###Quality Settings#
-A major part of SickRage's functionality is built around the Quality Settings.  The Quality Settings allow you to instruct SickRage to Snatch a show's release, or leave it alone.
-  
+## Quality Settings
+
+One of the most important settings is the quality setting for your shows. This informs SickRage of the quality that it should search for on your favorite NZB/Torrent indexer. Make sure that you understand the processes of how the quality detection works, and how to set it up correctly.   
   
 
-####Qualities#
-To begin, the basic 'unit' of Quality Settings are the individual Qualities.  The Qualities available are:
+##Quality detection/determination  
+
+To understand the quality setting, you first need to understand how the quality is detected/determent.
+When SickRage starts a search for your shows, it will collect all the titles from those results. The next step is checking those titles for quality names. Examples are x264 or 720p etc. From those found quality names SickRage determinates the quality of a file. In the list below you will find what a title needs to contain to be marked as a quality.
+ 
+The Qualities are:
 
 * SD TV
     * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]  
@@ -43,8 +47,6 @@ All of these settings will find files with the required Media Extensions
 
 These Settings are broken into two main parts: Preset Qualities and Custom Qualities
   
-  
-
 ####Preset Qualities#
 
 Preset Qualities are groups of Qualities where the **first** Quality that is found which matches will satisfy the download request.
