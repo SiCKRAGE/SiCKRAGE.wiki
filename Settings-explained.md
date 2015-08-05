@@ -1,4 +1,4 @@
-[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) [ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  
+[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) [ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  
 
 * Here you find more detailed information about SickRage's settings.
 
@@ -18,7 +18,7 @@ Should SickRage update/refresh the shows information from the indexers on startu
 `Update shows on snatch`  
 Lers SickRage update the shows data when an episode is snached.  
 `Send to trash for actions`  
-This option lets SickRage move the files to a recicle bin instead of the normal perminant delete. Note doesnt work on all Operating Systems.  
+This option lets SickRage move the files to a recycle bin instead of the normal permanent delete. Note doesn't work on all Operating Systems.  
 `Log file folder location`  
 Lets you set a custom location for the log file. Also can be handy if you use a NAS to store the log on a usb stick. That allows the disks to go into standby and spin down.  
 `Number of Log files saved`  
@@ -123,7 +123,8 @@ only needed if OS is unable to locate git from env
 Removes untracked files and performs a hard reset on git branch automatically to help resolve update and missing files issues.  
 
 ##Backup  
-* This sections allows you to create an backup of your SickRage settings. The files include : 
+
+* This sections allows you to create an backup of your SickRage settings. The files include :  
 sickbeard.db That contains all your shows  
 config.ini That contains all your settings  
 Cache folder That contains all your search results  
