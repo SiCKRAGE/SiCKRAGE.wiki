@@ -28,15 +28,17 @@ There are Many different Status Types that are used for at what state/stage the 
 
 * **Wanted**
     * is wanted
-    * is not downloaded
+    * is not yet downloaded
     * has a zero count toward Individual Episode Count
     * is included in Total Episode Count  
 
 * **Snatched**
-    * is wanted
-    * has been found and started to download
+    * is wanted, has been found and sent to the download client
     * has a zero count toward Individual Episode Count
     * is included in Total Episode Count  
+* **Failed**
+    * has been snatched but failed to download
+    * marks the episode as one to try for an alternative release
 
 * **Downloaded ([Quality])**
     * has been found and completed download
