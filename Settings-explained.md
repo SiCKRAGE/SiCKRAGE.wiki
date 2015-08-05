@@ -317,11 +317,59 @@ Name Anime shows differently than regular shows
 
 **Home Theater/NAS**  
 
+`KODI`
+A free and open source cross-platform media center and home entertainment system software with a 10-foot user interface designed for the living-room TV.  
+`Plex Media Server`  
+Experience your media on a visually stunning, easy to use interface on your Mac connected to your TV. Your media library has never looked this good!  
+`Plex Media Client`  
+`Emby`  
+`NMJ`  
+A home media server built using other popular open source technologies.  
+The Networked Media Jukebox, or NMJ, is the official media jukebox interface made available for the Popcorn Hour 200-series.  
+`NMJv2`  
+The Networked Media Jukebox, or NMJv2, is the official media jukebox interface made available for the Popcorn Hour 300 & 400-series.  
+`Synology`  
+The Synology DiskStation NAS. Synology Indexer is the daemon running on the Synology NAS to build its media database.  
+`Synology Notifier`  
+Synology Notifier is the notification system of Synology DSM  
+`pyTivo`  
+pyTivo is both an HMO and GoBack server. This notifier will load the completed downloads to your Tivo.  
+
+
 **Devices**  
+
+`Growl`  
+A cross-platform unobtrusive global notification system.  
+`Prowl`  
+A Growl client for iOS.  
+`Libnotify`  
+The standard desktop notification API for Linux/*nix systems. This notifier will only function if the pynotify module is installed (Ubuntu/Debian package python-notify).  
+`Pushover`  
+Pushover makes it easy to send real-time notifications to your Android and iOS devices.  
+`Boxcar`  
+Universal push notification for iOS. Read your messages where and when you want them! A subscription will be sent if needed.   
+`Boxcar2`    
+Read your messages where and when you want them!  
+`Notify My Android`  
+Notify My Android is a Prowl-like Android App and API that offers an easy way to send notifications from your application directly to your Android device.  
+`Pushalot`  
+Pushalot is a platform for receiving custom push notifications to connected devices running Windows Phone or Windows 8.  
+`Pushbullet`  
+Pushbullet is a platform for receiving custom push notifications to connected devices running Android and desktop Chrome browsers.  
+`Free Mobile`  
+Free Mobile is a famous French cellular network provider.
+It provides to their customer a free SMS API.  
 
 **Social**  
 
-##Anime
+`Twitter`  
+A social networking and microblogging service, enabling its users to send and read other users' messages called tweets.  
+`Trakt`  
+trakt helps keep a record of what TV shows and movies you are watching. Based on your favorites, trakt recommends additional shows and movies you'll enjoy!  
+`Email`  
+Allows configuration of email notifications on a per show basis.  
+
+##Anime  
 
 **AnimeDB Settings**  
 `Enable`  
