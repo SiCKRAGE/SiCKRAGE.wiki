@@ -8,7 +8,7 @@ One of the most important settings is the quality setting for your shows. This i
 To understand the quality setting, you first need to understand how the quality is detected/determent.
 When SickRage starts a search for your shows, it will collect all the titles from those results. The next step is checking those titles for quality names. Examples are x264 or 720p etc. From those found quality names SickRage determinates the quality of a file. In the list below you will find what a title needs to contain to be marked as a certain quality.
  
-##The Qualities are:
+##Determent the Qualities:
 
 * SD TV
     * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p] or;
@@ -36,17 +36,19 @@ When SickRage starts a search for your shows, it will collect all the titles fro
 * 1080p BluRay
     * File name contains 1080p and Bluray or HDDVD or B\[R\D]Rip and x264  
 
-(All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).)
+(All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).)  
+
+This quality determination also apply's to imported/already downloaded files. So when you rename your files and they dont include the valid quality names, they can be detected as `Unknown` by SickRage.!  
+
   
 ##Difference between Preset and Custom Qualities
 
-Now that you are aware of what a title needs to contain, we can proceed with actually choosing and setting a quality.
-There are two ways to setup your wanted quality's. [Preset Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#preset-qualities) witch are pre-configured quality options that you can select or [Custom Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#custom-qualities) if you want to set your own advanced wanted quality's.  
+Now that you are aware of what a title needs to contain, we can proceed with actually choosing and setting a quality. There are two ways to setup your wanted quality's. [Preset Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#preset-qualities) witch are pre-configured quality options that you can select or [Custom Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#custom-qualities) if you want to set your own advanced wanted quality's.  
 
 
 ##Preset Qualities  
 
-Preset Qualities are groups of Qualities where the **first** Quality that is found which matches will satisfy the download request.
+You can set more than one Present quality per show. But be aware that the first match that SickRage finds on the indexer will be snatched/downloaded. That can be any of the quality's you have set.!  
 
 * Any
     * Will match any available Quality
@@ -59,12 +61,12 @@ Preset Qualities are groups of Qualities where the **first** Quality that is fou
 * HD
     * HD TV or 1080p HD TV or 720p WEB-DL or 1080p WEB-DL or 720p BluRay or 1080p BluRay
 * Custom
-    * Custom Quality gives you the Allowed and Preferred menus, outlined below  
+    * Custom Quality gives you the Allowed and Preferred menus, outlined under [Custom Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#custom-qualities)  
   
 
 Lets give you some real world examples that you need to consider selecting the quality.
-For popular shows, you can basically set every quality as there are probably released in all of those quality's.
-However it might get problematic for more "exotic" and older shows. Maybe those shows where never released as HD/Bluray but only as SD/DVDRip. Needles to say if you only set HD quality for those shows then there is a good chance that SickRage wont find any downloads. So the smart thing is to chose more quality's or select `Any` as quality. Or simply do a quick manual search on the indexer to see in what quality the releases are uploaded.
+For new/popular shows, you can basically set every quality as there are (probably) released in all of those quality's.
+However it might get problematic for more "exotic" and older shows. Maybe those shows where never released as HD/Bluray but only as SD/DVDRip. Needles to say if you only set HD quality for those shows then there is a good chance that SickRage wont find any downloads. So the smart thing is to chose more or `Any` as quality. But most efficient is a old fashion manual search on the indexer to see in what quality the releases are uploaded.
 
 ##Custom Qualities
 
