@@ -106,4 +106,4 @@ This will allow you to get your grubby little hands on the first release that hi
   
   
 ##Media Extensions
-'avi', 'mkv', 'mpg', 'mpeg', 'wmv', 'ogm', 'mp4', 'iso', 'img', 'divx', 'm2ts', 'm4v', 'ts', 'flv', 'f4v', 'mov', 'rmvb', 'vob', 'dvr-ms', 'wtv', 'ogv', '3gp'
+`avi`, `mkv`, `mpg`, `mpeg`, `wmv`, `ogm`, `mp4`, `iso`, `img`, `divx`, `m2ts`, `m4v`, `ts`, `flv`, `f4v`, `mov`, `rmvb`, `vob`, `dvr-ms`, `wtv`, `ogv`, `3gp`
