@@ -313,6 +313,32 @@ Name Anime shows differently than regular shows
 
 **Metadata**  
 
+##Notifications
+
+**Home Theater/NAS**  
+
+**Devices**  
+
+**Social**  
+
+##Anime
+
+**AnimeDB Settings**  
+`Enable`  
+
+`AniDB Username`  
+`AniDB Password`  
+`AniDB MyList`  
+Do you want to add the PostProcessed Episodes to the MyList ?
+
+**Look & Feel**  
+
+`Split show lists`  
+Separate anime and normal shows in groups  
+
+
+
+
 
 
 
