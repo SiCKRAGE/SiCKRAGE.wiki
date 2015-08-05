@@ -11,43 +11,35 @@ When SickRage starts a search for your shows, it will collect all the titles fro
 The Qualities are:
 
 * SD TV
-    * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]  
-or;
+    * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p] or;
     * File name contains web.dl or webrip, or is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]
 * SD DVD
     * File name contains DVDRip or B\[R\D]Rip, and is xvid or divx or x264, but not 720\[i/p] or 1080[i/p]
 * HD TV
-    * File name contains 720p and HDTV and x264, and not 1080\[i/p]  
-or;
+    * File name contains 720p and HDTV and x264, and not 1080\[i/p] or;
     * File name contains "hr.ws.pdtv.x264", and not 1080\[i/p]
 * RawHD TV
-    * File name contains 720p or 1080i and HDTV and MPEG-2  
-or;
+    * File name contains 720p or 1080i and HDTV and MPEG-2 or;
     * File name contains "1080i.HDTV" and h264
 * 1080p HD TV
     * File name contains 1080p and HDTV and x264
 * 720p WEB-DL
-    * File name contains 720p and web.dl and h264  
-or;
-    * File name contains 720p and iTunes and h264  
-or;
+    * File name contains 720p and web.dl and h264 or;
+    * File name contains 720p and iTunes and h264 or;
     * File name contains 720p and webrip and x264
 * 1080p WEB-DL
-    * File name contains 1080p and web.dl and h264  
-or;
-    * File name contains 1080p and iTunes and h264  
-or;
+    * File name contains 1080p and web.dl and h264 or;
+    * File name contains 1080p and iTunes and h264 or;
     * File name contains 1080p and webrip and x264
 * 720p BluRay
     * File name contains 720p and Bluray or HDDVD or B\[R\D]Rip and x264
 * 1080p BluRay
     * File name contains 1080p and Bluray or HDDVD or B\[R\D]Rip and x264  
 
-All of these settings will find files with the required Media Extensions
-
+All of these settings will find files with the required Media Extensions, for an overvieuw of all the supported Media Extentions see  
 These Settings are broken into two main parts: Preset Qualities and Custom Qualities
   
-####Preset Qualities#
+##Preset Qualities  
 
 Preset Qualities are groups of Qualities where the **first** Quality that is found which matches will satisfy the download request.
 
@@ -66,7 +58,7 @@ Preset Qualities are groups of Qualities where the **first** Quality that is fou
   
   
 
-####Custom Qualities#
+##Custom Qualities
 
 The Custom Quality gives you a new menu where you can use two special _categories_ and one special _setting_ to allow for additional customization of your desired SickRage Quality Settings: the **Allowed** Quality and **Preferred** Quality Categories, and the **Archive on First Match** setting.
 
@@ -78,7 +70,7 @@ The Custom Quality gives you a new menu where you can use two special _categorie
   
   
 
-####Basic Examples for Using Quality Settings#
+##Basic Examples for Using Quality Settings
 
 Say you have a show which is popular and easily available, and you want something HD, but not too big of a file size.  Your best Quality Setting choice may be the **Preset Quality** - **HD 720p**.  With that Preset Setting, you'll be able to grab a quick 720p release and keep your file size down.
 
@@ -88,7 +80,7 @@ Maybe you're a quality freak and you need to get your 1080p fix with your newest
   
   
 
-####Advanced Custom Examples#
+##Advanced Custom Examples
 
 _I Only Want WEB-DLs_  
 Use the Custom setting to choose the Allowed Qualities of 720p WEB-DL and 1080p WEB-DL.  Nothing but WEB-DLs for you!
@@ -115,5 +107,5 @@ This will allow you to get your grubby little hands on the first release that hi
   
   
   
-####Media Extensions#
+##Media Extensions
 'avi', 'mkv', 'mpg', 'mpeg', 'wmv', 'ogm', 'mp4', 'iso', 'img', 'divx', 'm2ts', 'm4v', 'ts', 'flv', 'f4v', 'mov', 'rmvb', 'vob', 'dvr-ms', 'wtv', 'ogv', '3gp'
