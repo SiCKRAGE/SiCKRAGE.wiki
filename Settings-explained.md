@@ -282,6 +282,11 @@ Fill in your API key that your provider has provided you with.
 Here you can add the categories for your provider. For regular users the categories 5030 (SD) 5040 (HD) and when available 5010 (WEB-DL) are the most important onces. If you only download SD quality shows than only add the category 5030 (SD). No need to add 5040 (HD) & 5010 (WEB-DL) than. This makes searching way more efficient.  There is also a category 5000 (TV) however this contains all TV related shows like anime, foreign, sports, shows, documentary, etc. Lots of witch you probably dont need, and therefor not very efficient to search. In case you are using sports you need to add the category 5060 (Sport) and when you use Anime shows add the category 5070 (Anime).  
 Note, some NZB indexers use a different numbering scheme but you should be able to navigate your way through.  
 
+**Configure Custom Torrent Providers**  
+
+![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9117789/bf39fd74-3c6c-11e5-87ca-1d87a35e476f.png)
+
+
 ##Subtitles Search  
 * This section lets you setup automatic subtitle downloads.  
 
