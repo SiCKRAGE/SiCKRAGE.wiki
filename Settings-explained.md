@@ -1,12 +1,39 @@
-[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) [ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [ Anime ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
+----------
+[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) 
+[ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [ Anime ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
 
-* Here you find more information about SickRage's settings.
+-----------
+
+## The settings (gearwheels) section explained.
+
+* This is the section where you configure SickRage to your likings.  
+As you can see below SickRage supports a massive amount of customization settings, and might lead to some confusion. With this wiki we will try to explain the settings in more details. As many of those settings are for advanced user only, make sure you understand what the settings does before setting.
 
 ![settings-1](https://cloud.githubusercontent.com/assets/7928052/9113047/ad2d370a-3c52-11e5-8a4b-89a68b45d4d6.png)
 
 ##Help & Info
 
 ![help-info](https://cloud.githubusercontent.com/assets/7928052/9113913/5d093ec2-3c57-11e5-846a-b39babe5b3f2.png)
+
+`SR Version:`  
+This show the exact version of SickRage you are using. SickRage gets updated with so called Commits (code updates). And by knowing the last Commit your particulair SickRage is running, you can tell if you missed updates and/or helps the Develpors trouble shooting a problem you have.  
+`SR User:`  
+This shows the user on your system that is running SickRage.  
+`SR Locale:`  
+This shows your Locale (language) setting that your system uses. Its strongly advised that u use UTF-8 to prevent any problems with special characters.  
+`SR Config file:`  
+Shows the location of your config.ini file. It includes all your settings for SickRage.  
+`SR Database file:`  
+Shows the location of your sickbeard.db file. It includes all your shows for SickRage.  
+`SR Cache Dir:`  
+Shows the location of your cache folder. It includes all your search data, banners and other temporary files for SickRage.  
+`SR Log Dir:`  
+Shows the location of your sickrage.log file. It includes all the events, warnings and errors. If you ever experience problems or issues, the log will be your best friend.    
+`SR Arguments:`  
+Shows with what arguments SickRage has been started.  
+`Python Version:`  
+This shows your Python version. SickRage needs a minimal version of 2.7 but the more recent the better. Also make sure pyopenssl and cryptography modules are included in your Python version.  
+
 
 ##General  
 
