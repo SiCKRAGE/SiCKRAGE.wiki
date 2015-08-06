@@ -169,20 +169,39 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 
 **Check for Updates**  
 
+Lets SickRage check if there are any new updated and notify you.  
+
 **Changelog**  
+Shows the page with the Changelog. This lets you see the changes that where made to SickRage and what new functions where added.  
 
 **Restart**  
+Restarts ScikRage  
 
 **Shutdown**  
+Shutsdown Sickrage  
 
 **Logout**  
+Logsout the current user  
 
 **Server status**  
 
+* Shows what processes are running or paused  
+
 ![server-status](https://cloud.githubusercontent.com/assets/7928052/9113801/cf57954c-3c56-11e5-9c4c-1de06ad91a13.png)
 
+`Scheduler`  
+  * `Show Update`  
+  * `Post Process`  
+  * `Backlog`  
+  * `Subtitles Finder`  
+  * `Trakt Checker`  
+  * `Show Queue`  
+  * `Search Queue`  
+  * `Version Check`  
+  * `Proper Finder`  
+  * `Trakt Rolling` 
+  * `Daily Search`  
 
-
-
-
+`Show Queue`  
+Shows the list of queued show processes. When active you will see a list of shows that still need to get processed.  
 
