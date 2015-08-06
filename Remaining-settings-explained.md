@@ -126,17 +126,38 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 * `Error`  
 
 `Filter log by:`  
-* `Backlog`
-* `Check Version`
+* `Backlog`  
+
+* `Check Version`  
+
 * `Daily Searcher`
-* `Error`
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+  
+* `Error`  
+
+* `Event`  
+
+* `Find Proper`  
+
+* `Find Subtitle`  
+
+* `Main`  
+
+* `Post processor`  
+
+* `Search Queue`  
+
+* `Show Queue`  
+
+* `Show Updated`  
+
+* `Tornado`  
+
+* `Trakt Checker`  
+
+* `Trakt Rolling`  
+
+* `Threat`  
+
 
 `Search log by:`  
 
