@@ -1,4 +1,4 @@
-##Manage  
+##The Manage menu 
 
 This Pull down menu gives you various Manage options to maintain your shows.
 
@@ -6,9 +6,12 @@ This Pull down menu gives you various Manage options to maintain your shows.
 
 ##Mass Update
 
-Mass Update allows you to change settings of multiple shows at once.
+* Mass Update is a very powerful tool that allows you to change settings of multiple shows at once. So no more need to go over every single show/episode and change the setting.  
+
 ![mass-update-1](https://cloud.githubusercontent.com/assets/7928052/9113032/98d9636e-3c52-11e5-854f-9deefe100a01.png)
 ![mass-update-2](https://cloud.githubusercontent.com/assets/7928052/9113037/a1adee10-3c52-11e5-8f2d-544e628ec495.png)
+
+
 
 
 ##Backlog overview  
