@@ -1,6 +1,6 @@
 [ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) [ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [ Anime ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
 
-* Here you find more detailed information about SickRage's settings.
+* Here you find more information about SickRage's settings.
 
 ##General  
 
@@ -125,9 +125,9 @@ Removes untracked files and performs a hard reset on git branch automatically to
 ##Backup  
 
 * This sections allows you to create an backup of your SickRage settings. The files include :  
-sickbeard.db That contains all your shows  
-config.ini That contains all your settings  
-Cache folder That contains all your search results  
+  * `sickbeard.db` That contains all your shows  
+  * `config.ini` That contains all your settings  
+  * `Cache folder` That contains all your search results  
 
 `Backup`  
 Lets you set the backup folder where SickRage saves your backup.
@@ -136,6 +136,8 @@ Lets you set the backup folder where SickRage saves your backup.
 Lets you browse and select your backup file to be restored.  
 
 ##Search Settings  
+
+* This sections allows you to set all Search related settings.  
 
 **Episode Search**  
 `Randomize Providers`  
@@ -203,6 +205,8 @@ Here you can set a manual download location. If blank the default Download Stati
 
 ##Search Providers  
 
+* This sections allows you to setup your Search Providers  
+
 **Provider Priorities**  
 This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
 
@@ -258,10 +262,11 @@ MKV episodes can have build-in subtitles. If you want to ignore those enable thi
 This allows you to run an script after a subtitle was downloaded.  Can be useful if you want to insert the subtitle into an MKV file etc.  
 
 **Subtitle Plugins**  
-* Here you can enable the prefer'd subtitle providers where SickRage should search for subtitles.  
+
+* Here you can enable the preferred subtitle providers where SickRage should search for subtitles.  
 
 ##Post Processing  
-* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc.   
+* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Proseccing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing)  
 
 `TV Download Dir`  This is the folder that SickRage monitors for newly downloaded files/episodes. Once a new file is found the post-processing starts to move the file to your shows folder and take any other actions that you have configured.   
 `Process Episode Method:`  Lets you select what method should be used to move the file to your shows folder. Move is the most used method, but the more advanced [hardlinking](https://en.wikipedia.org/wiki/Hard_link) is recommended in case you want to seed the file with your torrent client.  
@@ -338,7 +343,6 @@ Synology Notifier is the notification system of Synology DSM
 `pyTivo`  
 pyTivo is both an HMO and GoBack server. This notifier will load the completed downloads to your Tivo.  
 
-
 **Devices**  
 
 `Growl`  
@@ -375,25 +379,19 @@ Allows configuration of email notifications on a per show basis.
 ##Anime  
 
 **AnimeDB Settings**  
-`Enable`  
 
+`Enable`  
+Lets you enable the AniDB function/indexer  
 `AniDB Username`  
+Lets you set the AniDB Username  
 `AniDB Password`  
+Lets you set the AniDB Password  
 `AniDB MyList`  
-Do you want to add the PostProcessed Episodes to the MyList ?
+Do you want to add the Post Processed Episodes to the MyList ?  
 
 **Look & Feel**  
 
 `Split show lists`  
 Separate anime and normal shows in groups  
-
-
-
-
-
-
-
-
-
 
 
