@@ -113,7 +113,34 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 
 **View logs (Errors)**  
 
+
 **View logs**  
+
+![log](https://cloud.githubusercontent.com/assets/7928052/9123431/cff95448-3c8f-11e5-939f-7dee11c4a7cf.png)  
+
+`Minimum logging level to display`  
+* `DB`  
+* `Debug`  
+* `Info`  
+* `Warning`  
+* `Error`  
+
+`Filter log by:`  
+* `Backlog`
+* `Check Version`
+* `Daily Searcher`
+* `Error`
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+`Search log by:`  
+
+
 
 ## Settings  (wrench and screwdriver)
 
