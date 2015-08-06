@@ -35,33 +35,38 @@ Now you have the opportunity to set the following settings for all selected show
 `Quality`  
 
 `Archive on first match`  
-Enable/disable Archive on first match for the shows.
+Enable/disable Archive on first match for the shows.  
 `Flatten Folders`  
-Enable/disable Flatten Folders for the shows.
+Enable/disable Flatten Folders for the shows.  
 `Paused`  
-Enable/disable Paused for the shows.
+Enable/disable Paused for the shows.  
 `Default episode status`  
-Set the Default episode status for all selected shows
+Set the Default episode status for all selected shows  
 `Scene numbering`  
-Enable/disable Scene numbering for the shows.
+Enable/disable Scene numbering for the shows.  
 `Anime`  
-Enable/disable Anime for the shows.
+Enable/disable Anime for the shows.  
 `Sports`  
-Enable/disable Sports for the shows.
+Enable/disable Sports for the shows.  
 `Air by date`  
-Enable/disable Air by date for the shows.
+Enable/disable Air by date for the shows.  
 `subtitles`  
-Enable/disable subtitles for the shows.
+Enable/disable subtitles for the shows.  
 
 For more details on the functions them self see the [show settings explanation](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained).
 
 ##Backlog overview  
 
+* The Backlog Overview gives you a overview of what shows are wanted but not successfully downloaded by the Daily search. In case the episode has the color Yellow, SickRage will search that episode in a higher quality.    
 ![backlog-overview](https://cloud.githubusercontent.com/assets/7928052/9112947/47bfba6e-3c52-11e5-8027-0ab3980128fe.png)
 
 
 ##Manage Searches  
 
+* This page will allow you to force a :  
+  * Daily search  
+  * Backlog search     
+  * Find propers search   
 
 ![manage-searches](https://cloud.githubusercontent.com/assets/7928052/9113021/8ceda844-3c52-11e5-8fe0-8933672fe883.png)
 
