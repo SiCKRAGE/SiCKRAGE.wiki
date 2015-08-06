@@ -8,7 +8,6 @@
 * [I have problems updating or my installation got corrupt. What now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#i-have-problems-updating-or-my-installation-got-corrupt-what-now)
 * [I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#im-currently-using-the-sabtosickbeard-script-with-sabnzb-however-failed-downloads-dont-work)
 * [SickRage doenst show banners for my TVRage shows. Why.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#sickrage-doenst-show-banners-for-my-tvrage-shows-why)
-* [SickRage sets new shows to skipped or archived and doesn't download them.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#sickrage-sets-new-shows-to-skipped-or-archived-and-doesnt-download-them)
 * [Error: Rar Not Supported: No suitable RAR unpacker installed](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#error-rar-not-supported-no-suitable-rar-unpacker-installed)
 * [I'm getting SSL errors what now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#im-getting-ssl-errors-what-now)
 * [Can i support SickRage.? And how.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#can-i-support-sickrage-and-how)
@@ -86,10 +85,6 @@ Switch to the [NZBtoMedia](https://github.com/clinton-hall/nzbToMedia) scripts. 
 ## SickRage doenst show banners for my TVRage shows. Why.?  
 Sadly TVRage doens't support banners. However you can add them manually.
 See our [Banners for TVRage shows](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Banners-for-TVRage-shows) section how to accomplice that.  
-
-## SickRage sets new shows to skipped or archived and doesn't download them. 
-Check the Default Show Status that you have set for the show. 
-See the [Default Show Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) section for more information.  
 
 ##Error: Rar Not Supported: No suitable RAR unpacker installed
 SickRage has the ability to unpack RAR-archived releases but require the external `unrar` command on Linux, Mac, FreeBSD and other Unix OS. In Windows, it use unrar.dll(x86) or unrar64.dll(x86_64) which are included in SickRage.
