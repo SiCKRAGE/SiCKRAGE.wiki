@@ -269,21 +269,21 @@ Here you can set a manual download location. If blank the default Download Stati
 
 * This sections allows you to setup your Search Providers  
 
-
 **Provider Priorities**  
-This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
 
-*Build-in NZB and Custom Providers
+This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched. Al-trough SickRage has already a large number of build-in providers it can be that your favorite provider is not yet added. Dont worry, SickRage has the possibility to add almost every NZB/Torrent provider that is out there. This can be done by adding a Custom provider. Especially for NZB providers its better to set them up manually, that gives you the most flexibility and efficiency while  searching. For more information see the explanations below.   
+
+**Build-in NZB (and Custom) Providers**
 
 ![provider-priorities-nzb](https://cloud.githubusercontent.com/assets/7928052/9118117/b7378a40-3c6e-11e5-853c-46080e479b1f.png)
 
-*Build-in Torrent providers (as of Juli 2015)
+**Build-in Torrent providers (as of Juli 2015)**
 
 ![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9118154/e6bea474-3c6e-11e5-9daf-2f5a795cb38f.png)
 
 **Provider Options**  
 
-* This sections allows you to configure the providers.  
+* This sections allows you to configure the providers.    
 
 ![provider-options](https://cloud.githubusercontent.com/assets/7928052/9117428/5d82eec6-3c6a-11e5-8268-185997a06679.png)
 
