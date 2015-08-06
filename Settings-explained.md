@@ -305,7 +305,9 @@ Do you only want to search episodes packs with this provider.?
 
 **Configure Custom Newznab Providers**  
 
-![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9119839/2a2363da-3c79-11e5-93d3-d28caf73327b.png)
+* SickRage lets you add almost every NZB Indexer out there. The custom Newznab is the preferred way of adding an NZB indexer. You might ask yourself if its not better to build them in? Well its not... Firstly there are so many NZB indexers out there that it is impossible to add them all. But even a better reason is that you can search far more efficient if you add/configure the indexer manually. An indexer uses category's to search. Generally they are divided between SD, HD, Sports, Anime etc. Now lets say you only need HD releases than there is no point in adding/enabling all the others. Same if you only need Sports. This method is far more efficient then building-in a provider and using all the category's by default.  
+
+![configure-custom-newznab-providers](https://cloud.githubusercontent.com/assets/7928052/9119938/b921face-3c79-11e5-8abd-ce8c7d0699cb.png)
 
 `Select provider:`  
 Here you can add a new custom newznab provider by selecting --add new provider-- or modify an already added custom provider.  
@@ -323,7 +325,7 @@ Note, some NZB indexers use a different numbering scheme but you should be able 
 
 * SickRage let you add Torrent providers that are currently not build-in yet. The only requirement is that the Torrent site has an RSS feed. Most of them do, and some let you even customize the feed so only the results you want are added. This makes it very efficient and quick to search.  
 
-![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9119748/ae0c917c-3c78-11e5-86f4-e4fdad161b7b.png)
+![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9119839/2a2363da-3c79-11e5-93d3-d28caf73327b.png)
 
 `Select Provider:`  
 Lets you select and add a custom torrent provider.  
