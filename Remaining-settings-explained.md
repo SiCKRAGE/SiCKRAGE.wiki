@@ -72,10 +72,16 @@ For more details on the functions them self see the [show settings explanation](
 
 ##Episodes Status Management  
 
+* Lets you change the Episode status of a certain type to another.  
 
 ![episode-overrview](https://cloud.githubusercontent.com/assets/7928052/9112962/56c10040-3c52-11e5-8939-c71a0c520e51.png)
 
+First select the episodes that you want to change. For example you want to set all `skipped` episodes to `wanted`. When selected push on Manage.
+
 ![episode-overrview-2](https://cloud.githubusercontent.com/assets/7928052/9113729/886a297e-3c56-11e5-9df6-90da63e2977f.png)
+
+Now you see an new screen witch is almost identical, You now you have to select the `skipped` shows/episodes and set the new status that you want. In our example that is `Wanted` so select `Wanted` and click on Go. Now all the `Skipped` shows that you had selected are set to wanted. 
+
 
 ##Failed Downloads  
 
