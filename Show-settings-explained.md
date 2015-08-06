@@ -1,7 +1,12 @@
+
+
+-------------------
+
 [ [Buttons Info navigation and settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#buttons-info-navigation-and-settings) [ [Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#edit-button)   
 
-SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
+---------------------
 
+SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
 
 ##Buttons Info navigation and settings  
@@ -28,7 +33,7 @@ Lets you hide specials from the page.
 9 `Seasons`  
 Lets you quick jump to the selected season.  
 10 `Summery`  
-Summery of the show. This includes  : Name,IMDB score, production country/year, links to indexer/IMDB/XEM, genre, Quality, airtime, Show Status, default EP Status, file path, Scene Name, Size.  
+Summery of the show. This includes  : Name, IMDB score, production country/year, links to indexer/IMDB/XEM, genre, Quality, airtime, Show Status, default EP Status, file path, Scene Name, Size.  
 11 `Setting overview`  
 Gives a quick overview of the most important settings that are in use for the show.  
 12 `Change selected episodes to:`  
@@ -38,7 +43,7 @@ Lets you select what episodes should be showed with what status.
 14 `select columns` 
 This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  The columns that can be set are:   
 `NFO`             Shows if a *.nfo is present for the episode in the folder.  
-`TBN`  
+`TBN`             
 `Episode`         Shows the episode number supplied by the indexer.  
 `Absolute`        Shows the Absolute supplied by the indexer.  
 `Scene`           Adds a field to manually enter a scene number.  
@@ -46,7 +51,7 @@ This lets you customize the columns of the seasons. You can add the seize column
 `Name`            Shows the episode name supplied by the indexer.  
 `File name`       Shows the file name of the episode.  
 `Seize`           Shows the seize of the episode file.  
-`Airdate`         Shows the airdate of the episode.  
+`Airdate`         Shows the air-date of the episode.  
 `Download`  
 `Subtitles`       Shows the subtitles that are downloaded with a small flag.  
 `Status`          Shows the status of the episode. (wanted,skipped, downloaded HDTV etc.)  
@@ -73,7 +78,7 @@ Lets you set the default language for the show. Info, descriptions etc. Note, no
 7  `Paused:`  Lets you pause the show. Prevents shows from being downloaded.  
 8  `Subtitles:`  Enable or disable the automatic download of subtitles for this show.  
 9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.  
-10 `Air by date:`  Select if the shows contains the airdate instead of the normal S01E01 format in the title.   
+10 `Air by date:`  Select if the shows contains the air-date instead of the normal S01E01 format in the title.   
 11 `Sports:`  ?  
 12 `Anime:`  Select if the show only contains an episode number instead of the normal S01E01 format in the title.  
 13 `DVD Order:`  ?  
