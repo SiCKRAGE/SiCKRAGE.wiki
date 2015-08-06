@@ -1,6 +1,6 @@
 ----------
-[ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) 
-[ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [ Anime ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
+[ [Help & Info] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#help--info) [ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) 
+[ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [Anime] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
 
 -----------
 
@@ -320,8 +320,20 @@ Note, some NZB indexers use a different numbering scheme but you should be able 
 
 **Configure Custom Torrent Providers**  
 
+* SickRage let you add Torrent providers that are currently not build-in yet. The only requirement is that the Torrent site has an RSS feed. Most of them do, and some let you even customize the feed so only the results you want are added. This makes it very efficient and quick to search.  
+
 ![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9117789/bf39fd74-3c6c-11e5-87ca-1d87a35e476f.png)
 
+`Select Provider:`  
+Lets you select and add a custom torrent provider.  
+`Provider name`  
+Lets you set a name for the provider.  
+`RSS Url`  
+Set here the RSS URL that you have received from the provider.  
+`Cookies`  
+Here you need to set the settings that are normally included in a cookie. Examples are user-name and password.  
+`search element`  
+?  
 
 ##Subtitles Search  
 * This section lets you setup automatic subtitle downloads.  
