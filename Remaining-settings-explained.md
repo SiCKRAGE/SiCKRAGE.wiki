@@ -248,6 +248,11 @@ Here you can connect directly to the SickRage IRC channel. Jusft for some smallt
 
 ##History  
 
+`Clear history`  
+Allows you to clear the history.  
+`Trim History`  
+Allows you to trim the history to just 30 days.  
+
 `Limit:`  
 Allows you to select how many events should be shown in History.  
 
