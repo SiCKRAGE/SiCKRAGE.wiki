@@ -193,9 +193,10 @@ Lets you browse and select your backup file to be restored.
 
 * This sections allows you to set all Search related settings.  
 
+**Episode Search**  
+
 ![episode-search-1](https://cloud.githubusercontent.com/assets/7928052/9117394/241909ae-3c6a-11e5-9848-3920a40b7400.png)
 
-**Episode Search**  
 `Randomize Providers`  
 By default SickRage searches the provider list from top to the bottom. If you enable this setting, SickRage will randomize the search order.  
 `Download propers`  
