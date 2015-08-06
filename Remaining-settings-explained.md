@@ -211,3 +211,51 @@ Logsout the current user
 `Show Queue`  
 Shows the list of queued show processes. When active you will see a list of shows that still need to get processed.  
 
+
+##News  
+
+Here we try to keep you uptodate with the latest news.  
+
+##IRC  
+
+Here you can connect directly to the SickRage IRC channel. Jusft for some smalltalk of with a quick question.  
+
+##Coming Episodes  
+
+`Layout:`  
+
+ * `Poster`  
+
+
+ * `Calendar`  
+
+ * `Banner`  
+
+ * `List`  
+
+
+`Sort By:`  
+
+ * `Date`  
+ * `Network`  
+ * `Show`  
+
+`View Paused:`  
+
+ * `Hidden`  
+ * `Show`  
+
+
+##History  
+
+`Limit:`  
+Allows you to select how many events should be shown in History.  
+
+`Layout:`  
+ * `Compact`
+ * `Detailed`
+
+
+
+
+
