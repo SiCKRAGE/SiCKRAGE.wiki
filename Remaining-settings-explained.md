@@ -85,7 +85,7 @@ Now you see an new screen witch is almost identical, You now you have to select 
 
 ##Failed Downloads  
 
-* Allows you to enable Failed Downloads. 
+* Allows you to see the Failed Downloads list. 
 
 ![failed-downloads](https://cloud.githubusercontent.com/assets/7928052/9112975/63370ee6-3c52-11e5-89c3-44fe97d8790a.png)
 
@@ -94,12 +94,22 @@ This pages shows you an overview of all the NZB/Torents that are marked as Faile
 
 ##Missed Subtitle Management  
 
+* Lets you search for missing subtitles of your shows.  
+
 ![sub-1](https://cloud.githubusercontent.com/assets/7928052/9113066/ca197d92-3c52-11e5-8b10-9b1b74421118.png)
+
+First you need to select the language that you want to search. You can select an individual language or all that you have set in the subtitle settings.  
+
 ![sub-2](https://cloud.githubusercontent.com/assets/7928052/9113088/d864421a-3c52-11e5-8521-2232094311e4.png)
+
+Next you have to select the shows and/or episodes that you want the subtitles to be found for. Select go to start the process.  
 
 ##Logs & Errors  
 
+* Allows you to see the log file and errors
+
 ![log](https://cloud.githubusercontent.com/assets/7928052/9112992/6f963af4-3c52-11e5-84f7-e6d5c27f925a.png)
+
 
 **View logs (Errors)**  
 
