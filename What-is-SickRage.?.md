@@ -1,3 +1,5 @@
+[ [What is SickRage.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#what-is-sickrage) [ [How does this all work.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#how-does-this-all-work) [ [Features] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#features) [ [Screenshots] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#screenshots) [ [Dependencies] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#dependencies) [ [Forums] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#forums) [[Bugs and Issues] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#bugissues)  
+
 ## What is SickRage.?
 
 SickRage is a program that downloads your favorite TV shows, then processes and stores them in your library.
@@ -43,7 +45,3 @@ This makes SickRage ideal for NAS devices. But can run on almost every other dev
 
 ## Bug/Issues
 [SickRage Issue Tracker](https://github.com/SiCKRAGETV/sickrage-issues)
-
-## Wiki
-https://github.com/SiCKRAGETV/sickrage-issues/wiki/
-
