@@ -66,7 +66,7 @@ Lets you set and remove Scene Exceptions. See [Scene exceptions and numbering](h
 3  `Quality:`  
 Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://github.com/SiCKRAGETV/SickRage/wiki/Quality%20Settings) for more info.  
 4  `Default Episode Status:`  
-Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Default-Show-Status) for more info.  
+Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) for more info.  
 5  `Info Language:`  
 Lets you set the default language for the show. Info, descriptions etc. Note, not subtitles.!  
 6  `Flatten files (no folders):`  
