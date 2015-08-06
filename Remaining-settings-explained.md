@@ -85,7 +85,12 @@ Now you see an new screen witch is almost identical, You now you have to select 
 
 ##Failed Downloads  
 
+* Allows you to enable Failed Downloads. 
+
 ![failed-downloads](https://cloud.githubusercontent.com/assets/7928052/9112975/63370ee6-3c52-11e5-89c3-44fe97d8790a.png)
+
+This pages shows you an overview of all the NZB/Torents that are marked as Failed. In case an NZB/Torrent was wrongly placed in the list you have the possibility to remove it. From time to time you get a bad NZB/Torrent. To prevent SickRage from downloading that same file again you have to add it to the Failed Download list. (failed.db) Otherwise you run the risk that SickRage picks the same file again. If you use NZBtoMedia (nzbtosickbeard for example) this is done automatically. With other methods this is not always the case. When that happens you can go to your show and select the episode and sett he episode status to failed. Or you can click on the hourglass at the end of the episode line for a manual search. You will get a pop-up screen asking if SickRage should mark the episode as Failed.  
+
 
 ##Missed Subtitle Management  
 
