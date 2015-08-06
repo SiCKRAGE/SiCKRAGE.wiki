@@ -2,6 +2,8 @@
 
 * Here you find more information about SickRage's settings.
 
+![settings-1](https://cloud.githubusercontent.com/assets/7928052/9113047/ad2d370a-3c52-11e5-8a4b-89a68b45d4d6.png)
+
 ##General  
 
 **Misc**  
