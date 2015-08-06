@@ -104,7 +104,7 @@ First you need to select the language that you want to search. You can select an
 
 Next you have to select the shows and/or episodes that you want the subtitles to be found for. Select go to start the process.  
 
-##Logs & Errors  
+##Logs & Errors Menu
 
 * Allows you to see the log file and errors
 
