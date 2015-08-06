@@ -4,6 +4,10 @@
 
 ![settings-1](https://cloud.githubusercontent.com/assets/7928052/9113047/ad2d370a-3c52-11e5-8a4b-89a68b45d4d6.png)
 
+##Help & Info
+
+![help-info](https://cloud.githubusercontent.com/assets/7928052/9113913/5d093ec2-3c57-11e5-846a-b39babe5b3f2.png)
+
 ##General  
 
 **Misc**  
