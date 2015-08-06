@@ -10,9 +10,9 @@
 
 ##General  
 
+**Misc**  
 ![misc](https://cloud.githubusercontent.com/assets/7928052/9117286/6a91109e-3c69-11e5-94b7-b70d3b8a0bd7.png)
 
-**Misc**  
 `Default Indexer Language`  
 With this setting you set the default language that needs to be used for your shows and metadata. Note: not for subtitles.!  
 `Launch browser`  
@@ -220,6 +220,7 @@ Set the category that SABnzbd uses for anime shows. Default is anime.
 enable to change priority from HIGH to FORCED. This allows NZBs to even start when SABnzbd is Paused.  
 
 **Torrent Search**  
+
 * This sections allows you to set the torrent download client. 
 
 ![torrent-search](https://cloud.githubusercontent.com/assets/7928052/9117410/404999c2-3c6a-11e5-8bb8-c4c235c84b32.png)
@@ -242,12 +243,12 @@ Here you can set a manual download location. If blank the default Download Stati
 * This sections allows you to setup your Search Providers  
 
 
-
 **Provider Priorities**  
 This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
 
 **Provider Options**  
-This sections allows you to configure the providers.  
+
+* This sections allows you to configure the providers.  
 
 ![provider-options](https://cloud.githubusercontent.com/assets/7928052/9117428/5d82eec6-3c6a-11e5-8268-185997a06679.png)
 
@@ -428,6 +429,8 @@ It provides to their customer a free SMS API.
 
 **Social**  
 
+![social](https://cloud.githubusercontent.com/assets/7928052/9117856/1d42890e-3c6d-11e5-8d08-4bb29feb800c.png)
+
 `Twitter`  
 A social networking and microblogging service, enabling its users to send and read other users' messages called tweets.  
 `Trakt`  
@@ -437,9 +440,10 @@ Allows configuration of email notifications on a per show basis.
 
 ##Anime  
 
+**AnimeDB Settings**  
+
 ![anidb](https://cloud.githubusercontent.com/assets/7928052/9117493/d61a0d60-3c6a-11e5-9eb7-09ff75480be8.png)
 
-**AnimeDB Settings**  
 
 `Enable`  
 Lets you enable the AniDB function/indexer  
