@@ -16,7 +16,7 @@
 * [One of my shows has a missing Network logo.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#one-of-my-shows-has-a-missing-network-logo)
 * [What is post processing.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#what-is-post-processing)
 * [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-the-quality-settings-for-a-show-work)
-
+* [Newly aired shows are not downloading and set to skipped/ignored](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#newly-aired-shows-are-set-to-skippedignored-and-not-downloading)
 
 ##Where are the LOG files located?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
@@ -130,7 +130,7 @@ After an episode is downloaded you can automatically modify/change/work on the f
 ## How do the quality settings for a show work?
 One of the most important things in SickRage are the Quality Settings. The Quality Settings allow you to instruct SickRage what the quality must be and if its snatch, or left alone. For a more detailed explanation see the [Quality Settings](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) section.  
 
-##Newly aired shows are set to skipped/ignored and not downloading?  
+##Newly aired shows are not downloading and set to skipped/ignored  
 
 This is due to a [fix](https://github.com/SiCKRAGETV/SickRage/pull/2078) for a very old bug in SickRage recently. (Juli 2015)  
 
