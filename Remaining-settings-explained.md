@@ -61,6 +61,7 @@ Mass Update allows you to change settings of multiple shows at once.
 
 **Server status**  
 
+![server-status](https://cloud.githubusercontent.com/assets/7928052/9113801/cf57954c-3c56-11e5-9c4c-1de06ad91a13.png)
 
 
 
