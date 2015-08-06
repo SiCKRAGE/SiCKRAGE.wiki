@@ -315,6 +315,8 @@ Name Anime shows differently than regular shows
 
 ##Notifications
 
+* SickRage lets you send notifications to your favorite home Theater/NAS, Devices or Social media service.
+
 **Home Theater/NAS**  
 
 `KODI`
@@ -323,6 +325,7 @@ A free and open source cross-platform media center and home entertainment system
 Experience your media on a visually stunning, easy to use interface on your Mac connected to your TV. Your media library has never looked this good!  
 `Plex Media Client`  
 `Emby`  
+Bringing all of your media together into one place has never been easier. Your Emby Server automatically converts and streams your media on-the-fly to play on any device.  
 `NMJ`  
 A home media server built using other popular open source technologies.  
 The Networked Media Jukebox, or NMJ, is the official media jukebox interface made available for the Popcorn Hour 200-series.  
