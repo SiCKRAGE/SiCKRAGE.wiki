@@ -323,7 +323,7 @@ Note, some NZB indexers use a different numbering scheme but you should be able 
 
 * SickRage let you add Torrent providers that are currently not build-in yet. The only requirement is that the Torrent site has an RSS feed. Most of them do, and some let you even customize the feed so only the results you want are added. This makes it very efficient and quick to search.  
 
-![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9117789/bf39fd74-3c6c-11e5-87ca-1d87a35e476f.png)
+![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9119748/ae0c917c-3c78-11e5-86f4-e4fdad161b7b.png)
 
 `Select Provider:`  
 Lets you select and add a custom torrent provider.  
