@@ -1,4 +1,4 @@
-  
+[ [Buttons Info navigation and settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#buttons-info-navigation-and-settings) [ [Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#edit-button)   
 
 SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
