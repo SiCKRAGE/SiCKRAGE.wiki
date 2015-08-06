@@ -280,7 +280,7 @@ This sections allows you to enable/disable the providers you want to use and dra
 
 **Build-in Torrent providers (as of Juli 2015)**
 
-![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9118154/e6bea474-3c6e-11e5-9daf-2f5a795cb38f.png)
+![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9119748/ae0c917c-3c78-11e5-86f4-e4fdad161b7b.png)
 
 **Provider Options**  
 
@@ -305,7 +305,7 @@ Do you only want to search episodes packs with this provider.?
 
 **Configure Custom Newznab Providers**  
 
-![configure-custom-newznab-providers](https://cloud.githubusercontent.com/assets/7928052/9117434/67fea2a0-3c6a-11e5-91f1-720918ca6790.png)
+![configure-custom-torrent-providers](https://cloud.githubusercontent.com/assets/7928052/9119839/2a2363da-3c79-11e5-93d3-d28caf73327b.png)
 
 `Select provider:`  
 Here you can add a new custom newznab provider by selecting --add new provider-- or modify an already added custom provider.  
