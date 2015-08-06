@@ -16,7 +16,7 @@
 * [One of my shows has a missing Network logo.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#one-of-my-shows-has-a-missing-network-logo)
 * [What is post processing.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#what-is-post-processing)
 * [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#how-do-the-quality-settings-for-a-show-work)
-* [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#newly-aired-shows-are-not-downloading-and-set-to-skippedignored?)
+* [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s#newly-aired-shows-are-not-downloading-and-set-to-skippedignored)
 
 ##Where are the LOG files located?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
