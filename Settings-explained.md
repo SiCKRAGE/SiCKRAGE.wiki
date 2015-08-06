@@ -373,9 +373,10 @@ Name Anime shows differently than regular shows
 
 * SickRage lets you send notifications to your favorite home Theater/NAS, Devices or Social media service.
 
-![notifications](https://cloud.githubusercontent.com/assets/7928052/9117480/b49799dc-3c6a-11e5-806c-99ea83a60ef8.png)
 
 **Home Theater/NAS**  
+
+![home](https://cloud.githubusercontent.com/assets/7928052/9117742/7348b96e-3c6c-11e5-93f9-505a02f240c0.png)
 
 `KODI`
 A free and open source cross-platform media center and home entertainment system software with a 10-foot user interface designed for the living-room TV.  
