@@ -12,14 +12,19 @@ And this whole proses is completely automated. So once you set it up no user int
 This makes SickRage ideal for NAS devices. But can run on almost every other device.
 
 ## Features
+
+SickRage contains a ton of cool features. Some of those are :  
+
+ - Automatic torrent/nzb searching, downloading, and processing at the qualities you want
  - Automatic subtitle downloads for your shows.
- - Build-in Torrent and NZB indexers.
- - Kodi/XBMC library updates, poster/banner/fanart downloads, and NFO/TBN generation
+ - Supports Anime and Sports shows
+ - Largest list of build-in torrent and nzb providers, both public and private
+ - Possibility to add (almost) every NZB/Torrent provider with the custom provider option
+ - Sends notifications to your media server/software and/or mobile/social devices
+ - Can notify Kodi, XBMC, Growl, Trakt, Twitter, and many more when new episodes are available
+ - Updates Kodi library, poster/banner/fanart downloads, and NFO/TBN generation
  - Configurable automatic episode renaming, sorting, and other post-processing
  - Easily see what episodes you're missing, are airing soon, and more
- - Automatic torrent/nzb searching, downloading, and processing at the qualities you want
- - Largest list of supported torrent and nzb providers, both public and private
- - Can notify Kodi, XBMC, Growl, Trakt, Twitter, and more when new episodes are available
  - Searches TheTVDB.com, TVRage.com, and AniDB.net for shows, seasons, episodes, and metadata
  - Episode status management allows for mass failing seasons/episodes to force retrying
  - DVD Order numbering for returning the results in DVD order instead of Air-By-Date order
@@ -31,17 +36,17 @@ This makes SickRage ideal for NAS devices. But can run on almost every other dev
  - Improved failed download handling
  - DupeKey/DupeScore for NZBGet 12+
  - Real SSL certificate validation
- - Supports Anime shows
 
-## Screenshots
+## Screenshots (as of December 2014)
 -[Desktop (Full-HD)](http://imgur.com/a/4fpBk)<br>
 -[Mobile](http://imgur.com/a/WPyG6)
 
 ## Dependencies
- To run SickRage from source you will need Python 2.7.x, Cheetah 2.1.0+, and PyOpenSSL
+To run SickRage You need to have Python 2.7.x installed withe the modules, Cheetah 2.1.0+, PyOpenSSL, and cryptography.
 
 ## Forums
- Any questions or setup info your looking for can be found at out forums https://www.sickrage.tv
+In case the [Wiki](https://github.com/SiCKRAGETV/sickrage-issues/wiki) doesn't have the answer to your question, you can always use the forums to seek help. https://www.sickrage.tv  
 
 ## Bug/Issues
-[SickRage Issue Tracker](https://github.com/SiCKRAGETV/sickrage-issues)
+In case you have found a bug and verified that it indeed is a bug, than please report it to our [issue tracker](https://github.com/SiCKRAGETV/sickrage-issues) so that the Developers can investigate.  
+Note, make sure you follow the [guidelines](https://github.com/SiCKRAGETV/sickrage-issues#submitting-a-bugissue-ticket) for posting a bug.  
