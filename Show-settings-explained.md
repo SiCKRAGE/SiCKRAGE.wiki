@@ -42,8 +42,8 @@ Lets you set individual episodes to your preferred status.
 Lets you select what episodes should be showed with what status.   
 14 `select columns` 
 This lets you customize the columns of the seasons. You can add the seize columns or the filename columns etc.  The columns that can be set are:   
-`NFO`             Shows if a *.nfo is present for the episode in the folder.  
-`TBN`             
+`NFO`             Shows if a [*.nfo](http://kodi.wiki/view/NFO_files/tvepisodes) is present for the episode in the folder.  
+`TBN`             Shows if there are covers, banner, posters, thumbnails, or fanart in the folder.  
 `Episode`         Shows the episode number supplied by the indexer.  
 `Absolute`        Shows the Absolute supplied by the indexer.  
 `Scene`           Adds a field to manually enter a scene number.  
