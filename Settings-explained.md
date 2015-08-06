@@ -246,6 +246,14 @@ Here you can set a manual download location. If blank the default Download Stati
 **Provider Priorities**  
 This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
 
+*Build-in NZB and Custom Providers
+
+![provider-priorities-nzb](https://cloud.githubusercontent.com/assets/7928052/9118117/b7378a40-3c6e-11e5-853c-46080e479b1f.png)
+
+*Build-in Torrent providers (as of Juli 2015)
+
+![provider-priorities-torrent](https://cloud.githubusercontent.com/assets/7928052/9118154/e6bea474-3c6e-11e5-9daf-2f5a795cb38f.png)
+
 **Provider Options**  
 
 * This sections allows you to configure the providers.  
@@ -404,6 +412,8 @@ Synology Notifier is the notification system of Synology DSM
 pyTivo is both an HMO and GoBack server. This notifier will load the completed downloads to your Tivo.  
 
 **Devices**  
+
+![devices](https://cloud.githubusercontent.com/assets/7928052/9118103/ae2e7602-3c6e-11e5-9390-ad3affa458d0.png)
 
 `Growl`  
 A cross-platform unobtrusive global notification system.  
