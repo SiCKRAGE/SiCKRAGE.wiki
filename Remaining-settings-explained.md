@@ -26,6 +26,7 @@ Mass Update allows you to change settings of multiple shows at once.
 
 ![episode-overrview](https://cloud.githubusercontent.com/assets/7928052/9112962/56c10040-3c52-11e5-8939-c71a0c520e51.png)
 
+![episode-overrview-2](https://cloud.githubusercontent.com/assets/7928052/9113729/886a297e-3c56-11e5-9df6-90da63e2977f.png)
 
 ##Failed Downloads  
 
