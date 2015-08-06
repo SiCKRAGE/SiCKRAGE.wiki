@@ -10,6 +10,8 @@
 
 ##General  
 
+![misc](https://cloud.githubusercontent.com/assets/7928052/9117286/6a91109e-3c69-11e5-94b7-b70d3b8a0bd7.png)
+
 **Misc**  
 `Default Indexer Language`  
 With this setting you set the default language that needs to be used for your shows and metadata. Note: not for subtitles.!  
@@ -39,7 +41,10 @@ Lets you set a custom timeout value. Dont change unless asked or the indexer is 
 Shows an overview of your added root folder(s). Those are the folders where your shows are located.  
 You can add, edit, delete and set a default folder.  
 
-**Updates**  
+**Updates** 
+
+![update](https://cloud.githubusercontent.com/assets/7928052/9117311/849ca840-3c69-11e5-827f-fc6e96416be0.png)
+ 
 `Check software updates`  
 Lets SickRage check if there are new updates on startup, and at a specific time interval. It updates are available you will see a notification on top of your SickRage page. There you can update and check what changes where made.  
 `Automatically update`  
@@ -50,6 +55,9 @@ Lets you set the time interval for update checks. Once a day is advised to make 
 Let SickRage sent a notification for the update to all notifiers that you have configured/enabled.  
 
 **User Interface (Options for visual appearance.)**  
+
+![interface-1](https://cloud.githubusercontent.com/assets/7928052/9117347/baecfd8c-3c69-11e5-966b-97103876a9a5.png)
+
 `Display theme`  
 Currently there are 2 themes to chose from. The Dark and Light theme. Chose the theme of your preference.  
 `Show all seasons`  
@@ -73,6 +81,9 @@ Lets you set the timezone. Display dates and times in either your timezone or th
 
 
 **Web Interface**  
+
+![web-interface](https://cloud.githubusercontent.com/assets/7928052/9117352/c91aae68-3c69-11e5-99ca-4364fb8ed3a8.png)
+
 `API key`  
 The API key is used by external apps like download clients to communicate with SickRage. Generate a key and add it to your preferred app.  
 `HTTP logs`  
@@ -95,6 +106,9 @@ file name or path to HTTPS key
 ?  
 
 **Advanced Settings**  
+
+![advanced-settings](https://cloud.githubusercontent.com/assets/7928052/9117367/e43a8330-3c69-11e5-9b4c-3f013e4adabe.png)
+
 `CPU throttling:`  
 Lets you control the CPU usage. Can be handy on low powered devices.Note : High is lower and Low is higher CPU use.  
 `Anonymous redirect`  
@@ -115,6 +129,9 @@ Let you set a Proxy to use with SickRage.
 Lets you set the default status of shows that have been deleted or have already been aired and not found in the folder.  
 
 **GitHub**  
+
+![git-hub](https://cloud.githubusercontent.com/assets/7928052/9117373/eff2edac-3c69-11e5-9bcc-be3526440d40.png)
+
 `Branch version:`  
 This shows the Sickrage versions you can select. Master branch is the default and the Develop branch is hidden, and can only be access if a GitHub account is added. However end-users should always use Master and only switch to Develop if asked.  
 `GitHub username`  
@@ -135,8 +152,12 @@ Removes untracked files and performs a hard reset on git branch automatically to
   * `config.ini` That contains all your settings  
   * `Cache folder` That contains all your search results  
 
+![backup](https://cloud.githubusercontent.com/assets/7928052/9117375/0176f924-3c6a-11e5-9983-49653a37402c.png)
+
 `Backup`  
 Lets you set the backup folder where SickRage saves your backup.
+
+![restore](https://cloud.githubusercontent.com/assets/7928052/9117382/0b8dc096-3c6a-11e5-9d03-e291486b7f85.png)
 
 `Restore`  
 Lets you browse and select your backup file to be restored.  
@@ -144,6 +165,8 @@ Lets you browse and select your backup file to be restored.
 ##Search Settings  
 
 * This sections allows you to set all Search related settings.  
+
+![episode-search-1](https://cloud.githubusercontent.com/assets/7928052/9117394/241909ae-3c6a-11e5-9848-3920a40b7400.png)
 
 **Episode Search**  
 `Randomize Providers`  
@@ -174,6 +197,9 @@ Lets you enable failed downloads.  This will also allow adding bad/failed torren
 Removes files left behind from a failed download. Needs to have failed downloads enabled.
 
 **NZB Search**  
+
+![nzb-search](https://cloud.githubusercontent.com/assets/7928052/9117402/31a11904-3c6a-11e5-9ed8-0cc0baf8c3d3.png)
+
 `Search NZBs`  
 Enable this setting if you plan to use NZB's and usenet to snatch your shows.  
 `Send .nzb files to:`  
@@ -196,6 +222,8 @@ enable to change priority from HIGH to FORCED. This allows NZBs to even start wh
 **Torrent Search**  
 * This sections allows you to set the torrent download client. 
 
+![torrent-search](https://cloud.githubusercontent.com/assets/7928052/9117410/404999c2-3c6a-11e5-8bb8-c4c235c84b32.png)
+
 `Search torrents`  
 Enable this function to download yous shows with Torrents.  
 `Send .torrent files to:`  
@@ -213,11 +241,15 @@ Here you can set a manual download location. If blank the default Download Stati
 
 * This sections allows you to setup your Search Providers  
 
+
+
 **Provider Priorities**  
 This sections allows you to enable/disable the providers you want to use and drag&drop them in the order you like them to be searched.  
 
 **Provider Options**  
 This sections allows you to configure the providers.  
+
+![provider-options](https://cloud.githubusercontent.com/assets/7928052/9117428/5d82eec6-3c6a-11e5-8268-185997a06679.png)
 
 `Configure provider:`  
 Those the provider you want to modify. (only enabled providers are shown in the list.)  
@@ -235,6 +267,9 @@ Do you only want to search season packs with this provider.?
 Do you only want to search episodes packs with this provider.?  
 
 **Configure Custom Newznab Providers**  
+
+![configure-custom-newznab-providers](https://cloud.githubusercontent.com/assets/7928052/9117434/67fea2a0-3c6a-11e5-91f1-720918ca6790.png)
+
 `Select provider:`  
 Here you can add a new custom newznab provider by selecting --add new provider-- or modify an already added custom provider.  
 `Provider name:`  
@@ -249,6 +284,8 @@ Note, some NZB indexers use a different numbering scheme but you should be able 
 
 ##Subtitles Search  
 * This section lets you setup automatic subtitle downloads.  
+
+![subtitles-search](https://cloud.githubusercontent.com/assets/7928052/9117443/75459194-3c6a-11e5-9f9c-a265816b2697.png)
 
 `Search Subtitles`  
 Enable if you want SickRage to search and download subtitles.  
@@ -271,8 +308,12 @@ This allows you to run an script after a subtitle was downloaded.  Can be useful
 
 * Here you can enable the preferred subtitle providers where SickRage should search for subtitles.  
 
+![subtitles-plugin](https://cloud.githubusercontent.com/assets/7928052/9117447/81b1ba3e-3c6a-11e5-9e2d-6882c7cf2649.png)
+
 ##Post Processing  
 * In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Proseccing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing)  
+
+![postprocessing-1](https://cloud.githubusercontent.com/assets/7928052/9117456/8b757aec-3c6a-11e5-8f50-b319bc480f00.png)
 
 `TV Download Dir`  This is the folder that SickRage monitors for newly downloaded files/episodes. Once a new file is found the post-processing starts to move the file to your shows folder and take any other actions that you have configured.   
 `Process Episode Method:`  Lets you select what method should be used to move the file to your shows folder. Move is the most used method, but the more advanced [hardlinking](https://en.wikipedia.org/wiki/Hard_link) is recommended in case you want to seed the file with your torrent client.  
@@ -309,6 +350,8 @@ In case a failed download is detected in the TV Download Dir, SickRage will dele
 
 **Episode Naming**  
 
+![episode-naming](https://cloud.githubusercontent.com/assets/7928052/9117466/9c5854b0-3c6a-11e5-9474-2e5be47fcb7d.png)
+
 `Name Pattern:`  
 Lets you set pre configured renaming schemes or add a custom one.  
 `Multi-Episode Style:`  
@@ -324,9 +367,13 @@ Name Anime shows differently than regular shows
 
 **Metadata**  
 
+![metadata](https://cloud.githubusercontent.com/assets/7928052/9117474/a9c2d0b2-3c6a-11e5-9b9d-435d86b43188.png)
+
 ##Notifications
 
 * SickRage lets you send notifications to your favorite home Theater/NAS, Devices or Social media service.
+
+![notifications](https://cloud.githubusercontent.com/assets/7928052/9117480/b49799dc-3c6a-11e5-806c-99ea83a60ef8.png)
 
 **Home Theater/NAS**  
 
@@ -383,6 +430,8 @@ trakt helps keep a record of what TV shows and movies you are watching. Based on
 Allows configuration of email notifications on a per show basis.  
 
 ##Anime  
+
+![anidb](https://cloud.githubusercontent.com/assets/7928052/9117493/d61a0d60-3c6a-11e5-9eb7-09ff75480be8.png)
 
 **AnimeDB Settings**  
 
