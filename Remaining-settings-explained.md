@@ -9,10 +9,51 @@ This Pull down menu gives you various Manage options to maintain your shows.
 * Mass Update is a very powerful tool that allows you to change settings of multiple shows at once. So no more need to go over every single show/episode and change the setting.  
 
 ![mass-update-1](https://cloud.githubusercontent.com/assets/7928052/9113032/98d9636e-3c52-11e5-854f-9deefe100a01.png)
+
+The screens shows you an overview of your shows and what settings they use/have set. 
+Here you can mainly start processes concerning your shows, like removing or starting a subtitle search. :  
+
+`update`
+Forces a full update of your shows data from the indexer. Replaces the old data in the database. Can be helpful in case you have problems with air dates, metadata etc.  
+`rescan`  
+Rescans all the files in your shows folder. Episodes,subtitles and metadata. etc.  
+`Rename`  
+Starts the Renaming proses to rename all the files as you have set under post-processing renaming.    
+`search subtitle`  
+Starts the subtitle search for your show.  
+`Delete`  
+Deletes the Show AND files. Dont confuse it with the Remove function.!  
+`Remove`  
+Removes the show from SickRage. Leaves all files and folders intact.  
+
+
 ![mass-update-2](https://cloud.githubusercontent.com/assets/7928052/9113037/a1adee10-3c52-11e5-8f2d-544e628ec495.png)
 
+To modify the settings of the show itself you have to select the show(s) and push the edit button.  
+Now you have the opportunity to set the following settings for all selected shows. :  
 
+`Quality`  
 
+`Archive on first match`  
+Enable/disable Archive on first match for the shows.
+`Flatten Folders`  
+Enable/disable Flatten Folders for the shows.
+`Paused`  
+Enable/disable Paused for the shows.
+`Default episode status`  
+Set the Default episode status for all selected shows
+`Scene numbering`  
+Enable/disable Scene numbering for the shows.
+`Anime`  
+Enable/disable Anime for the shows.
+`Sports`  
+Enable/disable Sports for the shows.
+`Air by date`  
+Enable/disable Air by date for the shows.
+`subtitles`  
+Enable/disable subtitles for the shows.
+
+For more details on the functions them self see the [show settings explanation](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained).
 
 ##Backlog overview  
 
