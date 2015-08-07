@@ -1,6 +1,6 @@
 ----------------------
 
-[ [What is SickRage.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#what-is-sickrage) [ [How does this all work.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#how-does-this-all-work) [ [Features] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#features) [ [Screenshots] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#screenshots) [ [Dependencies] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#dependencies) [ [Forums] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#forums) [[Bugs and Issues] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#bugissues)  
+[ [What is SickRage.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#what-is-sickrage) [ [How does this all work.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#how-does-this-all-work) [ [Features] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#features) [ [Screenshots] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#screenshots-as-of-december-2014) [ [Dependencies] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#dependencies) [ [Forums] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#forums) [[Bugs and Issues] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#bugissues)  
 
 ------------------------
 
