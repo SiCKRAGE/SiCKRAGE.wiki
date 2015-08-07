@@ -15,12 +15,26 @@
 
 **Adding a new Show**
 
-
 ![add-show-2](https://cloud.githubusercontent.com/assets/7928052/9136715/1b4d7468-3d19-11e5-99ad-ee88c589bda6.png)
+
+*Step 1*  
+
+Once you clicked on the new show button you will be asked to enter the name of the show you like to search/add. In this example "game of thrones". Further you can set a language that you want to use for the show, like descriptions etc. And last the preferred indexer where SickRage should search. When you are ready push search. Now any result found will be showed in the lower part of the screen. Select the show you want end click `next`.  (additionally you can click on the `add` button, however this will skip the advanced setting.!)
+
 
 ![add-show-4](https://cloud.githubusercontent.com/assets/7928052/9136719/1e5e100e-3d19-11e5-8eac-126249d1a446.png)
 
+*Step 2*  
+Now that we have selected the show we are actually going to add it. 
+In case you have not set a Root folder yet, use the `new`button to add one. And again press `next` 
+
 ![add-show-5](https://cloud.githubusercontent.com/assets/7928052/9136720/20969526-3d19-11e5-9ec1-8b5f22226f82.png)
+
+*Step 3*  
+
+Here you have the possibility to customize the shows settings.  
+ *`subtitles`
+
 
 
 **Adding an existing show** 
@@ -94,7 +108,7 @@ Lets you set the location of the shows folder.
 2  `Scene Exception:`  
 Lets you set and remove Scene Exceptions. See [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) for more info.  
 3  `Quality:`  
-Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://github.com/SiCKRAGETV/SickRage/wiki/Quality%20Settings) for more info.  
+Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) for more info.  
 4  `Default Episode Status:`  
 Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) for more info.  
 5  `Info Language:`  
