@@ -119,6 +119,9 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 
 **View logs (Errors)**  
 
+![error](https://cloud.githubusercontent.com/assets/7928052/9134634/500aef36-3d06-11e5-9634-581a72ef33ea.png)
+In case SickRage encounters an error it will be shown on this page. Common errors are timeout errors like when a site is down. Or when you enter a wrong user-name/password. This page will be a great help in case you have an issue. The error will give you an indication where to search for the problem. From time to time you can encounter a "Bug" meaning an error is SickRage's code. Whit so many features, improvements and possible settings that can not be prevented.
+
 
 **View logs**  
 
