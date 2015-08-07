@@ -2,7 +2,7 @@
 
 -------------------
 
-[ [Add Show button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#add-show-button) [ [Buttons Info navigation and settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#buttons-info-navigation-and-settings) [ [Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#edit-button)   
+[ [Add Show button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#add-show-button) [ [Shows overview and buttons explained] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#shows-overview-and-buttons-explained) [ [Shows Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#shows-edit-button)   
 
 ---------------------
 
@@ -37,9 +37,9 @@ Here you have the possibility to customize the shows settings.
 
  * `subtitles`  
 Should subtitles be enabled for this show. Allows SickRage to search for subtitles.  
- * `Status for previously aired episodes`  
+ * `Status for [previously](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
 What status should be set for episodes that have already been aired.?  
- * `Status for all future aired episodes`  
+ * `Status for all [future](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
 What status should be set for episodes that have NOT yet aired.? (Set Wanted or no newly aired episodes will be downloaded!)  
  * `Flatten Folders`  
 
@@ -56,15 +56,38 @@ Now that you have setup all settings press the `add` button.
 
 **Adding an existing show** 
 
+* SickRage also had the ability to add existing shows. Unlike newly added shows and existing show has already a folder with the episodes and/or meta data present. 
+
 ![add-show-6](https://cloud.githubusercontent.com/assets/7928052/9136721/2269690a-3d19-11e5-9521-2e02c45c8126.png)
+
+Adding an existing show basically works the same as a new show. The main difference is that you need to select the folder where the show is located. Set/add the root folder where the show(s) are located and SickRage will give an overview of all the (not yet used) folders and allow you to set an indexer to search.  You can add multiple shows at once or just one singe show. 
+
+In case you are using meta-data/nfo files the adding process go's automatically.  
+
 
 ![add-show-8](https://cloud.githubusercontent.com/assets/7928052/9136723/248cf1f2-3d19-11e5-813e-5a765b4b43ab.png)
 
+Just as adding a new show you can set custom settings for the show(s). If you like to set every shows manually than enable the option `prompt me to set settings for each show`  : 
 
 
+ * `subtitles`  
+Should subtitles be enabled for this show. Allows SickRage to search for subtitles.  
+ * `Status for [previously](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
+What status should be set for episodes that have already been aired.?  
+ * `Status for all [future](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
+What status should be set for episodes that have NOT yet aired.? (Set Wanted or no newly aired episodes will be downloaded!)  
+ * `Flatten Folders`  
 
+ * `Anime`  
+Is this an Anime show and should SickRage use Anime functions.?  
+ * `Scene Numbering`  
+Should SickRage use [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
+ * `Preferred quality of episodes to be downloaded`  
+What [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) should SickRage use.?  
+ * `Save Defaults`  
+This allows the settings you have selected to be saved as defaults, So you dont have to manually select them next time adding a show.  
+Now that you have setup all settings press the `add` button.  
    
-
 
 ##Shows overview and buttons explained  
 
