@@ -367,7 +367,7 @@ This allows you to run an script after a subtitle was downloaded.  Can be useful
 ![subtitles-plugin](https://cloud.githubusercontent.com/assets/7928052/9117447/81b1ba3e-3c6a-11e5-9e2d-6882c7cf2649.png)
 
 ##Post Processing  
-* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Proseccing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing)  
+* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing)  
 
 ![postprocessing-1](https://cloud.githubusercontent.com/assets/7928052/9117456/8b757aec-3c6a-11e5-8f50-b319bc480f00.png)
 
