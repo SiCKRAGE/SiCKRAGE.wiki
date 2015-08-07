@@ -119,8 +119,16 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 
 **View logs (Errors)**  
 
-![error](https://cloud.githubusercontent.com/assets/7928052/9134634/500aef36-3d06-11e5-9634-581a72ef33ea.png)
-In case SickRage encounters an error it will be shown on this page. Common errors are timeout errors like when a site is down. Or when you enter a wrong user-name/password. This page will be a great help in case you have an issue. The error will give you an indication where to search for the problem. From time to time you can encounter a "Bug" meaning an error is SickRage's code. Whit so many features, improvements and possible settings that can not be prevented.
+![error](https://cloud.githubusercontent.com/assets/7928052/9134634/500aef36-3d06-11e5-9634-581a72ef33ea.png)  
+
+In case SickRage encounters an error it will be shown on this page. Common errors are timeout errors like when a site is down. Or when you enter a wrong user-name/password. This page will be a great help in case you have an issue. The error will give you an indication where to search for the problem. From time to time you can encounter a "Bug" meaning an error is SickRage's code. Whit so many features, improvements and possible settings that can not be prevented. To make reporting an bug easy an button will appear called `Submit Errors`
+When you push this button you will get an pop-up screen to ask if you want to submit the error to the SickRage Developers. The error will then be investigated. However before submitting make sure it is an actual error and if it is already reported or not. Also for this function to work you have to setup/add your GitHub account to the SickRage settings and have the debug log setting enabled.
+
+`Clear Errors`  
+Clears the errors from the page  
+
+`Submit Errors`  
+Lets you submit an error to the SickRage developers.  
 
 
 **View logs**  
