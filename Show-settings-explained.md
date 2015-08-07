@@ -7,10 +7,14 @@
 ---------------------
 
 
-##Add Show
+##Add Show button
+
+* This button allows you to add a new or existing show
 
 **Adding a new Show**
+
 ![add-show-1](https://cloud.githubusercontent.com/assets/7928052/9136713/18737ca6-3d19-11e5-9743-ea7e43d0eb50.png)
+
 
 ![add-show-2](https://cloud.githubusercontent.com/assets/7928052/9136715/1b4d7468-3d19-11e5-99ad-ee88c589bda6.png)
 
@@ -32,7 +36,8 @@ SickRage lets you set the individual settings for a show. Below you will find an
 
 
 ##Buttons Info navigation and settings  
-(Reference the numbers to the picture below.)  
+
+![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
 1 `Edit`  
 Opens the edit section of the show. Here you can specify your settings for this show.  
@@ -79,12 +84,10 @@ This lets you customize the columns of the seasons. You can add the seize column
 `Status`          Shows the status of the episode. (wanted,skipped, downloaded HDTV etc.)  
 `Search`          By clicking on the search glass you can manually search for an episode.  
 
-![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
-
 
 ##Edit Button  
 
-(Reference the numbers to the picture below.)  
+![show-edit](https://cloud.githubusercontent.com/assets/7928052/9025903/0968f136-3919-11e5-97ed-a064e493bd02.png)
 
 1  `Location:`  
 Lets you set the location of the shows folder.  
@@ -108,4 +111,4 @@ Lets you set the default language for the show. Info, descriptions etc. Note, no
 15 `Ignored Words:`  All releases containing those words will be skipped.! Use with caution.!  Separate words with a comma, e.g. "word1,word2,word3"  
 16 `Required Words:`  All releases NOT containing those words will be skipped.! Use with caution.! Separate words with a comma, e.g. "word1,word2,word3"  
 
-![show-edit](https://cloud.githubusercontent.com/assets/7928052/9025903/0968f136-3919-11e5-97ed-a064e493bd02.png)
+
