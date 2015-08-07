@@ -6,6 +6,28 @@
 
 ---------------------
 
+
+##Add Show
+
+**Adding a new Show**
+![add-show-1](https://cloud.githubusercontent.com/assets/7928052/9136713/18737ca6-3d19-11e5-9743-ea7e43d0eb50.png)
+
+![add-show-2](https://cloud.githubusercontent.com/assets/7928052/9136715/1b4d7468-3d19-11e5-99ad-ee88c589bda6.png)
+
+![add-show-4](https://cloud.githubusercontent.com/assets/7928052/9136719/1e5e100e-3d19-11e5-8eac-126249d1a446.png)
+
+![add-show-5](https://cloud.githubusercontent.com/assets/7928052/9136720/20969526-3d19-11e5-9ec1-8b5f22226f82.png)
+
+
+**Adding an existing show** 
+
+![add-show-6](https://cloud.githubusercontent.com/assets/7928052/9136721/2269690a-3d19-11e5-9521-2e02c45c8126.png)
+
+![add-show-8](https://cloud.githubusercontent.com/assets/7928052/9136723/248cf1f2-3d19-11e5-813e-5a765b4b43ab.png)
+
+
+
+
 SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
 
 
