@@ -13,6 +13,49 @@ Here we try to keep you uptodate with the latest news.
 
 Here you can connect directly to the SickRage IRC channel. Jusft for some smalltalk of with a quick question.  
 
+##Shows
+
+* Gives you an overview of the shows you have added.  
+
+`Select Column`  
+
+ * `Next episode`  
+
+ * `Prev episode`  
+
+ * `Show`  
+
+ * `Network`  
+
+ * `Quality`  
+
+ * `Downloads`  
+
+ * `Active`  
+
+ * `Status`  
+
+
+`Layout`  
+
+ * `Poster`  
+
+ * `Small Poster`  
+
+ * `Banner`  
+
+ * `List`  
+
+`Search:`  
+Lets you search for an individual show name  
+
+##Add Show
+
+**Adding a new Show**
+
+**Adding an existing show** 
+
+
 ##Coming Episodes  
 
 `Layout:`  
@@ -23,7 +66,7 @@ Shows Coming Episodes as calender with posters
  * `Banner`  
 Shows Coming Episodes as list with large Banners  
  * `List`  
-Shows Coming Episodes as a basic listlist with no posters or banners    
+Shows Coming Episodes as a basic list with no posters or banners    
 
 `Sort By:`  
 
@@ -235,7 +278,7 @@ Shows only the Threat events
 Enter a specific search string  
 
 
-## Settings  (wrench and screwdriver)
+## Options (wrench and screwdriver)
 
 ![settings-2](https://cloud.githubusercontent.com/assets/7928052/9113060/bd905cda-3c52-11e5-8224-79a32047b03b.png)
 
