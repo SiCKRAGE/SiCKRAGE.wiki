@@ -137,15 +137,15 @@ Lets you submit an error to the SickRage developers (Red Arrow)
 
 `Minimum logging level to display`  
 * `DB`  
-
+Shows all available log information?
 * `Debug`  
- 
+Shows Debug/Info/Warning/Error log information?
 * `Info`  
-  
+Shows Info/Warning/Error log information?
 * `Warning`  
- 
+Shows Warning/Error log information?
 * `Error`  
- 
+Shows only Error log information?
 
 `Filter log by:`  
 * `Backlog`  
@@ -182,7 +182,7 @@ Shows only the Trakt Rolling events
 Shows only the Threat events  
 
 `Search log by:`  
-
+Enter a specific search string  
 
 
 ## Settings  (wrench and screwdriver)
@@ -200,29 +200,17 @@ Shows the page with the Changelog. This lets you see the changes that where made
 Restarts ScikRage  
 
 **Shutdown**  
-Shutsdown Sickrage  
+Shuts down SickRage  
 
 **Logout**  
-Logsout the current user  
+Logs-out the current user  
 
 **Server status**  
 
-* Shows what processes are running or paused  
+* Shows what processes are currently running or paused  
 
 ![server-status](https://cloud.githubusercontent.com/assets/7928052/9113801/cf57954c-3c56-11e5-9c4c-1de06ad91a13.png)
 
-`Scheduler`  
-  * `Show Update`  
-  * `Post Process`  
-  * `Backlog`  
-  * `Subtitles Finder`  
-  * `Trakt Checker`  
-  * `Show Queue`  
-  * `Search Queue`  
-  * `Version Check`  
-  * `Proper Finder`  
-  * `Trakt Rolling` 
-  * `Daily Search`  
 
 `Show Queue`  
 Shows the list of queued show processes. When active you will see a list of shows that still need to get processed.  
@@ -239,28 +227,26 @@ Here you can connect directly to the SickRage IRC channel. Jusft for some smallt
 ##Coming Episodes  
 
 `Layout:`  
-
  * `Poster`  
-
-
+Shows Coming Episodes as list with posters  
  * `Calendar`  
-
+Shows Coming Episodes as calender with posters  
  * `Banner`  
-
+Shows Coming Episodes as list with large Banners  
  * `List`  
-
+Shows Coming Episodes as a basic listlist with no posters or banners    
 
 `Sort By:`  
 
  * `Date`  
+Allows you to sort the shows by Date  
  * `Network`  
+Allows you to sort the shows by Network  
  * `Show`  
+Allows you to sort the shows by Show name
 
 `View Paused:`  
-
- * `Hidden`  
- * `Show`  
-
+Allows you to hide or show paused shows in the overview  
 
 ##History  
 
@@ -273,9 +259,10 @@ Allows you to trim the history to just 30 days.
 Allows you to select how many events should be shown in History.  
 
 `Layout:`  
- * `Compact`
- * `Detailed`
-
+ * `Detailed`  
+The Detailed view shows you the most information of the entry's  
+ * `Compact`  
+The Compact view shows you the basic information of the entry's, main difference with Detailed is that plain names are removed and only icons are left  
 
 
 
