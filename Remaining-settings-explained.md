@@ -125,10 +125,10 @@ In case SickRage encounters an error it will be shown on this page. Common error
 When you push this button you will get an pop-up screen to ask if you want to submit the error to the SickRage Developers. The error will then be investigated. However before submitting make sure it is an actual error and if it is already reported or not. Also for this function to work you have to setup/add your GitHub account to the SickRage settings and have the debug log setting enabled.
 
 `Clear Errors`  
-Clears the errors from the page  
+Clears the errors from the page (Yellow Arrow)   
 
 `Submit Errors`  
-Lets you submit an error to the SickRage developers.  
+Lets you submit an error to the SickRage developers (Red Arrow)   
 
 
 **View logs**  
@@ -137,44 +137,49 @@ Lets you submit an error to the SickRage developers.
 
 `Minimum logging level to display`  
 * `DB`  
+
 * `Debug`  
+ 
 * `Info`  
+  
 * `Warning`  
+ 
 * `Error`  
+ 
 
 `Filter log by:`  
 * `Backlog`  
-
+Shows only the Backlog events  
 * `Check Version`  
-
-* `Daily Searcher`
-  
+Shows only the Check Version events  
+* `Daily Searcher`  
+Shows only the Daily Searcher events  
 * `Error`  
-
+Shows only the Error events  
 * `Event`  
-
+Shows only the Event events  
 * `Find Proper`  
-
+Shows only the Find Proper events  
 * `Find Subtitle`  
-
+Shows only the Find Subtitle events  
 * `Main`  
-
+Shows only the Main events  
 * `Post processor`  
-
+Shows only the Post processor events  
 * `Search Queue`  
-
+Shows only the Search Queue events  
 * `Show Queue`  
-
+Shows only the Show Queue events  
 * `Show Updated`  
-
+Shows only the Show Updated events  
 * `Tornado`  
-
+Shows only the Tornado events  
 * `Trakt Checker`  
-
+Shows only the Trakt Checker events  
 * `Trakt Rolling`  
-
+Shows only the Trakt Rolling events  
 * `Threat`  
-
+Shows only the Threat events  
 
 `Search log by:`  
 
