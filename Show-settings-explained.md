@@ -2,7 +2,7 @@
 
 -------------------
 
-[ [Buttons Info navigation and settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#buttons-info-navigation-and-settings) [ [Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#edit-button)   
+[ [Add Show button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#add-show-button) [ [Buttons Info navigation and settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#buttons-info-navigation-and-settings) [ [Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#edit-button)   
 
 ---------------------
 
@@ -19,22 +19,39 @@
 
 *Step 1*  
 
-Once you clicked on the new show button you will be asked to enter the name of the show you like to search/add. In this example "game of thrones". Further you can set a language that you want to use for the show, like descriptions etc. And last the preferred indexer where SickRage should search. When you are ready push search. Now any result found will be showed in the lower part of the screen. Select the show you want end click `next`.  (additionally you can click on the `add` button, however this will skip the advanced setting.!)
+Once you clicked on the new show button you will be asked to enter the name of the show you like to search/add. In this example "game of thrones". Further you can set a language that you want to use for the show, like descriptions etc. And last the preferred indexer where SickRage should search. When you are ready push search. Now any results found will be showed in the lower part of the screen. Select the show you want end click `next`.  (Alternatively you can click on the `add` button, however this will skip the customization settings.!)  
 
 
 ![add-show-4](https://cloud.githubusercontent.com/assets/7928052/9136719/1e5e100e-3d19-11e5-8eac-126249d1a446.png)
 
 *Step 2*  
+
 Now that we have selected the show we are actually going to add it. 
-In case you have not set a Root folder yet, use the `new`button to add one. And again press `next` 
+In case you have not set a Root folder yet, (the folder where you want to place your shows) use the `new` button to add one. And again press `next` 
 
 ![add-show-5](https://cloud.githubusercontent.com/assets/7928052/9136720/20969526-3d19-11e5-9ec1-8b5f22226f82.png)
 
 *Step 3*  
 
-Here you have the possibility to customize the shows settings.  
- *`subtitles`
+Here you have the possibility to customize the shows settings.   
 
+ * `subtitles`  
+Should subtitles be enabled for this show. Allows SickRage to search for subtitles.  
+ * `Status for previously aired episodes`  
+What status should be set for episodes that have already been aired.?  
+ * `Status for all future aired episodes`  
+What status should be set for episodes that have NOT yet aired.? (Set Wanted or no newly aired episodes will be downloaded!)  
+ * `Flatten Folders`  
+
+ * `Anime`  
+Is this an Anime show and should SickRage use Anime functions.?  
+ * `Scene Numbering`  
+Should SickRage use [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
+ * `Preferred quality of episodes to be downloaded`  
+What [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) should SickRage use.?  
+ * `Save Defaults`  
+This allows the settings you have selected to be saved as defaults, So you dont have to manually select them next time adding a show.  
+Now that you have setup all settings press the `add` button.  
 
 
 **Adding an existing show** 
@@ -46,10 +63,10 @@ Here you have the possibility to customize the shows settings.
 
 
 
-SickRage lets you set the individual settings for a show. Below you will find an explanation on how those settings work.   
+   
 
 
-##Buttons Info navigation and settings  
+##Shows overview and buttons explained  
 
 ![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
 
@@ -99,7 +116,7 @@ This lets you customize the columns of the seasons. You can add the seize column
 `Search`          By clicking on the search glass you can manually search for an episode.  
 
 
-##Edit Button  
+##Shows Edit Button  
 
 ![show-edit](https://cloud.githubusercontent.com/assets/7928052/9025903/0968f136-3919-11e5-97ed-a064e493bd02.png)
 
