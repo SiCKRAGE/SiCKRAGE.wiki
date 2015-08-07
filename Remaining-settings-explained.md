@@ -4,6 +4,56 @@
 
 --------------------
 
+
+##News  
+
+Here we try to keep you uptodate with the latest news.  
+
+##IRC  
+
+Here you can connect directly to the SickRage IRC channel. Jusft for some smalltalk of with a quick question.  
+
+##Coming Episodes  
+
+`Layout:`  
+ * `Poster`  
+Shows Coming Episodes as list with posters  
+ * `Calendar`  
+Shows Coming Episodes as calender with posters  
+ * `Banner`  
+Shows Coming Episodes as list with large Banners  
+ * `List`  
+Shows Coming Episodes as a basic listlist with no posters or banners    
+
+`Sort By:`  
+
+ * `Date`  
+Allows you to sort the shows by Date  
+ * `Network`  
+Allows you to sort the shows by Network  
+ * `Show`  
+Allows you to sort the shows by Show name
+
+`View Paused:`  
+Allows you to hide or show paused shows in the overview  
+
+##History  
+
+`Clear history`  
+Allows you to clear the history.  
+`Trim History`  
+Allows you to trim the history to just 30 days.  
+
+`Limit:`  
+Allows you to select how many events should be shown in History.  
+
+`Layout:`  
+ * `Detailed`  
+The Detailed view shows you the most information of the entry's  
+ * `Compact`  
+The Compact view shows you the basic information of the entry's, main difference with Detailed is that plain names are removed and only icons are left  
+
+
 ##The Manage menu 
 
 This Pull down menu gives you various Manage options to maintain your shows.
@@ -214,55 +264,6 @@ Logs-out the current user
 
 `Show Queue`  
 Shows the list of queued show processes. When active you will see a list of shows that still need to get processed.  
-
-
-##News  
-
-Here we try to keep you uptodate with the latest news.  
-
-##IRC  
-
-Here you can connect directly to the SickRage IRC channel. Jusft for some smalltalk of with a quick question.  
-
-##Coming Episodes  
-
-`Layout:`  
- * `Poster`  
-Shows Coming Episodes as list with posters  
- * `Calendar`  
-Shows Coming Episodes as calender with posters  
- * `Banner`  
-Shows Coming Episodes as list with large Banners  
- * `List`  
-Shows Coming Episodes as a basic listlist with no posters or banners    
-
-`Sort By:`  
-
- * `Date`  
-Allows you to sort the shows by Date  
- * `Network`  
-Allows you to sort the shows by Network  
- * `Show`  
-Allows you to sort the shows by Show name
-
-`View Paused:`  
-Allows you to hide or show paused shows in the overview  
-
-##History  
-
-`Clear history`  
-Allows you to clear the history.  
-`Trim History`  
-Allows you to trim the history to just 30 days.  
-
-`Limit:`  
-Allows you to select how many events should be shown in History.  
-
-`Layout:`  
- * `Detailed`  
-The Detailed view shows you the most information of the entry's  
- * `Compact`  
-The Compact view shows you the basic information of the entry's, main difference with Detailed is that plain names are removed and only icons are left  
 
 
 
