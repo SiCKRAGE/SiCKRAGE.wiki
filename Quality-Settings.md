@@ -1,3 +1,9 @@
+=========================
+
+
+=========================
+
+
 ## Quality Settings
 
 One of the most important settings is the quality setting for your shows. This informs SickRage of the quality that it should search for on your favorite NZB/Torrent indexer. Make sure that you understand the processes of how the quality detection works, and how to set it up correctly.   
@@ -6,35 +12,38 @@ One of the most important settings is the quality setting for your shows. This i
 ##Quality detection/determination  
 
 To understand the quality setting, you first need to understand how the quality is detected/determent.
-When SickRage starts a search for your shows, it will collect all the titles from those results. The next step is checking those titles for quality names. Examples are x264 or 720p etc. From those found quality names SickRage determinates the quality of a file. In the list below you will find what a title needs to contain to be marked as a certain quality.
+When SickRage starts a search for your shows, it will collect all the titles from those results. The next step is checking those titles for quality names. (Examples of those names are x264 or 720p etc.) From those found quality names SickRage determinates the quality of a file. For HDTV quality the title needs to contain `720p` + `HDTV` + `x264` = `HD TV` Quality.
+In the list below you will find what a title needs to contain to be marked as a certain quality.
  
-##Determent the Qualities:
+##Quality names to recognize the Quality of a file:  
 
-* SD TV
-    * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p] or;
-    * File name contains web.dl or webrip, or is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]
-* SD DVD
-    * File name contains DVDRip or B\[R\D]Rip, and is xvid or divx or x264, but not 720\[i/p] or 1080[i/p]
-* HD TV
-    * File name contains 720p and HDTV and x264, and not 1080\[i/p] or;
-    * File name contains "hr.ws.pdtv.x264", and not 1080\[i/p]
-* RawHD TV
-    * File name contains 720p or 1080i and HDTV and MPEG-2 or;
-    * File name contains "1080i.HDTV" and h264
-* 1080p HD TV
-    * File name contains 1080p and HDTV and x264
-* 720p WEB-DL
-    * File name contains 720p and web.dl and h264 or;
-    * File name contains 720p and iTunes and h264 or;
-    * File name contains 720p and webrip and x264
-* 1080p WEB-DL
-    * File name contains 1080p and web.dl and h264 or;
-    * File name contains 1080p and iTunes and h264 or;
-    * File name contains 1080p and webrip and x264
-* 720p BluRay
-    * File name contains 720p and Bluray or HDDVD or B\[R\D]Rip and x264
-* 1080p BluRay
-    * File name contains 1080p and Bluray or HDDVD or B\[R\D]Rip and x264  
+This shows you what a title needs to contain to be recognized as a Quality in SickRage.
+
+* **SD TV**
+    * File name contains `PDTV` or `HDTV` or `DSR` or `TVRIP`, and is `xvid` or `x264` or `h264`, but not `720` or `1080` or;
+    * File name contains `web.dl` or `webrip`, or is `xvid` or `x264` or `h264`, but not `720p` or `1080p`
+* **SD DVD**
+    * File name contains `DVDRip` or `B\[R\D]Rip`, and is `xvid` or `divx` or `x264`, but not `720p` or `1080p`
+* **HD TV**
+    * File name contains `720p` and `HDTV` and `x264`, and not `1080p`] or;
+    * File name contains `hr.ws.pdtv.x264`, and not `1080p`
+* **RawHD TV**
+    * File name contains `720p` or `1080i` and `HDTV` and `MPEG-2` or;
+    * File name contains `1080i.HDTV` and `h264`
+* **1080p HD TV**
+    * File name contains `1080p` and `HDTV` and `x264`
+* **720p WEB-DL**
+    * File name contains `720p` and `web.dl` and `h264` or;
+    * File name contains `720p` and `iTunes` and `h264` or;
+    * File name contains `720p` and `webrip` and `x264`
+* **1080p WEB-DL**
+    * File name contains `1080p` and `web.dl` and `h264` or;
+    * File name contains `1080p` and `iTunes` and `h264` or;
+    * File name contains `1080p` and `webrip` and `x264`
+* **720p BluRay**
+    * File name contains `720p` and `Bluray` or `HDDVD` or `B\[R\D]Rip` and `x264`
+* **1080p BluRay**
+    * File name contains `1080p` and `Bluray` or `HDDVD` or `B\[R\D]Rip` and `x264`  
 
 (All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).)  
 
@@ -50,17 +59,17 @@ Now that you are aware of what a title needs to contain, we can proceed with act
 
 You can set more than one Present quality per show. But be aware that the first match that SickRage finds on the indexer will be snatched/downloaded. That can be any of the quality's you have set.!  
 
-* Any
+* **Any**
     * Will match any available Quality
-* SD
+* **SD**
     * SD TV or SD DVD
-* HD720p
+* **HD720p**
     * HD TV or 720p WEB-DL or 720p BluRay
-* HD1080p
+* **HD1080p**
     * 1080p HD TV or 1080p WEB-DL or 1080p BluRay
-* HD
+* **HD**
     * HD TV or 1080p HD TV or 720p WEB-DL or 1080p WEB-DL or 720p BluRay or 1080p BluRay
-* Custom
+* **Custom**
     * Custom Quality gives you the Allowed and Preferred menus, outlined under [Custom Qualities](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#custom-qualities)  
   
 
