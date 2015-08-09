@@ -1,6 +1,10 @@
 ##What is Post Processing?
 
-Post Processing is a name for action that are taken when a file is downloaded. You can think of moving the file, renaming or some other process you prefer.  
+Post Processing is a name for a collection of actions that are taken after a file is downloaded. You can think of moving the file, renaming or any other process you prefer.  
+
+##Post Processing explained
+
+To start Post Processing in SickRage you have 3 possibility's. The fist (default) one is to let SickRage scan/monitor the `TV Download Dir` for newly downloaded episodes by your download client. Once SickRage detects a new file the Post processing starts. The second possibility is [Manual Post Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing#manual-post-processing). The third method is using a script to inform SickRage that a new episode was downloaded. This is the ideal/preferred way for NAS devices. As this method doesn't need the constant scanning of the `TV Download Dir` it will allow the hard disks to go into sleep. Some might already be familiar with the SABtoSickbeard script that is used in combination with SABNZBz. However not all download clients support the running of those scripts after a download so SickRage can be informed. 
 
 ##Manual Post Processing
 
