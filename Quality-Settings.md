@@ -20,7 +20,7 @@ In the list below you will find what a title needs to contain to be marked as a 
 This shows you what a title needs to contain to be recognized as a Quality in SickRage.
 
 * **SD TV**
-    * File name contains `PDTV` or `HDTV` or `DSR` or `TVRIP`, and is `xvid` or `x264` or `h264`, but not `720` or `1080` or;
+    * File name contains `PDTV` or `HDTV` or `DSR` or `TVRIP`, and is `xvid` or `x264` or `h264`, but not `720p` or `1080p` or;
     * File name contains `web.dl` or `webrip`, or is `xvid` or `x264` or `h264`, but not `720p` or `1080p`
 * **SD DVD**
     * File name contains `DVDRip` or `B\[R\D]Rip`, and is `xvid` or `divx` or `x264`, but not `720p` or `1080p`
