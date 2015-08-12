@@ -54,6 +54,12 @@ This allows the settings you have selected to be saved as defaults, So you dont 
 Now that you have setup all settings press the `add` button.  
 
 
+** View popular shows**  
+
+This nice feature gives you an overview of the current popular/trending TV shows on [IMDB](http://www.imdb.com/) and lets you add them. It uses the IMDB MOVIEmeter Rating system, that ensures reliably results. Give it a try, and learn the shows you should consider adding.  
+In addition we have a second Trending show feature build in to SickRage. But that is part of Trakt. Simply setup/enable Trakt in SickRage and Trakt trending shows will also be visible under the add shows button.  
+
+
 **Adding an existing show** 
 
 * SickRage also had the ability to add existing shows. Unlike newly added shows and existing show has already a folder with the episodes and/or meta data present. 
