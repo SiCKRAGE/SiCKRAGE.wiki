@@ -78,9 +78,9 @@ Just as adding a new show you can set custom settings for the show(s). If you li
 
  * `subtitles`  
 Should subtitles be enabled for this show. Allows SickRage to search for subtitles.  
- * `Status for [previously](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
+ * `Status for previously aired episodes`  
 What status should be set for episodes that have already been aired.?  
- * `Status for all [future](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) aired episodes`  
+ * `Status for all future aired episodes`  
 What status should be set for episodes that have NOT yet aired.? (Set Wanted or no newly aired episodes will be downloaded!)  
  * `Flatten Folders`  
 
