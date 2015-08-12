@@ -11,7 +11,7 @@
 
 * This button allows you to add a new or existing show
 
-![add-show-1](https://cloud.githubusercontent.com/assets/7928052/9136713/18737ca6-3d19-11e5-9743-ea7e43d0eb50.png)
+![add-show-1]((https://cloud.githubusercontent.com/assets/7928052/9223787/79079902-40fd-11e5-9ac7-f28069a51e21.png)
 
 **Adding a new Show**
 
@@ -91,7 +91,7 @@ Now that you have setup all settings press the `add` button.
 
 ##Shows overview and buttons explained  
 
-![show-overview](https://cloud.githubusercontent.com/assets/7928052/9025754/b545359c-3913-11e5-930f-1a4ccae21030.png)
+![show-overview](https://cloud.githubusercontent.com/assets/7928052/9223802/8bf97ada-40fd-11e5-84b5-f7ddb24d2546.png)
 
 1 `Edit`  
 Opens the edit section of the show. Here you can specify your settings for this show.  
