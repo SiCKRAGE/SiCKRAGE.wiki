@@ -11,7 +11,7 @@
 
 * This button allows you to add a new or existing show
 
-![add-show-1]((https://cloud.githubusercontent.com/assets/7928052/9223787/79079902-40fd-11e5-9ac7-f28069a51e21.png)
+![add-show-1](https://cloud.githubusercontent.com/assets/7928052/9223787/79079902-40fd-11e5-9ac7-f28069a51e21.png)
 
 **Adding a new Show**
 
