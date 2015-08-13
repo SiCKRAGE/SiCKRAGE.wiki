@@ -7,9 +7,12 @@ New to Sickrage? And want to know how all the features work and how to setup tho
 Configuration guides for SickRage:  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
+Reverse Proxy with Nginx on Linux:   
+http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/  
+
 How to migrate Shows library from SickBeard to SickRage?  
 http://www.htpcbeginner.com/sickbeard-to-sickrage-migration/  
-
+(Note, Dont use the old config.ini and sickbeard.db to prevent errors.)
 
 ##Installation Guides
 
@@ -67,9 +70,6 @@ http://www.htpcbeginner.com/install-sickrage-on-ubuntu/
 `Raspberry Pi:`  
 http://www.htpcguides.com/install-sickrage-raspberry-pi-usenet-torrent-tv/  
 http://www.dennisjanssen.be/tutorials/raspberry-pi-media-center/  
-
-`Reverse Proxy with Nginx on Linux:`   
-http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/  
 
 `XBian`  
 http://forum.xbian.org/thread-2650.html  
