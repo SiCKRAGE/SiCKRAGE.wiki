@@ -8,11 +8,11 @@
 
 ##News  
 
-Here we try to keep you uptodate with the latest news.  
+Here we try to keep you uptodate with the latest news. Be sure to check the page from time to time.    
 
 ##IRC  
 
-Here you can connect directly to the SickRage IRC channel. Jusft for some smalltalk of with a quick question.  
+Here you can connect directly to the SickRage IRC channel. Just for some smalltalk or with a quick question.  
 
 ##Shows
 
