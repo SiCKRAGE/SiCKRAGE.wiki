@@ -90,7 +90,9 @@ Now you can access SickRage by opening your favorite browser and go to http://lo
  
 --
 
----
+---  
+
+## Manual installation guides for Windows ##
 
 In case you prefer to do the installation manually, than you can have a look at the below guides. Note that Cheetah isn't necessary anymore, so you dont have to install it.  
 
