@@ -4,16 +4,17 @@
 
 For many novice users installing SickRage on a Windows machine can be confusing.
 Therefore we have created and Windows installer to simplify the process. This installer will download all the necessary files and automatically install them for you. 
-It also will take care of creating a service, so that SickRage will automatically start with windows.  
+It also will take care of creating a service, so that SickRage will automatically start with Windows.
+Both x32 and x64 bit installations are supported and automatically recognized.    
 
 --- 
 
 ## Installing SickRage on Windows ##
  
-Head over to the [SickRage Installer Package](https://github.com/VinceVal/SickRageInstaller/releases) and download the latest release.  
+Head over to the [SickRage Package Installer](https://github.com/VinceVal/SickRageInstaller/releases) and download the latest release.  
 (Special thanks to VinceVal for compiling this installer.)  
 
-Browse to the download location where you ahve placed the file and execute/run the installer.  
+Browse to the folder/location where you have placed the installer file and execute/run it.  
 (You might get a warning from `users account control` that the program is `Unknown`. Just ignore the warning, and click on `OK`.)  
 
 --
@@ -34,14 +35,15 @@ Click on `Next >` to to proceed with the installation.
 
 ![3](https://cloud.githubusercontent.com/assets/7928052/9738298/1576b27a-564b-11e5-94a9-1df9408c0fe7.png)
 
-The next window will ask if you would like a shortcut to be created in your start menu. If not than check the check-box `Don't create a Start Menu folder`  
+The next window will ask if you would like a shortcut to be created in your start menu.  
+If not than check the check-box `Don't create a Start Menu folder`  
 Click on `Next >` to to proceed with the installation.  
 
 --
 
 ![4](https://cloud.githubusercontent.com/assets/7928052/9738293/15725f7c-564b-11e5-997b-edf09e8f50bf.png)
 
-The next window will let you set the port on witch SickRage will run. The default is `8081` and its advised not to change that unless you have a good reason for that.  
+The next window will let you set the port on witch SickRage will run. The default is `8081` and its advised not to change this, unless you have a good reason for it.  
 Click on `Next >` to to proceed with the installation.  
 
 --
@@ -49,14 +51,15 @@ Click on `Next >` to to proceed with the installation.
 ![6](https://cloud.githubusercontent.com/assets/7928052/9738294/1572e820-564b-11e5-83d8-d5066919f89e.png)
 
 The next window will ask if you would like to create a shortcut for SickRage on your desktop.  
+For ease its recommended to create an shortcut on the desktop. But you can also decide to save the URL as a bookmark/favorite in your browser later.  
 Click on `Next >` to to proceed with the installation.  
 
 --
 
 ![7](https://cloud.githubusercontent.com/assets/7928052/9738297/15761806-564b-11e5-83b2-9061f3ddc0db.png)
 
-The next window show you an overview of the settings you have selected and show the dependencies that are going to be installed together with SickRage.  
-Those dependencies are needed to run and update SickRage on a Windows machine.  
+The next window shows you an overview of the settings you have selected and the dependencies that will be installed together with SickRage.  
+(Those dependencies are needed to run and update SickRage on your Windows machine.)  
 Click on `Install` to to processed with the installation.  
 
 --
@@ -75,12 +78,28 @@ The next window will show you the installation of the downloaded files, this can
 
 ![10](https://cloud.githubusercontent.com/assets/7928052/9738299/158adaca-564b-11e5-8c6c-42e12a756d7b.png)
 
-When the installing is complete you will get the `Finish` screen. Simply click on `Finish` to complete the installation. Congratulations, you have successfully installed SickRage. :+1: 
+When the installing is complete you will get the `Finish` screen. Simply click on `Finish` to complete the installation. Congratulations, you have successfully installed SickRage.! :+1: 
 
 --
 
 ![11](https://cloud.githubusercontent.com/assets/7928052/9738300/158b1602-564b-11e5-979c-a1ee277d6a74.png)
 
-Now you can access SickRage by browsing to http://localhost:8081
+Now you can access SickRage by opening your favorite browser and go to http://localhost:8081 to open SickRage's Web-interface.
  
 --
+
+---
+
+In case you prefer to do the installation manually, than you can have a look at the below guides. Note that Cheetah isn't necessary anymore, so you dont have to install it.  
+
+`Windows:`
+http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
+
+`System Service on All Windows Versions:`
+http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
+
+`Windows System Service v2:`
+http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
+
+`Windows basic:`
+https://sickrage.tv/forums/forum/help-support/general-support/3076-installing-sickrage-on-windows?p=3108#post3108 
