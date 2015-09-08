@@ -94,14 +94,14 @@ Now you can access SickRage by opening your favorite browser and go to http://lo
 
 In case you prefer to do the installation manually, than you can have a look at the below guides. Note that Cheetah isn't necessary anymore, so you dont have to install it.  
 
-`Windows:`
+`Windows:`  
 http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
 
-`System Service on All Windows Versions:`
+`System Service on All Windows Versions:`  
 http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
 
-`Windows System Service v2:`
+`Windows System Service v2:`  
 http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
 
-`Windows basic:`
+`Windows basic:`  
 https://sickrage.tv/forums/forum/help-support/general-support/3076-installing-sickrage-on-windows?p=3108#post3108 
