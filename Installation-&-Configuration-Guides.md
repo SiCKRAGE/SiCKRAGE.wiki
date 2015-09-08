@@ -20,6 +20,7 @@ SickRage can be installed on many different OS systems. Below you will find guid
 
 `Windows`
 https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer  
+(Manual installation guides for Windows can be found [here](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer#manual-installation-guides-for-windows).)  
 
 `Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
