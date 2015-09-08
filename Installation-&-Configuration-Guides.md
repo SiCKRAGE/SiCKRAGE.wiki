@@ -4,13 +4,13 @@
 
 New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
 
-Configuration guides for SickRage:  
+`Configuration guides for SickRage:`  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
 
-Reverse Proxy with Nginx on Linux:   
+`Reverse Proxy with Nginx on Linux:`   
 http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/  
 
-How to migrate Shows library from SickBeard to SickRage?  
+`How to migrate Shows library from SickBeard to SickRage?`  
 http://www.htpcbeginner.com/sickbeard-to-sickrage-migration/  
 (Note, Dont use the old config.ini and sickbeard.db to prevent errors.)
 
@@ -18,24 +18,15 @@ http://www.htpcbeginner.com/sickbeard-to-sickrage-migration/
 
 SickRage can be installed on many different OS systems. Below you will find guides for many of them.
 
+`Windows`
+https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer  
+
 `Synology:`  
 http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
 http://www.crisi.ch/sickrage-on-synology-nas/  
 http://markvandersterren.nl/software/installeren-sickrage-op-windows-7/ (DUTCH!)  
 http://www.snelrennen.nl/synology/sickrage/ (DUTCH!)   
 (Note, Most guides use sickbeard-custom for installation, but that isn't necessary anymore. Now there is an official SickRage Package on SynoCommunity.)
-
-`Windows:`  
-http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/  
-
-`System Service on All Windows Versions:`  
-http://www.htpcguides.com/create-sickrage-system-service-windows-versions/  
-
-`Windows System Service v2:`  
-http://www.htpcguides.com/create-sickrage-windows-system-service-v2/  
-
-`Windows basic`  
-https://sickrage.tv/forums/forum/help-support/general-support/3076-installing-sickrage-on-windows?p=3108#post3108  
 
 `Mac:`  
 http://www.htpcguides.com/install-sickrage-mac-osx-usenet-torrent-tv/  
