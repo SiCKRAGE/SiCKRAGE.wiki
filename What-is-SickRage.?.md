@@ -46,7 +46,7 @@ SickRage contains a ton of cool features. Some of those are :
 -[Mobile](http://imgur.com/a/WPyG6)
 
 ## Dependencies
-To run SickRage You need to have Python 2.7.x installed withe the modules, Cheetah 2.1.0+, PyOpenSSL, and cryptography.
+To run SickRage You need to have Python 2.7.x installed with the modules, PyOpenSSL, and cryptography.
 
 ## Forums
 In case the [Wiki](https://github.com/SiCKRAGETV/sickrage-issues/wiki) doesn't have the answer to your question, you can always use the forums to seek help. https://www.sickrage.tv  
@@ -54,3 +54,5 @@ In case the [Wiki](https://github.com/SiCKRAGETV/sickrage-issues/wiki) doesn't h
 ## Bug/Issues
 In case you have found a bug and verified that it indeed is a bug, than please report it to our [issue tracker](https://github.com/SiCKRAGETV/sickrage-issues) so that the Developers can investigate.  
 Note, make sure you follow the [guidelines](https://github.com/SiCKRAGETV/sickrage-issues#submitting-a-bugissue-ticket) for posting a bug.  
+
+Disclaimer: SickRage should only be used with shows that you already own or are in the public domain.
