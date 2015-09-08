@@ -3,7 +3,7 @@
 ---
 
 For many novice users installing SickRage on a Windows machine can be confusing.
-Therefore we have created and Windows installer to simplify the process. This installer will download all the necessary files and automatically install them for you. 
+Therefore we have created a Windows installer to simplify the process. This installer will download all the necessary files and automatically install them for you. 
 It also will take care of creating a service, so that SickRage will automatically start with Windows.
 Both x32 and x64 bit installations are supported and automatically recognized.    
 
