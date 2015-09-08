@@ -1,6 +1,6 @@
 For many Devices there are installation packages compiled by community members. We try to collect as many as we can here. If you know about a package that isn't in the list yet, then please let us know.
 
-`Windows installer`
+`Windows installer`  
 https://github.com/VinceVal/SickRageInstaller/releases
 (Thanks to VinceVal for creating this) 
 
