@@ -7,6 +7,8 @@ Therefore we have created a Windows installer to simplify the process. This inst
 It also will take care of creating a service, so that SickRage will automatically start with Windows.
 Both x32 and x64 bit installations are supported and automatically recognized.    
 
+For more detailed information checkout https://github.com/VinceVal/SickRageInstaller#sickrageinstaller  
+
 --- 
 
 ## Installing SickRage on Windows ##
