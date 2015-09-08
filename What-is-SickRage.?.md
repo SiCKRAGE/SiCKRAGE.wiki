@@ -55,4 +55,6 @@ In case the [Wiki](https://github.com/SiCKRAGETV/sickrage-issues/wiki) doesn't h
 In case you have found a bug and verified that it indeed is a bug, than please report it to our [issue tracker](https://github.com/SiCKRAGETV/sickrage-issues) so that the Developers can investigate.  
 Note, make sure you follow the [guidelines](https://github.com/SiCKRAGETV/sickrage-issues#submitting-a-bugissue-ticket) for posting a bug.  
 
+---
+
 Disclaimer: SickRage should only be used with shows that you already own or are in the public domain.
