@@ -1,17 +1,20 @@
 ## SickRage installer for Windows. ##
 
+---
 For many novice users installing SickRage on a Windows machine can be confusing.
 Therefore we have created and Windows installer to simplify the process.  
 
---
+--- 
 
-Head over to https://github.com/VinceVal/SickRageInstaller/releases and download the recent release.  
+Head over to [SickRage Installer Package](https://github.com/VinceVal/SickRageInstaller/releases) and download the recent release.  
 (Special thanks to VinceVal for compiling this installer.)  
 
-Now execute the installer on your Windows machine. You might get a warning from `users account control` that the program is `Unknown`. Just ignore the warning.  
-You will get the welcome screen, and click on `Next >` to processed with the installation.  
-
-![1](https://cloud.githubusercontent.com/assets/7928052/9738295/15735238-564b-11e5-844e-74551c2e312a.png)
+Now execute the installer on your Windows machine.  
+(You might get a warning from `users account control` that the program is `Unknown`. Just ignore the warning.)  
+The first screen is the welcome screen.
+Click on `Next >` to processed with the installation.  
+  
+![1](https://cloud.githubusercontent.com/assets/7928052/9738295/15735238-564b-11e5-844e-74551c2e312a.png)  
 
 
 The next window lets you select the destination folder where you want SickRage to be installed. the default is `C:\SickRage`  
@@ -41,13 +44,20 @@ Click on `Install` to to processed with the installation.
 
 ![7](https://cloud.githubusercontent.com/assets/7928052/9738297/15761806-564b-11e5-83b2-9061f3ddc0db.png)
 
-The next windows will start downloading the necessary files that are going to be used to install SickRage.  
-When this is done the installation of the downloaded files will start.  
+The next window will start downloading the necessary files that are going to be used to install SickRage.  
 
 ![8](https://cloud.githubusercontent.com/assets/7928052/9738301/158b3088-564b-11e5-881d-029e5a13d73b.png)
 
+The next window will show you the installation of the downloaded files, this can take a moment depending on your machine.  
+
 
 ![9](https://cloud.githubusercontent.com/assets/7928052/9738302/1590b3e6-564b-11e5-9c26-4eae91708094.png)
+
+When the installing is complete you will get the `Finish` screen. Simply click on `Finish` to complete the installation. Congratulations, you have successfully installed SickRage. :+1: 
+
 ![10](https://cloud.githubusercontent.com/assets/7928052/9738299/158adaca-564b-11e5-8c6c-42e12a756d7b.png)
+
+Now you can access SickRage by browsing to http://localhost:8081
+ 
 ![11](https://cloud.githubusercontent.com/assets/7928052/9738300/158b1602-564b-11e5-979c-a1ee277d6a74.png)
 
