@@ -80,7 +80,8 @@ The next window will show you the installation of the downloaded files, this can
 
 ![10](https://cloud.githubusercontent.com/assets/7928052/9738299/158adaca-564b-11e5-8c6c-42e12a756d7b.png)
 
-When the installing is complete you will get the `Finish` screen. Simply click on `Finish` to complete the installation. Congratulations, you have successfully installed SickRage.! :+1: 
+When the installing is complete you will get the `Finish` screen. Simply click on `Finish` to complete the installation.  
+Congratulations, you have successfully installed SickRage.! :+1: 
 
 --
 
