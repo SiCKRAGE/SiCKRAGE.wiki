@@ -7,7 +7,7 @@ New to Sickrage? Then the below guides will help you with the setup, and discove
 `Configuration guides for SickRage:`  
 http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/  
 
-`Setup NZBtoMedia for SickRage`
+`Setup NZBtoMedia for SickRage`  
 https://github.com/SiCKRAGETV/sickrage-issues/wiki/NZBtoMedia  
 
 `Reverse Proxy with Nginx on Linux:`   
