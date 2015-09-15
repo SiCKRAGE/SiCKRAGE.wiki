@@ -276,7 +276,7 @@ This sections allows you to enable/disable the providers you want to use and dra
 
 **Build-in NZB (and Custom) Providers**
 
-![provider-priorities-nzb](https://cloud.githubusercontent.com/assets/7928052/9118117/b7378a40-3c6e-11e5-853c-46080e479b1f.png)
+![provider-priorities-nzb](https://cloud.githubusercontent.com/assets/7928052/9873304/26d3d3e6-5b9f-11e5-9f31-d0508f23b753.png)
 
 **Build-in Torrent providers (as of Juli 2015)**
 
