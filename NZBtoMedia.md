@@ -19,42 +19,43 @@ The setup is almost identical to the way you are used to setup SABtoSickbeard. F
 
 ==
 
-**Lets get started**
+**Lets get started :**
 
 ![2](https://cloud.githubusercontent.com/assets/7928052/9875009/02a04048-5bab-11e5-9f25-a14f4fa42566.png)
 
-First step is to let SABnzb know where the NZBtoMedia scripts are located. 
-Do this by going to. : `Config` -> `Folders` -> `User Folders` -> `Post-Processing Scripts Folder` 
-Now browse to the location where they are located and save the new path.
+First step is to let SABnzb know where the NZBtoMedia scripts are located.  
+Do this by going to. : `Config` -> `Folders` -> `User Folders` -> `Post-Processing Scripts Folder`  
+Now browse to the location where they are located and save the new path.  
 
 ==
 
 ![1](https://cloud.githubusercontent.com/assets/7928052/9875008/0283d908-5bab-11e5-842f-ab981049f021.png)
 
- Config -> Categories
+The second step is to setup the categories. When SickRage sends an nzb to SABnzb it adds a tag. the defealt is `tv`. The Categories allow to run a script when a certain tag is sent/found by SABnzb.  
+In our case we want to do this with the tag `tv` that SickRage uses.  
+Go to : `Config` -> `Categories`  
 
-    i. Configure the category which you want to use for CouchPotato (eg. "movies" as set in the CPS Downloader's settings) then select "nzbToCouchPotato.py" as the script that shall be executed after the job was finished by SABnzbd. "Folder/Path" should be set to the location where you want your movies extracted to (the Renamer "From" directory as set up in CPS. Usually just set this as movies to move files to a movies sub-directory in the download completed directory)
+See if there is already a category called `tv` and if not create one.  
+Than select in the `Script` column "nzbToSickBeard.py" as the script needs to be executed after the file was downloaded by SABnzbd. (In case there are no scripts the select, than make sure you have sett the correct scripts folder mentioned in the previous step.)  
 
-    ii. Configure the category which you want to use for SickBeard (eg. "tv" as set in the SickBeard's provider settings) then select "nzbToSickBeard.py" as the script that shall be executed after the job was finished by SABnzbd. "Folder/Path" should be set to the location where you want your movies extracted to (Usually just set this as tv to move files to a tv sub-directory in the download completed directory)
+The "Folder/Path" doesn't need to be set, but if you are having problems than set to the location where you want your movies extracted to (Usually just set this as tv to move files to a tv sub-directory in the download completed directory)
 
 
 ==
 
+**The next steps are not necessary but recommended.** 
+
+
 ![3](https://cloud.githubusercontent.com/assets/7928052/9875011/02a11c48-5bab-11e5-9842-8d4b694031fc.png)
 
-Config -> Switches -> Post-Process Only Verified Jobs (off) Deselect in order to allow for snatching of the next best release from CouchPotatoServer when a download fails.
+Go to : `Config` -> `Switches` -> `Post-Process Only Verified Jobs (off)`  
+And deselect, in order to allow for snatching of the next best release. (mainly used with CouchPotatoServer if a download fails.)  
 
 ==
 
 ![4](https://cloud.githubusercontent.com/assets/7928052/9875010/02a131d8-5bab-11e5-89f7-439b24692f5c.png)
+With the release of SABnzbd version 0.7.5 a a new special parameter named "empty_postproc" was introduced. This allows for better handling of failed downloads.  
+Go to : `Config` -> `Special` -> `empty_postproc (on)`  
+And change the setting to off.   
 
-Config -> Special -> empty_postproc (on) For better handling of failed downloads in version 0.7.5 of SABnzbd a new special parameter named "empty_postproc" was introduced.
-
-
-    Description of this special parameter according to SABnzbd manual:
-
-    Do post-processing and run the user script even if nothing has been downloaded. 
-    This is useful in combination with tools like SickBeard, for which running the 
-    script on an empty or failed download is a trigger to try an alternative NZB. 
-    Note that the "Status" parameter for the script will be -1. [0.7.5+ only]
 ==
