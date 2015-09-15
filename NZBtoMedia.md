@@ -24,9 +24,24 @@ But first we need to configure the autoProcessMedia.cfg to include your user-nam
 
 ## Configure autoProcessMedia.cfg for SABnzb
 
+First locate your `contrib` folder where NZBtoMedia is located, or download/install it on a location you prefer. Included in the NZBtoMedia folder is a file called `autoProcessMedia.cfg.spec`.  
+Copy the `autoProcessMedia.cfg.spec` file and rename it to `autoProcessMedia.cfg` in the same folder. 
+Now open the `autoProcessMedia.cfg` with your favorite editor.   
 
+Go to the `[SickBeard]` section and add/change the following settings. :  
+  
+`[SickBeard]`  
+  
+`enabled = 0`            (Change the `0` to `1` to enable Sickrage)  
+`host = localhost`       (Change/add the IP number if Sickrage runs on a different device.  
+`port = 8081`            (Change the port to the one that your SickRage install uses)   
+`username =`             (Add your username if you have enabled login in Sickrage)  
+`password =`             (Add your password if you have enabled login in Sickrage)  
 
-## Configure nzbtosickbeard with SABnzb 
+Thats it. Now save the file.  
+(Note: There are more advances settings that you can modify, but they are not needed in most cases.)
+
+## Configure nzbtosickbeard.py with SABnzb 
 
 ![2](https://cloud.githubusercontent.com/assets/7928052/9875009/02a04048-5bab-11e5-9f25-a14f4fa42566.png)
 
