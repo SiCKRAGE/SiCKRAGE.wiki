@@ -2,21 +2,24 @@
 
 ##Configuration Guides
 
-New to Sickrage? And want to know how all the features work and how to setup those.? Take a look at the configuration guide below.
+New to Sickrage? Then the below guides will help you with the setup, and discover all its cool features.  
 
 `Configuration guides for SickRage:`  
-http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
+http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/  
+
+`Setup NZBtoMedia for SickRage`
+https://github.com/SiCKRAGETV/sickrage-issues/wiki/NZBtoMedia  
 
 `Reverse Proxy with Nginx on Linux:`   
 http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/  
 
 `How to migrate Shows library from SickBeard to SickRage?`  
 http://www.htpcbeginner.com/sickbeard-to-sickrage-migration/  
-(Note, Dont use the old config.ini and sickbeard.db to prevent errors.)
+(Note, Dont use the old config.ini and sickbeard.db to prevent errors.!)
 
 ##Installation Guides
 
-SickRage can be installed on many different OS systems. Below you will find guides for many of them.
+SickRage can be installed on many different systems. Below you will find guides for many of those.
 
 `Windows`
 https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer  
