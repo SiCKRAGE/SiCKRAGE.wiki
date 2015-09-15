@@ -59,3 +59,8 @@ Go to : `Config` -> `Special` -> `empty_postproc (on)`
 And change the setting to off.   
 
 ==
+
+A successful run of the script should look like this in SABnzb. :  
+
+![5](https://cloud.githubusercontent.com/assets/7928052/9875691/7c80c36a-5bb0-11e5-82a6-f4b7ae23076b.png)
+
