@@ -43,7 +43,7 @@ Thats it. Now save the file.
 
 ## Configure nzbtosickbeard.py with SABnzb 
 
-![2](https://cloud.githubusercontent.com/assets/7928052/9875009/02a04048-5bab-11e5-9f25-a14f4fa42566.png)
+![02a04048-5bab-11e5-9f25-a14f4fa42566](https://cloud.githubusercontent.com/assets/7928052/9932907/c5c50cfa-5d47-11e5-8b3b-494779207018.png)
 
 First step is to let SABnzb know where the NZBtoMedia scripts are located.  
 Do this by going to. : `Config` -> `Folders` -> `User Folders` -> `Post-Processing Scripts Folder`  
