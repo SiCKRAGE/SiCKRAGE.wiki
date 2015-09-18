@@ -20,6 +20,8 @@ For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia
 
 The good news is that NZBget has the NZBtoMedia scripts build-in to the program. This allows for easy configuration.  
 
+== 
+
 ![4](https://cloud.githubusercontent.com/assets/7928052/9949479/71cf1792-5dad-11e5-8be4-5d6443e92a0f.png)
 
 Go to `CATEGORIES` in the Settings. Push on Add another `categorie`at the bottum of the page to add a new categorie. (or re-use an already existing categorie)  
@@ -28,6 +30,8 @@ Under `name` add `tv`
 Under `Postscript` chose `nzbToSickBeard`  
 
 And save the settings.  
+
+==
 
 ![2](https://cloud.githubusercontent.com/assets/7928052/9949547/6ee3b122-5dae-11e5-9e8d-88f092e10ca6.png)
 
@@ -44,6 +48,8 @@ Go to `nzbToSickBeard` in the Setting. Now change/add :
 (more advanced settings can be set, but make sure you understand there functions.!)  
 
 And save the settings.  
+
+==
 
 ![3](https://cloud.githubusercontent.com/assets/7928052/9949478/71b0c184-5dad-11e5-9d06-1b21e90c59c7.png)
 
