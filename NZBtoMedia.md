@@ -1,19 +1,55 @@
 ## What is NZBtoMedia.?
 
 NZBtoMedia is a collection of scripts for [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing).  
-Normally SickRage scans the download folder for new files/downloads every 10 minutes. However that prevents the hard disks from going into sleep/hibernation. Scripts on the other hand let SickRage instantly know if a download was completed. There fore the scanning of the `tv download folder` isn't necessary anymore. (and the hard disk can go into sleep/hibernation.)
+Normally SickRage scans the download folder for new files/downloads every 10 minutes. However that prevents the hard disks from going into sleep/hibernation. Scripts on the other hand let SickRage instantly know if a download was completed. There fore the scanning of the `tv download folder` isn't necessary anymore.
 Another advantage is that other [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probbebly wont use them.
-Last and probbebly the MOST important reason, it supports automated failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
+Last and probbebly the MOST important reason, it supports failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
 
 
 ## With what client can i use NZBtoMedia.?
 
-With every client that allows to run a script after the download. Most famous is probbebly SABnzb, but also Synology's Download Station and Transmission support this.
-For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia/wiki#downloaders)
+With every client that allows to run a script after the download. Most famous is probbebly SABnzbd, but also Synology's Download Station and Transmission support this.
+For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia/wiki#downloaders)  
+
+**In case you are still using SABnzbd than consider switching to NZBget, as it has the NZBtoMedia scripts already build-in.** 
 
 
+## How to setup NZBtoMedia with NZBget.?  
 
-## How to setup NZBtoMedia with SABnzb.?
+The good news is that NZBget has the NZBtoMedia scripts build-in to the program. This allows for easy configuration.  
+
+![4](https://cloud.githubusercontent.com/assets/7928052/9949479/71cf1792-5dad-11e5-8be4-5d6443e92a0f.png)
+
+Go to `CATEGORIES` in the Settings. Push on Add another `categorie`at the bottum of the page to add a new categorie. (or re-use an already existing categorie)  
+
+Under `name` add `tv`  
+Under `Postscript` chose `nzbToSickBeard`  
+
+And save the settings.  
+
+![2](https://cloud.githubusercontent.com/assets/7928052/9949547/6ee3b122-5dae-11e5-9e8d-88f092e10ca6.png)
+
+Next we need to setup the settings for the nzbToSickBeard script itself.  
+Go to `nzbToSickBeard` in the Setting. Now change/add : 
+
+`sbcategory`        leave set to `tv` (or change if you changed it in SickRage.) 
+`sbhost`            leave to `localhost` (or enter IP if Sickrage runs on different machine) 
+`sbport`            Enter the port on witch SickRage is running.
+`sbusername`        Enter the username if SickRage requires login.
+`sbpassword`        Enter the password if SickRage requires login.
+`sbprocess_method`  Use your preferred process method.
+
+(more advanced settings can be set, but make sure you understand there functions.!)  
+
+And save the settings.  
+
+![3](https://cloud.githubusercontent.com/assets/7928052/9949478/71b0c184-5dad-11e5-9d06-1b21e90c59c7.png)
+
+By default NZBget will create a sub-directory with the name of the category. And some users might not like that. To change this go to `INCOMING NZBS` under settings and set `appendedcategorydir` to `NO`  
+
+And save the settings.  
+
+## How to setup NZBtoMedia with SABnzbd.?
 
 If you are lucky you might already be familiar with the SABtoSickbeard script. The setup is almost identical to that.  
 But first we need to configure the autoProcessMedia.cfg to include your user-name/passwords/ip/port etc. 
@@ -22,7 +58,7 @@ But first we need to configure the autoProcessMedia.cfg to include your user-nam
 
 ==
 
-## Configure autoProcessMedia.cfg for SABnzb
+## Configure autoProcessMedia.cfg for SABnzbd
 
 First locate your `contrib` folder where NZBtoMedia is located, or download/install it on a location you prefer. Included in the NZBtoMedia folder is a file called `autoProcessMedia.cfg.spec`.  
 Copy the `autoProcessMedia.cfg.spec` file and rename it to `autoProcessMedia.cfg` in the same folder. 
@@ -41,11 +77,11 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 Thats it. Now save the file.  
 (Note: There are more advances settings that you can modify, but they are not needed in most cases.)
 
-## Configure nzbtosickbeard.py with SABnzb 
+## Configure nzbtosickbeard.py with SABnzbd
 
 ![02a04048-5bab-11e5-9f25-a14f4fa42566](https://cloud.githubusercontent.com/assets/7928052/9932907/c5c50cfa-5d47-11e5-8b3b-494779207018.png)
 
-First step is to let SABnzb know where the NZBtoMedia scripts are located.  
+First step is to let SABnzbd know where the NZBtoMedia scripts are located.  
 Do this by going to. : `Config` -> `Folders` -> `User Folders` -> `Post-Processing Scripts Folder`  
 Now browse to the location where they are located and save the new path.  
 
@@ -53,7 +89,7 @@ Now browse to the location where they are located and save the new path.
 
 ![1](https://cloud.githubusercontent.com/assets/7928052/9875008/0283d908-5bab-11e5-842f-ab981049f021.png)
 
-The second step is to setup the categories. When SickRage sends an nzb to SABnzb it adds a tag. the defealt is `tv`. The Categories allow to run a script when a certain tag is sent/found by SABnzb.  
+The second step is to setup the categories. When SickRage sends an nzb to SABnzbd it adds a tag. the defealt is `tv`. The Categories allow to run a script when a certain tag is sent/found by SABnzbd.  
 In our case we want to do this with the tag `tv` that SickRage uses.  
 Go to : `Config` -> `Categories`  
 
@@ -82,7 +118,7 @@ And change the setting to off.
 
 ==
 
-A successful run of the script should look like this in SABnzb. :  
+A successful run of the script should look like this in SABnzbd. :  
 
 ![5](https://cloud.githubusercontent.com/assets/7928052/9875691/7c80c36a-5bb0-11e5-82a6-f4b7ae23076b.png)
 
