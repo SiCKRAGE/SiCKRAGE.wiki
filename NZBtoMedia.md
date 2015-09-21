@@ -20,6 +20,8 @@ For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia
 
 The good news is that NZBget has the NZBtoMedia scripts build-in to the program. This allows for easy configuration.  
 
+* **Note Make sure you enable `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
+
 == 
 
 ![4](https://cloud.githubusercontent.com/assets/7928052/9949479/71cf1792-5dad-11e5-8be4-5d6443e92a0f.png)
@@ -60,9 +62,11 @@ And save the settings.
 ## How to setup NZBtoMedia with SABnzbd.?
 
 If you are lucky you might already be familiar with the SABtoSickbeard script. The setup is almost identical to that.  
-But first we need to configure the autoProcessMedia.cfg to include your user-name/passwords/ip/port etc. 
+But first we need to configure the autoProcessMedia.cfg to include your user-name/passwords/ip/port etc.  
 
-(Note: SABtoSickbeard works but is outdated and doesn't support automated failed downloads.)
+( SABtoSickbeard works but is outdated and doesn't support automated failed downloads.)
+
+* **Note Make sure you enable `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
 
 ==
 
