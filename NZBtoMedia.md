@@ -5,7 +5,7 @@ Normally SickRage scans the download folder for new files/downloads every 10 min
 Another advantage is that other [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probbebly wont use them.
 Last and probbebly the MOST important reason, it supports failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
 
-* NOTE: Windows users might need pywin32 to run NZBtoMedia.  
+* NOTE: Windows users might need [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/) to run NZBtoMedia.  
 
 
 ## With what client can i use NZBtoMedia.?
@@ -20,7 +20,7 @@ For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia
 
 The good news is that NZBget has the NZBtoMedia scripts build-in to the program. This allows for easy configuration.  
 
-* **Note Make sure you enable `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
+* **Note Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
 
 == 
 
@@ -28,8 +28,8 @@ The good news is that NZBget has the NZBtoMedia scripts build-in to the program.
 
 Go to `CATEGORIES` in the Settings. Push on Add another `categorie`at the bottum of the page to add a new categorie. (or re-use an already existing categorie)  
 
-Under `name` add `tv`  
-Under `Postscript` chose `nzbToSickBeard`  
+* Under `name` add `tv`  
+* Under `Postscript` chose `nzbToSickBeard`  
 
 And save the settings.  
 
@@ -40,12 +40,12 @@ And save the settings.
 Next we need to setup the settings for the nzbToSickBeard script itself.  
 Go to `nzbToSickBeard` in the Setting. Now change/add : 
 
-`sbcategory`        leave set to `tv` (or change if you changed it in SickRage.) 
-`sbhost`            leave to `localhost` (or enter IP if Sickrage runs on different machine) 
-`sbport`            Enter the port on witch SickRage is running.
-`sbusername`        Enter the username if SickRage requires login.
-`sbpassword`        Enter the password if SickRage requires login.
-`sbprocess_method`  Use your preferred process method.
+* `sbcategory`        leave set to `tv` (or change if you changed it in SickRage.)  
+* `sbhost`            leave to `localhost` (or enter IP if Sickrage runs on different machine)  
+* `sbport`            Enter the port on witch SickRage is running.  
+* `sbusername`        Enter the username if SickRage requires login.  
+* `sbpassword`        Enter the password if SickRage requires login.  
+* `sbprocess_method`  Use your preferred process method.  
 
 (more advanced settings can be set, but make sure you understand there functions.!)  
 
@@ -66,7 +66,7 @@ But first we need to configure the autoProcessMedia.cfg to include your user-nam
 
 ( SABtoSickbeard works but is outdated and doesn't support automated failed downloads.)
 
-* **Note Make sure you enable `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
+* **Note Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
 
 ==
 
@@ -80,11 +80,11 @@ Go to the `[SickBeard]` section and add/change the following settings. :
   
 `[SickBeard]`  
   
-`enabled = 0`            (Change the `0` to `1` to enable Sickrage)  
-`host = localhost`       (Change/add the IP number if Sickrage runs on a different device.  
-`port = 8081`            (Change the port to the one that your SickRage install uses)   
-`username =`             (Add your username if you have enabled login in Sickrage)  
-`password =`             (Add your password if you have enabled login in Sickrage)  
+* `enabled = 0`            (Change the `0` to `1` to enable Sickrage)  
+* `host = localhost`       (Change/add the IP number if Sickrage runs on a different device.  
+* `port = 8081`            (Change the port to the one that your SickRage install uses)   
+* `username =`             (Add your username if you have enabled login in Sickrage)  
+* `password =`             (Add your password if you have enabled login in Sickrage)  
 
 Thats it. Now save the file.  
 (Note: There are more advances settings that you can modify, but they are not needed in most cases.)
