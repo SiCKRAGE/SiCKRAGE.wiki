@@ -20,13 +20,13 @@ For more info see [NZBtoMedia's Repo](https://github.com/clinton-hall/nzbToMedia
 
 The good news is that NZBget has the NZBtoMedia scripts build-in to the program. This allows for easy configuration.  
 
-* **Note Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
+* **Note: Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
 
 == 
 
 ![4](https://cloud.githubusercontent.com/assets/7928052/9949479/71cf1792-5dad-11e5-8be4-5d6443e92a0f.png)
 
-Go to `CATEGORIES` in the Settings. Push on Add another `categorie`at the bottum of the page to add a new categorie. (or re-use an already existing categorie)  
+Go to `CATEGORIES` in the Settings. Push on Add another `categorie`at the bottom of the page to add a new categorie. (or re-use an already existing categorie)  
 
 * Under `name` add `tv`  
 * Under `Postscript` chose `nzbToSickBeard`  
@@ -66,7 +66,7 @@ But first we need to configure the autoProcessMedia.cfg to include your user-nam
 
 ( SABtoSickbeard works but is outdated and doesn't support automated failed downloads.)
 
-* **Note Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
+* **Note: Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**
 
 ==
 
