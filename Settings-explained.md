@@ -216,9 +216,9 @@ Sickrage SKIPPES/IGNORES all search results that dont have those words in the ti
 `Allow high priority`  
 This sets downloads of recently aired episodes to high priority. So those get priority over already aired episodes. Some download clients like SABnzb allow sending with high priority to prioritize downloads.  
 `Daily search on startup`  
-Lets you set if Sickrage should start a daily search on startup. This can me handy if your device isn't running 24 hours a day like a NAS/server. If your on a NAS/server there is no need to enable as Sickrage does searches on a regular bases. Also consider that it can slow the starting of SickRage and if you restart many times because of an update it can consume unnecessary API requests.  
+Feature was removed.   
 `Run backlog on startup`  
-Lets you set if Sickrage should start a backlog search on startup. This can me handy if your device isn't running 24 hours a day like a NAS/server. If your on a NAS/server there is no need to enable as Sickrage does searches on a regular bases. Also consider that it can slow the starting of SickRage and if you restart many times because of an update it can consume unnecessary API requests.  
+Feature was removed.     
 `Use Failed Downloads`  
 Lets you enable failed downloads.  This will also allow adding bad/failed torrents/nzb to the failed.db so that they aren't downloaded again.  
 `Delete Failed`  
