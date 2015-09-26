@@ -86,8 +86,10 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 * `username =`             (Add your username if you have enabled login in Sickrage)  
 * `password =`             (Add your password if you have enabled login in Sickrage)  
 
-Thats it. Now save the file.  
-Next we need to edit the 
+(Note: There are more advances settings that you can modify, but they are not needed in most cases.)
+
+Now save the file.  
+Next we need to edit the `nzbToMedia.py` file to include the sabnzbd settings. :  
 
 `[Nzb]`  
 
@@ -98,7 +100,8 @@ Next we need to edit the
 
 * `default_downloadDirectory = "/downloads" (add your tv download dir) 
 
-(Note: There are more advances settings that you can modify, but they are not needed in most cases.)
+Thats it. Now save the file.  
+
 
 ## Configure nzbtosickbeard.py with SABnzbd
 
