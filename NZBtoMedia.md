@@ -87,6 +87,17 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 * `password =`             (Add your password if you have enabled login in Sickrage)  
 
 Thats it. Now save the file.  
+Next we need to edit the 
+
+`[Nzb]`  
+
+* `clientAgent = sabnzbd`    (Add sabnzbd)  
+* `sabnzbd_host = localhost` (Change/add the IP number if Sickrage runs on a different device.  
+* `sabnzbd_port = 8081`      (Change the port to the one that your SickRage install uses)  
+* `sabnzbd_apikey` =         (Add the API key of sabnzbd)  
+
+* `default_downloadDirectory = "/downloads" (add your tv download dir) 
+
 (Note: There are more advances settings that you can modify, but they are not needed in most cases.)
 
 ## Configure nzbtosickbeard.py with SABnzbd
