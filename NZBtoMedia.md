@@ -98,8 +98,7 @@ Go to the `[Nzb]` section and add/change the following settings. :
 * `sabnzbd_host = localhost` (Change/add the IP number if needed)  
 * `sabnzbd_port = 8081`      (Change the port if needed)  
 * `sabnzbd_apikey` =         (Add the API key of sabnzbd)  
-
-* `default_downloadDirectory = "/downloads"` (add your tv download dir) 
+* `default_downloadDirectory = "/downloads"` (add your tv download dir)  
 
 Thats it. Now save the file.  
 
