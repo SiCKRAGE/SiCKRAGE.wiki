@@ -89,16 +89,17 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 (Note: There are more advances settings that you can modify, but they are not needed in most cases.)
 
 Now save the file.  
-Next we need to edit the `nzbToMedia.py` file to include the sabnzbd settings. :  
+Next we need to edit the `nzbToMedia.py` file to include the sabnzbd settings.
+Go to the `[Nzb]` section and add/change the following settings. :    
 
 `[Nzb]`  
 
 * `clientAgent = sabnzbd`    (Add sabnzbd)  
-* `sabnzbd_host = localhost` (Change/add the IP number if Sickrage runs on a different device.  
-* `sabnzbd_port = 8081`      (Change the port to the one that your SickRage install uses)  
+* `sabnzbd_host = localhost` (Change/add the IP number if needed)  
+* `sabnzbd_port = 8081`      (Change the port if needed)  
 * `sabnzbd_apikey` =         (Add the API key of sabnzbd)  
 
-* `default_downloadDirectory = "/downloads" (add your tv download dir) 
+* `default_downloadDirectory = "/downloads"` (add your tv download dir) 
 
 Thats it. Now save the file.  
 
