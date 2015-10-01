@@ -134,3 +134,15 @@ Previously, when you added a show you had the option for __Default Episode Statu
 __Solution__
 Edit each show (or mass update) and correct the Default Episode Status to WANTED (You can also change from wanted to another on shows where you don't want new episodes to be downloaded automatically)
 
+## Update problems? Try this:
+
+Stop SickRage, SSH(Linux)/CMD(Windows) and enter SickRage folder
+```
+git remote set-url origin https://github.com/SiCKRAGETV/SickRage.git
+git fetch origin
+git checkout master
+git branch -u origin/master
+git reset --hard origin/master
+git pull
+```
+
