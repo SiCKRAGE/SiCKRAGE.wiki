@@ -15,7 +15,8 @@
 * [One of my shows has a missing Network logo.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#one-of-my-shows-has-a-missing-network-logo)
 * [What is post processing.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#what-is-post-processing)
 * [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#how-do-the-quality-settings-for-a-show-work)
-* [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) [Update problems? Try this](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#update-problems-try-this)
+* [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) 
+* [Update problems? Try this](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#update-problems-try-this)
 
 ##Where are the LOG files located?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
@@ -146,3 +147,10 @@ git reset --hard origin/master
 git pull
 ```
 
+
+## ENABLE DEBUG FOR LOGS  
+1. Open SR interface  
+2. Menu General Settings > Advanced Settings  
+3. Enable 'Enable debug'  
+
+Synology & QNAP users can use [WinSCP](https://winscp.net/eng/download.php) to access/browse SSH to extract the full SickRage log. For example. : /volume1/@appstore/sickrage/var/Logs/sickrage.log  
