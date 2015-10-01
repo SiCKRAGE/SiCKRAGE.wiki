@@ -17,6 +17,9 @@
 * [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#how-do-the-quality-settings-for-a-show-work)
 * [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) 
 * [Update problems? Try this](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#update-problems-try-this)
+* [Enable Debug For Logs](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#enable-debug-for-logs)
+
+
 
 ##Where are the LOG files located?
 You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
