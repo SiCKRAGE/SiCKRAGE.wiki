@@ -35,7 +35,7 @@ SickRage contains a ton of cool features. Some of those are :
  - DupeKey/DupeScore for NZBGet 12+
  - Real SSL certificate validation
 
-#### Screenshots
+#### Screenshots<br/>
 _(as of December 2014)_
 -[Desktop (Full-HD)](http://imgur.com/a/4fpBk)<br>
 -[Mobile](http://imgur.com/a/WPyG6)
