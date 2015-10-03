@@ -1,9 +1,3 @@
-----------------------
-
-[[What is SickRage?](#what-is-sickrage)][[How does this all work?](#how-does-this-all-work)][[Features](#features)][[Screenshots](#screenshots)][[Dependencies](#dependencies)][[Forums](#forums)][[Bugs/Issues](#bugissues)  
-
-------------------------
-
 #### What is SickRage?
 
 SickRage is a program that downloads your favorite TV shows, then processes and stores them in your library.
