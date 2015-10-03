@@ -1,6 +1,6 @@
 ----------------------
 
-[What is SickRage?](#what-is-sickrage)|[How does this all work?](#how-does-this-all-work)|[Features](#features)|[Screenshots](#screenshots)|[Dependencies](#dependencies)|[Forums](#forums)|[Bugs and Issues](#bugissues)  
+[[What is SickRage?](#what-is-sickrage)][[How does this all work?](#how-does-this-all-work)][[Features](#features)][[Screenshots](#screenshots)][[Dependencies](#dependencies)][[Forums](#forums)][[Bugs/Issues](#bugissues)  
 
 ------------------------
 
