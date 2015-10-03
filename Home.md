@@ -1,7 +1,7 @@
 ##The Wiki page for SickRage.
 
 
-![](https://avatars2.githubusercontent.com/u/9251163?v=3&s=200)  
+![](https://avatars2.githubusercontent.com/u/9251163?v=3&s=100)  
 
 With this page we try to inform you about how to setup and use SickRage.
 You can find explanations of functions, settings and commonly asked questions.
