@@ -1,4 +1,4 @@
-##![](https://avatars2.githubusercontent.com/u/9251163?v=3&s=50) The Wiki page for SickRage.
+##![](https://avatars2.githubusercontent.com/u/9251163?v=3&s=50) SickRage Wiki
 
 
   
