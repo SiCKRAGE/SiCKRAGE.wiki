@@ -1,21 +1,21 @@
 ----------------------
 
-[ [What is SickRage.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#what-is-sickrage) [ [How does this all work.?] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#how-does-this-all-work) [ [Features] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#features) [ [Screenshots] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#screenshots-as-of-december-2014) [ [Dependencies] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#dependencies) [ [Forums] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#forums) [[Bugs and Issues] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#bugissues)  
+[What is SickRage?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#what-is-sickrage)|[How does this all work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#how-does-this-all-work)|[Features](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#features)|[Screenshots](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#screenshots-as-of-december-2014)|[Dependencies](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#dependencies)|[Forums](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#forums)|[Bugs and Issues](https://github.com/SiCKRAGETV/sickrage-issues/wiki/What-is-SickRage.%3F#bugissues)  
 
 ------------------------
 
-## What is SickRage.?
+#### What is SickRage?
 
 SickRage is a program that downloads your favorite TV shows, then processes and stores them in your library.
 And that all fully automated! Just set it up and as soon as there is a new episode released it gets downloaded. SickRage is your ultimate PVR.!  
 
 
-## How does this all work.?
+#### How does this all work?
 When you add a show to SickRage the data (like air-dates, episode name/number) are pulled from an indexer like [TheTVDb](http://thetvdb.com/) or [TvRage](http://www.tvrage.com/). At that point SickRage knows when a new episode is going to air and starts the search on your favorite Torrent and/or NZB site. For this search you can set [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) settings. For example: HDTV or SD quality. SickRage will go over all the results to find the [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) YOU want and when found snatches the torrent/nzb and sends it to your download client. (sabnzb, utorrent, transmission etc.) At this point SickRage start monitoring your clients download folder to see if the file is finished downloading. When this is the case SickRage starts the post-processing. Here you can tell SickRage to move the file to your shows folder, or also rename it, or send notifications to Plex/Kodi or to your smart-phone. The list is long for what you can do with post-processing, simply set the actions you prefer. 
 And this whole proses is completely automated. So once you set it up no user intervention is required. 
 This makes SickRage ideal for NAS devices. But can run on almost every other device.
 
-## Features
+#### Features
 
 SickRage contains a ton of cool features. Some of those are :  
 
@@ -41,17 +41,18 @@ SickRage contains a ton of cool features. Some of those are :
  - DupeKey/DupeScore for NZBGet 12+
  - Real SSL certificate validation
 
-## Screenshots (as of December 2014)
+#### Screenshots
+_(as of December 2014)_
 -[Desktop (Full-HD)](http://imgur.com/a/4fpBk)<br>
 -[Mobile](http://imgur.com/a/WPyG6)
 
-## Dependencies
+#### Dependencies
 To run SickRage You need to have Python 2.7.x installed with the modules, PyOpenSSL, and cryptography.
 
-## Forums
+#### Forums
 In case the [Wiki](https://github.com/SiCKRAGETV/sickrage-issues/wiki) doesn't have the answer to your question, you can always use the forums to seek help. https://www.sickrage.tv  
 
-## Bug/Issues
+#### Bugs/Issues
 In case you have found a bug and verified that it indeed is a bug, than please report it to our [issue tracker](https://github.com/SiCKRAGETV/sickrage-issues) so that the Developers can investigate.  
 Note, make sure you follow the [guidelines](https://github.com/SiCKRAGETV/sickrage-issues#submitting-a-bugissue-ticket) for posting a bug.  
 
