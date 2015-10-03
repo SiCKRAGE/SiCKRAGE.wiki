@@ -3,62 +3,61 @@ For many Devices there are installation packages compiled by community members. 
 
 ---
 
-
-* `Windows installer`  
+###### Windows
 * https://github.com/VinceVal/SickRageInstaller/releases  
 (Thanks to VinceVal for creating this)  
 
 ---
 
-* `Qnap :`  
+###### Qnap
 * http://apps.qnap.community/11-community/17-qsickrage  
 
 ---
 
-* `Synology :`   
+###### Synology
 * Add the Synocommunity repository, there you will find the package.  
 * http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
 
 ---
 
-* `ReadyNas :`   
+###### ReadyNas
 * https://github.com/TheWoollyBully/sickragern6/releases/download/v0.1/sickragern6-0.1.deb  
 * https://github.com/TheWoollyBully/sickragern6  
 
 ---
 
-* `Thecus`  
+###### Thecus
 * http://forum.thecus.com/viewtopic.php?f=36&t=8251&sid=57e7c66d5299e93828da9d0c0d4a5fd8  
 
 ---
 
-* `Asustor`  
+###### Asustor
 * http://www.asustor.com/apps/app_detail?id=210   
 
 ---
 
-* `D-Link NAS`  
+###### D-Link NAS
 * http://forums.dlink.com/index.php?topic=62238.0  
 * http://dlink.vtverdohleb.org.ua/Add-On/  
 
 ---
 
-* `archlinux`  
+###### Arch Linux
 * https://aur.archlinux.org/packages/sickrage-git/  
 
 ---
 
-* `Geexbox`  
+###### Geexbox
 * http://download.openbricks.org/utilite/python-sickrage_4.0.22%2bgit-e6c4cfd65-1_armv7.opk  
 
 ---
 
-* `amahi`  
+###### amahi  
 * https://www.amahi.org/apps/sickrage  
 
 ---
 
-* `Docker`
+###### Docker
 * https://hub.docker.com/r/needo/sickrage/
 
 ---
