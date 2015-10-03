@@ -58,3 +58,9 @@ For many Devices there are installation packages compiled by community members. 
 
 ---
 
+* `Docker`
+* https://hub.docker.com/r/needo/sickrage/
+
+---
+
+
