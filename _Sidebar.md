@@ -7,3 +7,4 @@
 [Show settings explained](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained)  
 [Remaining settings expla](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained)  
 [Donations and support](https://github.com/SiCKRAGETV/SickRage/wiki/Donations)  
+[Development Environment](https://github.com/SiCKRAGETV/sickrage-issues/wiki/How-to-setup-a-development-enviroment)
