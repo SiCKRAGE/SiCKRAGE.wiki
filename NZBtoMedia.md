@@ -5,7 +5,7 @@ Normally SickRage scans the download folder for new files/downloads every 10 min
 Another advantage is that other [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probbebly wont use them.
 Last and probbebly the MOST important reason, it supports failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
 
-* NOTE: Windows users might need [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/) to run NZBtoMedia.  
+* NOTE: Windows users might need [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/) to run NZBtoMedia.  (Only if there is no Python present)
 
 
 ## With what client can i use NZBtoMedia.?
