@@ -45,7 +45,7 @@ This shows you what a title needs to contain to be recognized as a Quality in Si
 * **1080p BluRay**
     * File name contains `1080p` and `Bluray` or `HDDVD` or `B\[R\D]Rip` and `x264` or `h264` 
 
-Note: All `RIPs`can have either `rip`or `mux` in the filename. ( Example: WEBRip and WEBMux )
+Note: All `RIP` qualities can have either `rip` or `mux` in the filename. ( Example: WEBRip and WEBMux )
 (All of these settings will find files with the required [Media Extensions](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings#media-extensions).)  
 
 This quality determination also apply's to imported/already downloaded files. So when you rename your files and they dont include the valid quality names, they can be detected as `Unknown` by SickRage.!  
