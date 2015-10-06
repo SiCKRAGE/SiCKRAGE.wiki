@@ -25,7 +25,7 @@ This shows you what a title needs to contain to be recognized as a Quality in Si
 * **SD DVD**
     * File name contains `DVDRip` or `B\[R\D]Rip`, and is `xvid` or `divx` or `x264`or `h264`, but not `720p` or `1080p`
 * **HD TV**
-    * File name contains `720p` and `HDTV` and `x264` or `h264`, and not `1080p`] or;
+    * File name contains `720p` and `HDTV` and `x264` or `h264`, and not `1080p` or;
     * File name contains `hr.ws.pdtv.x264`, and not `1080p`
 * **RawHD TV**
     * File name contains `720p` or `1080i` and `HDTV` and `MPEG-2` or;
