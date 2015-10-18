@@ -12,7 +12,7 @@ For many Devices there are installation packages compiled by community members. 
 ###### Qnap
 * http://apps.qnap.community/11-community/17-qsickrage  
 * https://www.dropbox.com/s/7udod90304eh0jt/Python_2.7.10_arm-x19_by_ricebus.qpkg?dl=0  
-  (Modified Python version that works with the old [SickBeard-TVRage](http://apps.qnap.community/11-community/5-sickrage) package. For ARM only!)
+  (Modified Python version working with the old [SickBeard-TVRage](http://apps.qnap.community/11-community/5-sickrage) QPKG. For ARM only!)
 
 ---
 
