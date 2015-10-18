@@ -12,7 +12,7 @@ For many Devices there are installation packages compiled by community members. 
 ###### Qnap
 * http://apps.qnap.community/11-community/17-qsickrage  
 
-Note : if you have a ARM based QNAP than you can use [SickBeard-TVRage](http://apps.qnap.community/11-community/5-sickrage) However its outdated, and need to install a modified [Python version ](https://www.dropbox.com/s/7udod90304eh0jt/Python_2.7.10_arm-x19_by_ricebus.qpkg?dl=0) for it to work with HTTPS!.)
+Note : if you have a ARM based QNAP than you can use [SickBeard-TVRage](http://apps.qnap.community/11-community/5-sickrage) However its outdated, and you need to install a modified [Python version ](https://www.dropbox.com/s/7udod90304eh0jt/Python_2.7.10_arm-x19_by_ricebus.qpkg?dl=0) for it to work with HTTPS!.)
 
 
 ---
