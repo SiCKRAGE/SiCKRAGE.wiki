@@ -10,7 +10,8 @@ For many Devices there are installation packages compiled by community members. 
 ---
 
 ###### Qnap
-* http://apps.qnap.community/11-community/17-qsickrage  
+* (Intel only) http://apps.qnap.community/11-community/17-qsickrage  
+* (ARM only)   https://www.dropbox.com/s/7udod90304eh0jt/Python_2.7.10_arm-x19_by_ricebus.qpkg?dl=0
 
 ---
 
