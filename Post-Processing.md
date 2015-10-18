@@ -38,22 +38,20 @@ Lets you mark the downloaded episode as failed, and lets SickRage search/snatch 
 
 
 ##Extra Scripts:  
+Examples:  
+For Windows C:\Python27\pythonw.exe C:\Script\test.py  
+For Linux: python /Script/test.py  
 
-For Windows user running Python scripts please Use:  
-<full_path_to_python_interpreter>\pythonw.exe <script_name>.py
+Use single back slashes, SickRage/Python will escape them and make them double.  
+Additional scripts can be used, separated by `|`  
+Scripts are called after SickRage's own post-processing.  
 
-Example:  
-C:\Python27\pythonw.exe C:\Script\test.py
+Parameters that are passed:
 
-Use single back slashes, SickRage/Python will escape them and make them double.
-
-Parameters that are passed:  
-
-
-* sys.argv[0]: File-path to Script
-* sys.argv[1]: Final full path to the episode file
-* sys.argv[2]: Original full path of the episode file
-* sys.argv[3]: Show indexer ID
-* sys.argv[4]: Season number
-* sys.argv[5]: Episode number
-* sys.argv[6]: Episode Air Date
+* argv[0]: File-path to Script
+* argv[1]: Final full path to the episode file
+* argv[2]: Original full path of the episode file
+* argv[3]: Show indexer ID
+* argv[4]: Season number
+* argv[5]: Episode number
+* argv[6]: Episode Air Date
