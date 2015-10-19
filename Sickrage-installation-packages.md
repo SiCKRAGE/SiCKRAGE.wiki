@@ -18,7 +18,7 @@ Note : if you have a ARM based QNAP than you can use [SickBeard-TVRage](http://a
 ---
 
 ###### Synology
-* Add the Synocommunity repository, there you will find the package.  
+* Add the [Synocommunity](https://synocommunity.com/#easy-install) repository, there you will find the package.  
 * http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/  
 
 ---
