@@ -38,7 +38,7 @@ NZBs indexer
 
 Generic torrent RSS feed parser.
 
-###HouwdDaws(https://omgwtfnzbs.org/favicon.ico)##
+###HouwdDaws##
 
 Nordic Torrent Community
 
