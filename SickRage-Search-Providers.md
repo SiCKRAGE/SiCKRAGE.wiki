@@ -1,6 +1,6 @@
 ##Usenet##
 
-###Omgwtfnzbs!  [image](https://omgwtfnzbs.org/favicon.ico)###
+###Omgwtfnzbs![image]###
 
 Website: https://omgwtfnzbs.org/  
 
@@ -38,7 +38,7 @@ NZBs indexer
 
 Generic torrent RSS feed parser.
 
-###HouwdDaws##
+###HouwdDaws(https://omgwtfnzbs.org/favicon.ico)##
 
 Nordic Torrent Community
 
