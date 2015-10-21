@@ -1,6 +1,6 @@
 ##Usenet##
 
-###Omgwtfnzbs![image](https://omgwtfnzbs.org/favicon.ico)###
+###Omgwtfnzbs!  [image](https://omgwtfnzbs.org/favicon.ico)###
 
 Website: https://omgwtfnzbs.org/  
 
