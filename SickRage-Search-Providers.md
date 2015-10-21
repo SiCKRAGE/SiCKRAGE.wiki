@@ -66,7 +66,7 @@ Generic private torrent site
 
 Its an open source torrent index archiving, browsing, and backup tool
 
-###BroadcasTheNet (BTN)##
+###BroadcastTheNet (BTN)##
 
 Specializes in televizion releases
 
