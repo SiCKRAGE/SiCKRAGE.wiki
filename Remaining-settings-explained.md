@@ -6,14 +6,6 @@
 --------------------
 
 
-##News  
-
-Here we try to keep you uptodate with the latest news. Be sure to check the page from time to time.    
-
-##IRC  
-
-Here you can connect directly to the SickRage IRC channel. Just for some smalltalk or with a quick question.  
-
 ##Shows
 
 * Gives you an overview of the shows you have added.  
@@ -275,14 +267,28 @@ Enter a specific search string
 
 ## Options (wrench and screwdriver)
 
-![settings-2](https://cloud.githubusercontent.com/assets/7928052/9113060/bd905cda-3c52-11e5-8224-79a32047b03b.png)
+![naamloos](https://cloud.githubusercontent.com/assets/7928052/10670421/b1ac778a-78e5-11e5-838e-a51d2b5b57d6.png)
+
+**News**  
+
+Here we try to keep you uptodate with the latest news. Be sure to check the page from time to time.    
+
+**IRC**  
+
+Here you can connect directly to the SickRage IRC channel. Just for some smalltalk or with a quick question.  
+
+**Changelog**  
+Shows the page with the Changelog. This lets you see the changes that where made to SickRage and what new functions where added.  
+
+**Support Sickrage**  
+
+
+**View Log**  
+
 
 **Check for Updates**  
 
 Lets SickRage check if there are any new updated and notify you.  
-
-**Changelog**  
-Shows the page with the Changelog. This lets you see the changes that where made to SickRage and what new functions where added.  
 
 **Restart**  
 Restarts ScikRage  
