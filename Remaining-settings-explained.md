@@ -189,6 +189,25 @@ First you need to select the language that you want to search. You can select an
 ![sub-2](https://cloud.githubusercontent.com/assets/7928052/9113088/d864421a-3c52-11e5-8521-2232094311e4.png)
 
 Next you have to select the shows and/or episodes that you want the subtitles to be found for. Select go to start the process.  
+## Options (wrench and screwdriver)
+
+![naamloos](https://cloud.githubusercontent.com/assets/7928052/10670421/b1ac778a-78e5-11e5-838e-a51d2b5b57d6.png)
+
+**News**  
+
+Here we try to keep you uptodate with the latest news. Be sure to check the page from time to time.    
+
+**IRC**  
+
+Here you can connect directly to the SickRage IRC channel. Just for some smalltalk or with a quick question.  
+
+**Changelog**  
+Shows the page with the Changelog. This lets you see the changes that where made to SickRage and what new functions where added.  
+
+**Support Sickrage**  
+
+
+**View Log**  
 
 ##Logs & Errors Menu
 
@@ -198,8 +217,6 @@ Next you have to select the shows and/or episodes that you want the subtitles to
 
 
 **View logs (Errors)**  
-
-![error](https://cloud.githubusercontent.com/assets/7928052/9134634/500aef36-3d06-11e5-9634-581a72ef33ea.png)  
 
 In case SickRage encounters an error it will be shown on this page. Common errors are timeout errors like when a site is down. Or when you enter a wrong user-name/password. This page will be a great help in case you have an issue. The error will give you an indication where to search for the problem. From time to time you can encounter a "Bug" meaning an error is SickRage's code. Whit so many features, improvements and possible settings that can not be prevented. To make reporting an bug easy an button will appear called `Submit Errors`
 When you push this button you will get an pop-up screen to ask if you want to submit the error to the SickRage Developers. The error will then be investigated. However before submitting make sure it is an actual error and if it is already reported or not. Also for this function to work you have to setup/add your GitHub account to the SickRage settings and have the debug log setting enabled.
@@ -263,28 +280,6 @@ Shows only the Threat events
 
 `Search log by:`  
 Enter a specific search string  
-
-
-## Options (wrench and screwdriver)
-
-![naamloos](https://cloud.githubusercontent.com/assets/7928052/10670421/b1ac778a-78e5-11e5-838e-a51d2b5b57d6.png)
-
-**News**  
-
-Here we try to keep you uptodate with the latest news. Be sure to check the page from time to time.    
-
-**IRC**  
-
-Here you can connect directly to the SickRage IRC channel. Just for some smalltalk or with a quick question.  
-
-**Changelog**  
-Shows the page with the Changelog. This lets you see the changes that where made to SickRage and what new functions where added.  
-
-**Support Sickrage**  
-
-
-**View Log**  
-
 
 **Check for Updates**  
 
