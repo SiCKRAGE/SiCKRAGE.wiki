@@ -10,16 +10,17 @@ ___
 ### Causes
 ___
 
+* Python < 2.7.9 needs a working pyOpenSSL to handle SNI and certificate verification. 
 * You have pyOpenSSL > v0.13.1 and do not have the Python cryptography module installed so you have no SNI, and are trying to access a site on shared hosting
-* Your system OpenSSL version is less than 1.0.1 and you are trying to access a site using TLS1.1 or TLS1.2 
+* Your system OpenSSL version is less than 1.0.1e and you are trying to access a site using TLS1.1 or TLS1.2 
 
 ___
 ### Solutions
 ___
 
-1. Make sure you have OpenSSL 1.0.1. Check with `openssl version`. Google how to upgrade OpenSSL on your system.
+1. Make sure you have OpenSSL 1.0.1e or newer. Check with `openssl version`. Google how to upgrade OpenSSL on your system.
 
-2. Downgrade pyOpenSSL or install missing modules.
+2. Install Python 2.7.10 and remove pyOpenSSL, or Downgrade pyOpenSSL to 0.13.1 or install missing modules.
 
 a. Downgrade pyOpenSSL (Best/Easiest Solution, should work on all platforms with apt)
 ```
@@ -34,8 +35,6 @@ sudo apt-get install build-essential python-pip python-dev libffi-dev libssl-dev
 wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | sudo python2
 sudo pip install -U cryptography ndg-httpsclient pyopenssl
 ```
-
-c. Upgrade Python to 2.7.9
 
 ### Why don't we just include the correct version of pyOpenSSL?
 * Architecture. pyOpenSSL compiles some shared objects when installed, and for example x64 .so files will not work with x86 and vice versa, or other architectures.
@@ -57,12 +56,7 @@ ___
 ___
 
 ### QNAP
-First make sure you are running an recent/uptodate SickRage package for your QNAP. (Many of the SSL errors are caused by using an outdated package.)  
+First make sure you are running a recent/uptodate SickRage package for your QNAP. (Many of the SSL errors are caused by using an outdated package.)  
 http://apps.qnap.community/11-community/17-qsickrage  
-```
-curl https://bootstrap.pypa.io/get-pip.py -L -k | python2.7
-ipkg install openssl-dev
-pip2.7 install -U setuptools pip pyopenssl==0.13.1
-```
 
 https://github.com/pyca/pyopenssl/issues/157
