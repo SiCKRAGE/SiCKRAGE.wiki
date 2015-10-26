@@ -49,7 +49,7 @@ Select the default page that SickRage needs to open when you access the website.
 `When to update shows`  
 You can manually set a time at witch SickRage updates/refreshes the shows information from the indexers.  9airdates etc.) Best to use a time at night when the device is idle.  
 `Update shows on startup`  
-Should SickRage update/refresh the shows information from the indexers on startup.? Enabling will slowdown the startup.! This option is mainly use-full if you use a device that is not running 24 hours a day. This than ensures you have the latest show data on startup.  
+Feature was removed  
 `Update shows on snatch`  
 Lers SickRage update the shows data when an episode is snached.  
 `Send to trash for actions`  
