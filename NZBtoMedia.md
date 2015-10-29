@@ -1,7 +1,7 @@
 ## What is NZBtoMedia.?
 
 NZBtoMedia is a collection of scripts for [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing).  
-Normally SickRage scans the download folder for new files/downloads every 10 minutes. However that prevents the hard disks from going into sleep/hibernation. Scripts on the other hand let SickRage instantly know if a download was completed. There fore the scanning of the `tv download folder` isn't necessary anymore.
+Normally SickRage scans the download folder for new files/downloads every 10 minutes. However that prevents the hard disks from going into sleep/hibernation. Scripts on the other hand let SickRage instantly know if a download was completed. Therefore the scanning of the `tv download folder` isn't necessary anymore.
 Another advantage is that other [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probably wont use them.
 Last and probably the MOST important reason, it supports failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
 
@@ -82,11 +82,11 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 `[SickBeard]`  
   
 * `enabled = 0`            (Change the `0` to `1` to enable Sickrage)  
-* `host = localhost`       (Change/add the IP number if Sickrage runs on a different device.  
+* `host = localhost`       (Change/add the IP number if Sickrage runs on a different device.)  
 * `port = 8081`            (Change the port to the one that your SickRage install uses)   
 * `username =`             (Add your username if you have enabled login in Sickrage)  
 * `password =`             (Add your password if you have enabled login in Sickrage)  
-* `fork`                   (Only replace auto with sickrage if detection problems.)  
+* `fork =`                 (Only replace `auto` with `sickrage`if you have detection problems.)  
 
 Go to the `[Nzb]` section and add/change the following settings. :    
 
@@ -98,7 +98,7 @@ Go to the `[Nzb]` section and add/change the following settings. :
 * `sabnzbd_apikey` =         (Add the API key of sabnzbd)  
 * `default_downloadDirectory = "/downloads"` (add your tv download dir)  
 
-(Note: There are more advances settings that you can modify, but they are not needed in most cases.)
+(Note: There are more advanced settings that you can modify, but they are not needed in most cases.)
 
 Thats it. Now save the file.  
 
