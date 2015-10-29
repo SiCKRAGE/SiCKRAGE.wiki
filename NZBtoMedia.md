@@ -82,11 +82,11 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 `[SickBeard]`  
   
 * `enabled = 0`            (Change the `0` to `1` to enable Sickrage)  
-* `host = localhost`       (Change/add the IP number if Sickrage runs on a different device.)  
+* `host = localhost`       (Change/add the IP number if Sickrage runs on a different device)  
 * `port = 8081`            (Change the port to the one that your SickRage install uses)   
 * `username =`             (Add your username if you have enabled login in Sickrage)  
 * `password =`             (Add your password if you have enabled login in Sickrage)  
-* `fork =`                 (Only replace `auto` with `sickrage`if you have detection problems.)  
+* `fork =`                 (Only replace `auto` with `sickrage`if detection problems.)  
 
 Go to the `[Nzb]` section and add/change the following settings. :    
 
