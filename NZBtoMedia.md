@@ -67,7 +67,7 @@ But first we need to configure the autoProcessMedia.cfg to include your user-nam
 ( SABtoSickbeard works but is outdated and doesn't support automated failed downloads.)
 
 * **Note1: Make sure you enable in SickRage `Settings` --> `General` --> `Post-Processing` --> `Use Failed Downloads` !**  
-* **Note2: Make sure Sickrage and Sabnzbd have access/correct permissions in the `autoProcesstv` folder.**
+* **Note2: Make sure Sickrage and Sabnzbd have access/correct permissions in the `nzbtomedia` folder.**
 
 ==
 
