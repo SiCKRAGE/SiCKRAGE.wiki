@@ -13,6 +13,11 @@ For more detailed information checkout https://github.com/VinceVal/SickRageInsta
 
 The installer uses a service (account) to run SickRage automatically on startup. This is a different account than your Windows user account witch you use to login to Windows. Meaning that any network drive mappings are not existing for that (service) account and need to be created.
 Or edit the service to run with another [account](https://technet.microsoft.com/en-us/library/cc755249.aspx) that has the network drive mappings setup.
+You can manually change the account from the command prompt (administrative rights) with the below commands. :  
+```
+sc config "SickRage" obj= "username" password= "password" 
+sc restart SickRage 
+```  
 
 If you are unable to get those setup correctly, you can always disable the service and start SickRage manually. SickRage will then run as the user that is logged in to Windows. Alternatively you can also install SickRage [manually](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer/_edit#manual-installation-guides-for-windows)  
 
