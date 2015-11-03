@@ -9,6 +9,12 @@ Both x32 and x64 bit installations are supported and automatically recognized.
 
 For more detailed information checkout https://github.com/VinceVal/SickRageInstaller#sickrageinstaller  
 
+## Network drive mappings ##
+
+The installer uses a service (account) to run SickRage automatically on startup. This is a different account than your user account. Meaning that any network drive mappings are not existing for that (service) account and need to created.  
+If you are unable to get those setup correctly, you can always disable the service and start SickRage manually. SickRage will then run as the current user that is logged in to Windows.  
+Or install SickRage [manually](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer/_edit#manual-installation-guides-for-windows)  
+
 --- 
 
 ## Installing SickRage on Windows ##
