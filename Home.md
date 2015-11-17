@@ -13,5 +13,4 @@ Note, the wiki is still in development and far from ready. If you like to contri
 Important links :  
 [Bug reports](https://github.com/SiCKRAGETV/sickrage-issues/issues)  
 [Feature requests](http://feathub.com/SiCKRAGETV/SickRage)  
-[Donations](https://github.com/SiCKRAGETV/SickRage/wiki/Donations)  
 
