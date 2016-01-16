@@ -4,9 +4,6 @@
 
 New to Sickrage? Then the below guides will help you with the setup, and discover all its cool features.
 
-###### Configuration guides for SickRage:
-* http://www.htpcguides.com/configure-sickrage-usenet-torrent-tv/
-
 ###### Setup NZBtoMedia for SickRage
 * https://github.com/SiCKRAGETV/sickrage-issues/wiki/NZBtoMedia
 
@@ -23,14 +20,7 @@ New to Sickrage? Then the below guides will help you with the setup, and discove
 
 SickRage can be installed on many different systems. Below you will find guides for many of those.
 
-###### Windows
-* https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer
-
-  (Manual installation guides for Windows can be found [here](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SickRage-Windows-Installer#manual-installation-guides-for-windows).)
-
 ###### Synology:
-* http://www.htpcguides.com/screenshot-guide-to-install-sickrage-on-synology-nas/
-
 * http://www.crisi.ch/sickrage-on-synology-nas/
 
 * http://markvandersterren.nl/software/installeren-sickrage-op-windows-7/ (DUTCH!)
