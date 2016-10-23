@@ -1,4 +1,4 @@
-[Wiki Home](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis)  
+[Wiki Home](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/home)  
 [What is SickRage?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/What-is-SickRage%3F)    
 [FAQ's and Fixes](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes)  
 [Installation packages](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Sickrage-installation-packages)  
