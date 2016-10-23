@@ -1,23 +1,23 @@
-* [Where are the LOG files located?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#where-are-the-log-files-located)
-* [How do i enable debug logs to get more detailed information in my logs.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#how-do-i-enable-debug-logs-to-get-more-detailed-information-in-my-logs)
-* [Does SickRage support NAS devices?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#does-sickrage-support-nas-devices)
-* [(scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#scene-exceptions-releases-have-a-different-show-name-than-in-sickrage-and-are-not-snatched)
-* [Error while searching ..., skipping: 'NoneType' object is not iterable](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#error-while-searching--skipping-nonetype-object-is-not-iterable)
-* [Reverse Proxy is not working.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#reverse-proxy-is-not-working)
-* [I have problems with special characters (é etc.) What can i do.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#i-have-problems-with-special-characters-%C3%A9-etc-what-can-i-do)
-* [I have problems updating or my installation got corrupt. What now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#i-have-problems-updating-or-my-installation-got-corrupt-what-now)
-* [I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#im-currently-using-the-sabtosickbeard-script-with-sabnzb-however-failed-downloads-dont-work)
-* [SickRage doenst show banners for my TVRage shows. Why.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#sickrage-doenst-show-banners-for-my-tvrage-shows-why)
-* [Error: Rar Not Supported: No suitable RAR unpacker installed](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#error-rar-not-supported-no-suitable-rar-unpacker-installed)
-* [I'm getting SSL errors what now.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#im-getting-ssl-errors-what-now)
-* [Can i support SickRage.? And how.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#can-i-support-sickrage-and-how)
-* [What does the Episode Status mean and what does it do.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#what-does-the-episode-status-mean-and-what-does-it-do)
-* [One of my shows has a missing Network logo.](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#one-of-my-shows-has-a-missing-network-logo)
-* [What is post processing.?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#what-is-post-processing)
-* [How do the quality settings for a show work?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#how-do-the-quality-settings-for-a-show-work)
-* [Newly aired shows are not downloading and set to skipped/ignored?](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) 
-* [Update problems? Try this](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#update-problems-try-this)
-* [Enable Debug For Logs](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ's-and-Fixes#enable-debug-for-logs)
+* [Where are the LOG files located?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#where-are-the-log-files-located)
+* [How do i enable debug logs to get more detailed information in my logs.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#how-do-i-enable-debug-logs-to-get-more-detailed-information-in-my-logs)
+* [Does SickRage support NAS devices?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#does-sickrage-support-nas-devices)
+* [(scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#scene-exceptions-releases-have-a-different-show-name-than-in-sickrage-and-are-not-snatched)
+* [Error while searching ..., skipping: 'NoneType' object is not iterable](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#error-while-searching--skipping-nonetype-object-is-not-iterable)
+* [Reverse Proxy is not working.](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#reverse-proxy-is-not-working)
+* [I have problems with special characters (é etc.) What can i do.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#i-have-problems-with-special-characters-%C3%A9-etc-what-can-i-do)
+* [I have problems updating or my installation got corrupt. What now.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#i-have-problems-updating-or-my-installation-got-corrupt-what-now)
+* [I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#im-currently-using-the-sabtosickbeard-script-with-sabnzb-however-failed-downloads-dont-work)
+* [SickRage doenst show banners for my TVRage shows. Why.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#sickrage-doenst-show-banners-for-my-tvrage-shows-why)
+* [Error: Rar Not Supported: No suitable RAR unpacker installed](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#error-rar-not-supported-no-suitable-rar-unpacker-installed)
+* [I'm getting SSL errors what now.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#im-getting-ssl-errors-what-now)
+* [Can i support SickRage.? And how.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#can-i-support-sickrage-and-how)
+* [What does the Episode Status mean and what does it do.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#what-does-the-episode-status-mean-and-what-does-it-do)
+* [One of my shows has a missing Network logo.](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#one-of-my-shows-has-a-missing-network-logo)
+* [What is post processing.?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#what-is-post-processing)
+* [How do the quality settings for a show work?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#how-do-the-quality-settings-for-a-show-work)
+* [Newly aired shows are not downloading and set to skipped/ignored?](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) 
+* [Update problems? Try this](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ's-and-Fixes#update-problems-try-this)
+* [Enable Debug For Logs](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ's-and-Fixes#enable-debug-for-logs)
 
 
 
@@ -33,13 +33,13 @@ If you like to upload the log you can use [pastebin] (http://pastebin.org) or an
 ##Does SickRage support NAS devices?
 Yes. There are pre-built NAS versions of SickRage:
 * Synology, QNAP, Asustor, Thecus. And many others.  
-See the [SickRage installation packages](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-packages) section.  
+See the [SickRage installation packages](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Sickrage-installation-packages) section.  
 
 
 ##(scene exceptions) Releases have a different show name than in SickRage, and are not snatched.?
 If you encounter torrents/nzbs that use different show names than the one supplied from TheTVDb or TVRage, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
 An example is when you have two shows with the same name. To differentiate between the two, uploaders generally will add the premiere year of the show. i.e. _Revolution_, i.e. _Revolution (2012)_
-For more information see the [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) section.  
+For more information see the [Scene exceptions and numbering](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Scene-exceptions-and-numbering) section.  
 
 ##Error while searching ..., skipping: 'NoneType' object is not iterable
 Close SickRage, then delete _cache.db_ in your SickRage directory. This may solve the problem. 
@@ -74,7 +74,7 @@ You can enable the `Git Reset` setting under general --> advanced settings.
 Or you can do a manual Git reset so that your installation is refreshed. :  
 
 ```
-git remote add upstream https://github.com/SiCKRAGETV/SickRage.git
+git remote add upstream https://git.sickrage.ca/SiCKRAGE/sickrage.git
 git fetch upstream
 git checkout master
 git branch -u upstream/master
@@ -88,7 +88,7 @@ Switch to the [NZBtoMedia](https://github.com/clinton-hall/nzbToMedia) scripts. 
 
 ## SickRage doenst show banners for my TVRage shows. Why.?  
 Sadly TVRage doens't support banners. However you can add them manually.
-See our [Banners for TVRage shows](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Banners-for-TVRage-shows) section how to accomplice that.  
+See our [Banners for TVRage shows](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Banners-for-TVRage-shows) section how to accomplice that.  
 
 ##Error: Rar Not Supported: No suitable RAR unpacker installed
 SickRage has the ability to unpack RAR-archived releases but require the external `unrar` command on Linux, Mac, FreeBSD and other Unix OS. In Windows, it use unrar.dll(x86) or unrar64.dll(x86_64) which are included in SickRage.
@@ -111,27 +111,25 @@ To install `unrar`:
 
 ## I'm getting SSL errors what now.?
 A SSL error looks generally something like this. : `_ssl.c:499: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error`  
-They are mainly the cause of not having Python installed correctly. Python needs to have the pyOpenSSL & cryptography modules installed to handle HTTPS connections. For more information see the [SSL Errors](https://github.com/SiCKRAGETV/sickrage-issues/wiki/SSL-Errors) section. Note, QNAP users need to have a recent [SickRage package](http://apps.qnap.community/11-community/17-qsickrage) installed.
+They are mainly the cause of not having Python installed correctly. Python needs to have the pyOpenSSL & cryptography modules installed to handle HTTPS connections. For more information see the [SSL Errors](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/SSL-Errors) section. Note, QNAP users need to have a recent [SickRage QNAP package](https://git.sickrage.ca/SiCKRAGE/sickrage-qnap/uploads/41b7eb7d2b4abb235308bf71fc36f0d2/QSickRage_1.1.qpkg) installed.
 
 ## Can i support SickRage.? And how.?
-Yes, for sure you can.! We are always looking for help. If you are familiar with Python, HTML, Java or other language please give a shout. Also if you have experience moderating and want to help users solving/answering basic questions regarding SickRage. Last there is off-course the option to [Donate](https://github.com/SiCKRAGETV/SickRage/wiki/Donations) that helps us pay for the upkeep/maintaining cost of the SickRage project.  
+Yes, for sure you can.! We are always looking for help. If you are familiar with Python, HTML, Java or other language please give a shout. Also if you have experience moderating and want to help users solving/answering basic questions regarding SickRage. Last there is off-course the option to [Donate](https://www.gofundme.com/sickrage/donate) that helps us pay for the upkeep/maintaining cost of the SickRage project.  
 
 ## What does the Episode Status mean and what does it do.?
 The Episode Status shows (like the name implies) the status of an episode. So it is downloaded and in what quality.? Or is it still Wanted.? Or was it skipped.? For a extended explanation see the 
-[Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Episode-Status) section.  
+[Episode Status](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Episode-Status) section.  
 
 ## One of my shows has a missing Network logo.
-SickRage uses a network logo to indicate the network on witch the show is aired. However with countless networks world wide its impossible to keep track/add every logo. If you come across a missing logo please report it. (or when you are able submit it.) For more information see the [Network logos](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Network-logos) section.  
+SickRage uses a network logo to indicate the network on witch the show is aired. However with countless networks world wide its impossible to keep track/add every logo. If you come across a missing logo please report it. (or when you are able submit it.) For more information see the [Network logos](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Network-logos) section.  
 
 ## What is post processing.? 
-After an episode is downloaded you can automatically modify/change/work on the file. Post processing is the name for this process. It can include a message from you download client (Sabnzb) to SickRage that the file was downloaded, to renaming the episode or any other form of modifying/testing. Out of the box SickRage contains many options you can use, but if you want even more options than checkout the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts. Also see the [Post-Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) section.  
+After an episode is downloaded you can automatically modify/change/work on the file. Post processing is the name for this process. It can include a message from you download client (Sabnzb) to SickRage that the file was downloaded, to renaming the episode or any other form of modifying/testing. Out of the box SickRage contains many options you can use, but if you want even more options than checkout the [NZBToMedia](https://github.com/clinton-hall/nzbToMedia) scripts. Also see the [Post-Processing](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Post-Processing) section.  
 
 ## How do the quality settings for a show work?
-One of the most important things in SickRage are the Quality Settings. The Quality Settings allow you to instruct SickRage what the quality must be and if its snatch, or left alone. For a more detailed explanation see the [Quality Settings](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) section.  
+One of the most important things in SickRage are the Quality Settings. The Quality Settings allow you to instruct SickRage what the quality must be and if its snatch, or left alone. For a more detailed explanation see the [Quality Settings](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Quality-Settings) section.  
 
 ##Newly aired shows are not downloading and set to skipped/ignored?  
-
-This is due to a [fix](https://github.com/SiCKRAGETV/SickRage/pull/2078) for a very old bug in SickRage recently. (July 2015)  
 
 Previously, when you added a show you had the option for __Default Episode Status__ to set the status for episodes that had aired in the past, and all new episodes were automatically set to wanted regardless of your setting, which could be seen from the show page. Now, we have 2 settings when adding a show, Default Episode Status for past episodes, and a Default Episode Status for future episodes. If your shows were added before this change, then your Default Episode Status for future episodes is still set to whatever you added the show with.
 
@@ -142,7 +140,7 @@ Edit each show (or mass update) and correct the Default Episode Status to WANTED
 
 Stop SickRage, SSH(Linux)/CMD(Windows) and enter SickRage folder
 ```
-git remote set-url origin https://github.com/SiCKRAGETV/SickRage.git
+git remote set-url origin https://git.sickrage.ca/SiCKRAGE/sickrage.git
 git fetch origin
 git checkout master
 git branch -u origin/master

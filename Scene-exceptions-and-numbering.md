@@ -10,7 +10,7 @@ On the next search SickRage will use the newly added scene exception name in its
 
 We have try'd to automate this process as much as we could by adding scene exception lists. So for known problematic shows SickRage does automatically add those names.
 However there are still shows that require manual adding the scene exception name. 
-So when you have a show that requires a manual scene exception please submit a Pull Request to one of the 2 scene exception lists ([TVDB](https://github.com/midgetspy/sb_tvdb_scene_exceptions) or [TVRage]( https://github.com/SiCKRAGETV/sr_tvrage_scene_exceptions) ). This also helps other users that experience this problem.
+So when you have a show that requires a manual scene exception please submit a Pull Request to [Scene Exceptions](https://git.sickrage.ca/sickrage/scene_exceptions). This also helps other users that experience this problem.
 
 ##What is Scene numbering?
 

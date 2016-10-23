@@ -23,7 +23,7 @@ The installation assumes that you're not using the root user to install/run sick
 3. Clone sickrage git repo
 
     ```bash
-    sudo git clone https://github.com/echel0n/SickRage.git /usr/share/sickrage
+    sudo git clone https://git.sickrage.ca/SiCKRAGE/sickrage.git /usr/share/sickrage
     ```
 
 4. Set correct ownership

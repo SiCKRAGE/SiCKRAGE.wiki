@@ -1,6 +1,6 @@
 --------------------
-[ [Shows] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#shows) [ [Coming Episodes] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#coming-episodes) [ [History] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#history)
-[ [The Manage menu] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#the-manage-menu) [ [Mass Update] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#mass-update) [ [Backlog overview] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#backlog-overview)  [ [Manage Searches] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#manage-searches)  [ [Episodes Status Management] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#episodes-status-management)  [ [Failed Downloads] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#failed-downloads)  [ [Missed Subtitle Management] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#missed-subtitle-management)  [ [Logs & Errors Menu] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#logs--errors-menu) [ [Options (wrench and screwdriver)] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Remaining-settings-explained#options-wrench-and-screwdriver)
+[ [Shows] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#shows) [ [Coming Episodes] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#coming-episodes) [ [History] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#history)
+[ [The Manage menu] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#the-manage-menu) [ [Mass Update] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#mass-update) [ [Backlog overview] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#backlog-overview)  [ [Manage Searches] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#manage-searches)  [ [Episodes Status Management] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#episodes-status-management)  [ [Failed Downloads] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#failed-downloads)  [ [Missed Subtitle Management] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#missed-subtitle-management)  [ [Logs & Errors Menu] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#logs--errors-menu) [ [Options (wrench and screwdriver)] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Remaining-settings-explained#options-wrench-and-screwdriver)
 
 
 --------------------
@@ -139,7 +139,7 @@ Enable/disable Air by date for the shows.
 `subtitles`  
 Enable/disable subtitles for the shows.  
 
-For more details on the functions them self see the [show settings explanation](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained).
+For more details on the functions them self see the [show settings explanation](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Show-settings-explained).
 
 ##Backlog overview  
 

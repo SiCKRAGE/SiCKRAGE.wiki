@@ -2,7 +2,7 @@
 
 -------------------
 
-[ [Add Show button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#add-show-button) [ [Shows overview and buttons explained] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#shows-overview-and-buttons-explained) [ [Shows Edit Button] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Show-settings-explained#shows-edit-button)   
+[ [Add Show button] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Show-settings-explained#add-show-button) [ [Shows overview and buttons explained] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Show-settings-explained#shows-overview-and-buttons-explained) [ [Shows Edit Button] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Show-settings-explained#shows-edit-button)   
 
 ---------------------
 
@@ -45,9 +45,9 @@ What status should be set for episodes that have NOT yet aired.? (Set Wanted or 
  * `Anime`  
 Is this an Anime show and should SickRage use Anime functions.?
  * `Scene Numbering`  
-Should SickRage use [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
+Should SickRage use [Scene Numbering](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
  * `Preferred quality of episodes to be downloaded`  
-What [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) should SickRage use.?  
+What [quality](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Quality-Settings) should SickRage use.?  
  * `Save Defaults`  
 This allows the settings you have selected to be saved as defaults, So you dont have to manually select them next time adding a show.  
 Now that you have setup all settings press the `add` button.  
@@ -85,9 +85,9 @@ What status should be set for episodes that have NOT yet aired.? (Set Wanted or 
  * `Anime`  
 Is this an Anime show and should SickRage use Anime functions.?
  * `Scene Numbering`  
-Should SickRage use [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
+Should SickRage use [Scene Numbering](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Scene-exceptions-and-numbering#what-is-scene-numbering).?  
  * `Preferred quality of episodes to be downloaded`  
-What [quality](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) should SickRage use.?  
+What [quality](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Quality-Settings) should SickRage use.?  
  * `Save Defaults`  
 This allows the settings you have selected to be saved as defaults, So you dont have to manually select them next time adding a show.  
 Now that you have setup all settings press the `add` button.  
@@ -150,17 +150,17 @@ This lets you customize the columns of the seasons. You can add the seize column
 1  `Location:`  
 Lets you set the location of the shows folder.  
 2  `Scene Exception:`  
-Lets you set and remove Scene Exceptions. See [Scene exceptions and numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering) for more info.  
+Lets you set and remove Scene Exceptions. See [Scene exceptions and numbering](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Scene-exceptions-and-numbering) for more info.  
 3  `Quality:`  
-Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Quality-Settings) for more info.  
+Lets you set the quality of the file that SickRage should download. See [Quality Settings](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Quality-Settings) for more info.  
 4  `Default Episode Status:`  
-Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://github.com/SiCKRAGETV/sickrage-issues/wiki/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) for more info.  
+Lets you set the Default Episode Status. Needs to be set to WANTED if you want new shows to be downloaded.! See [Default Episode Status](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/FAQ%27s-and-Fixes#newly-aired-shows-are-not-downloading-and-set-to-skippedignored) for more info.  
 5  `Info Language:`  
 Lets you set the default language for the show. Info, descriptions etc. Note, not subtitles.!  
 6  `Flatten files (no folders):`  
 7  `Paused:`  Lets you pause the show. Prevents shows from being downloaded.  
 8  `Subtitles:`  Enable or disable the automatic download of subtitles for this show.  
-9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.  
+9  `Scene Numbering:`  Enable or disable Scene Numbering. See [Scene Numbering](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Scene-exceptions-and-numbering#what-is-scene-numbering) for more info.  
 10 `Air by date:`  Select if the shows contains the air-date instead of the normal S01E01 format in the title.   
 11 `Sports:`  ?  
 12 `Anime:`  Select if the show only contains an episode number instead of the normal S01E01 format in the title.  

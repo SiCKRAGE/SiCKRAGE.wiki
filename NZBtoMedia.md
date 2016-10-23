@@ -1,8 +1,8 @@
 ## What is NZBtoMedia.?
 
-NZBtoMedia is a collection of scripts for [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing).  
+NZBtoMedia is a collection of scripts for [post-processing](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Post-Processing).  
 Normally SickRage scans the download folder for new files/downloads every 10 minutes. However that prevents the hard disks from going into sleep/hibernation. Scripts on the other hand let SickRage instantly know if a download was completed. Therefore the scanning of the `tv download folder` isn't necessary anymore.
-Another advantage is that other [post-processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probably wont use them.
+Another advantage is that other [post-processing](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Post-Processing) options can be done, before the file is sent to Sickrage. But most of those options are already included in SickRage, so you probably wont use them.
 Last and probably the MOST important reason, it supports failed downloads. Meaning that when your client fails to download the file a notification gets sent to SickRage and a new search gets started, with hopefully now a valid file.  
 
 * NOTE: Windows users will need to install the pywin32 extensions to run NZBtoMedia. There are 64-bit and 32-bit versions of the extensions available, and the installer will automatically detect the version you have only if you have downloaded the installer that corresponds to your python interpreter version.

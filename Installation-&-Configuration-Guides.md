@@ -5,7 +5,7 @@
 New to Sickrage? Then the below guides will help you with the setup, and discover all its cool features.
 
 ###### Setup NZBtoMedia for SickRage
-* https://github.com/SiCKRAGETV/sickrage-issues/wiki/NZBtoMedia
+* https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/NZBtoMedia
 
 ###### Reverse Proxy with Nginx on Linux:
 * http://www.htpcguides.com/configure-sickrage-reverse-proxy-nginx/
@@ -68,7 +68,7 @@ SickRage can be installed on many different systems. Below you will find guides 
 * http://forum.xbian.org/thread-2650.html
 
 ###### Centos 6
-* https://github.com/SiCKRAGETV/sickrage-issues/wiki/Sickrage-installation-CENTOS-6
+* https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Sickrage-installation-CENTOS-6
 
 ###### Centos 7
 * http://deviantengineer.com/2015/06/usenet-centos7/

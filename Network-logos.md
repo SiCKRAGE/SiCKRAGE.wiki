@@ -35,4 +35,4 @@ Example : `Sky Atlantic`   this needs to be renamed to `sky atlantic` So the log
 Note : Special characters are not supported.!
 
 When you have the logo ready it needs to be added to SickRage. This is done with a Pull request on GitHub. You can use a program like [Sourcetree](https://www.sourcetreeapp.com/) for submitting.
-If you ar not able to do this, than you can alternatively post the logo and exact filename on our SickRage [issue tracker](https://github.com/SiCKRAGETV/sickrage-issues/issues ), one of the contributers/developers will than add it for you.
+If you ar not able to do this, than you can alternatively post the logo and exact filename on our [forums](https://sickrage.ca/forums), one of the contributers/developers will than add it for you.

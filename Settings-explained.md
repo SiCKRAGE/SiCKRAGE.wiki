@@ -1,6 +1,6 @@
 ----------
-[ [Help & Info] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#help--info) [ [General] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#general) [ [ Backup ] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#backup) [ [Search settings] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-settings) [ [Search providers] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#search-providers) 
-[ [Subtitles search] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#subtitles-search) [ [Post processing] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#post-processing)  [ [ Notifications] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#notifications) [ [Anime] ](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Settings-explained#anime)  
+[ [Help & Info] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#help--info) [ [General] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#general) [ [ Backup ] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#backup) [ [Search settings] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#search-settings) [ [Search providers] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#search-providers) 
+[ [Subtitles search] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#subtitles-search) [ [Post processing] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#post-processing)  [ [ Notifications] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#notifications) [ [Anime] ](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Settings-explained#anime)  
 
 -----------
 
@@ -104,7 +104,7 @@ Use AM/PM time or 24hr.
 `Timezone:`  
 Lets you set the timezone. Display dates and times in either your timezone or the shows network timezone  
 `Download url`  
-[See here](https://github.com/SiCKRAGETV/sickrage-issues/wiki/How-to-use-Download-url)  
+[See here](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/How-to-use-Download-url)  
 
 
 **Web Interface**  
@@ -367,7 +367,7 @@ This allows you to run an script after a subtitle was downloaded.  Can be useful
 ![subtitles-plugin](https://cloud.githubusercontent.com/assets/7928052/9117447/81b1ba3e-3c6a-11e5-9e2d-6882c7cf2649.png)
 
 ##Post Processing  
-* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing)  
+* In this section you can use post process options that SickRage should preform after a episode is downloaded. For example renaming of the file etc. More information can also be found under [Post Processing](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Post-Processing)  
 
 ![postprocessing-1](https://cloud.githubusercontent.com/assets/7928052/9117456/8b757aec-3c6a-11e5-8f50-b319bc480f00.png)
 
@@ -378,7 +378,7 @@ This allows you to run an script after a subtitle was downloaded.  Can be useful
 `Skip Remove Detection`  
 ?  
 `Extra Scripts`  
-SickRage gives you the opportunity to run your own scripts for post-processing. See [post processing](https://github.com/SiCKRAGETV/sickrage-issues/wiki/Post-Processing) for more information.  
+SickRage gives you the opportunity to run your own scripts for post-processing. See [post processing](https://git.sickrage.ca/SiCKRAGE/sickrage/wikis/Post-Processing) for more information.  
 `Move Associated Files`  
 Should SickRage move any files that are downloaded with the episode file like external subtitles etc.?  
 `Sync File Extensions`  
