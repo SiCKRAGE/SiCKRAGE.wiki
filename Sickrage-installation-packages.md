@@ -4,7 +4,7 @@ For many Devices there are installation packages compiled by community members. 
 ---
 
 ###### Windows
-* https://pypi.python.org/pypi/sickrage    
+* https://sickrage.ca/downloads/setup.exe    
 
 ---
 
