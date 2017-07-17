@@ -9,7 +9,7 @@ In case there are errors in the name please change/report them to one of the abo
 
 ## Where are the logos located in SickRage.?  
 
-They are located under :  `*/SickBeard/gui/slick/images/network`
+They are located under :  `*/sickrage/core/webserver/gui/default/images/network`
 
 ## How to add network logos for SickRage.?  
 
