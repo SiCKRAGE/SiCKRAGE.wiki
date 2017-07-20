@@ -74,12 +74,13 @@ You can enable the `Git Reset` setting under general --> advanced settings.
 Or you can do a manual Git reset so that your installation is refreshed. :  
 
 ```
-git remote add upstream https://git.sickrage.ca/SiCKRAGE/sickrage.git
-git fetch upstream
+git remote rm origin
+git remote add origin https://git.sickrage.ca/SiCKRAGE/sickrage.git
+git fetch origin
 git checkout master
-git branch -u upstream/master
-git reset --hard upstream/master
-git pull  
+git branch --set-upstream-to=origin/master master
+git reset --hard
+git pull 
 ```  
 
 ## I'm currently using the SABtoSickbeard script with SABNZB, however failed downloads dont work.  
